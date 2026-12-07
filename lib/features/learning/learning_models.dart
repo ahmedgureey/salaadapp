@@ -1,4 +1,4 @@
-import 'package:flutter/foundation.dart';
+import 'package:flutter/widgets.dart';
 
 import '../../core/theme/classification.dart';
 
@@ -56,6 +56,16 @@ class LearningStep {
   final bool audioAvailable;
 }
 
+/// A labelled short note inside a content card.
+@immutable
+class ContentNote {
+  const ContentNote({this.label, required this.body, this.icon});
+
+  final String? label;
+  final String body;
+  final IconData? icon;
+}
+
 /// One card on a topic list screen (conditions, pillars, nullifiers, ...).
 @immutable
 class ContentItemData {
@@ -67,12 +77,22 @@ class ContentItemData {
     this.arabic,
     this.correction,
     this.references = const <ReferenceData>[],
+    this.points = const <String>[],
+    this.notes = const <ContentNote>[],
   });
 
   final String id;
   final String title;
   final String body;
-  final Classification classification;
+
+  /// `null` for informational items, which carry no badge.
+  final Classification? classification;
+
+  /// Bulleted list under the body (e.g. the conditions of Wudu).
+  final List<String> points;
+
+  /// Labelled notes such as "minimum" vs "complete" or a scholarly difference.
+  final List<ContentNote> notes;
   final ArabicTextData? arabic;
 
   /// For mistake items: how to correct it.

@@ -268,10 +268,10 @@ class AppLocalizationsAr extends AppLocalizations {
   String get wuduSunnah => 'سنن الوضوء';
 
   @override
-  String get wuduGuide => 'الوضوء خطوة بخطوة';
+  String get wuduGuide => 'كيفية الوضوء';
 
   @override
-  String get wuduMistakes => 'أخطاء الوضوء الشائعة';
+  String get wuduMistakes => 'أخطاء الوضوء';
 
   @override
   String get wuduCompare => 'الصحيح والخطأ';
@@ -550,4 +550,88 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get comingSoon => 'قريبًا';
+
+  @override
+  String get wuduModeEssential => 'الوضوء: الفروض';
+
+  @override
+  String get wuduModeComplete => 'الوضوء: الفروض والسنن';
+
+  @override
+  String get wuduModeHeading => 'اختر طريقة التعلم';
+
+  @override
+  String get wuduStart => 'ابدأ';
+
+  @override
+  String wuduContinueAt(int step) {
+    return 'تابع من الخطوة $step';
+  }
+
+  @override
+  String get wuduRestart => 'ابدأ من جديد';
+
+  @override
+  String get wuduRestarted => 'مُسح التقدم في هذه الطريقة، ولم تتغير تفضيلاتك.';
+
+  @override
+  String get wuduStepsHeading => 'الخطوات';
+
+  @override
+  String wuduStepCount(int count) {
+    return '$count خطوات';
+  }
+
+  @override
+  String get wuduStepDone => 'مكتملة';
+
+  @override
+  String get wuduMinimumLabel => 'الواجب (الحد الأدنى)';
+
+  @override
+  String get wuduCompleteLabel => 'الصفة الكاملة';
+
+  @override
+  String get wuduValidityLabel => 'الحدود والصحة';
+
+  @override
+  String get wuduMovementLabel => 'الحركة';
+
+  @override
+  String illustrationChoice(int current, int total) {
+    return 'الرسم $current من $total';
+  }
+
+  @override
+  String get wuduCompleteTitle => 'أكملت درس الوضوء';
+
+  @override
+  String get wuduCompleteDisclaimer =>
+      'إكمال هذا الدرس للتعلم فقط، ولا يثبت صحة وضوئك الفعلي.';
+
+  @override
+  String get wuduRepeatGuide => 'أعد دليل الوضوء';
+
+  @override
+  String get wuduGoToSalah => 'انتقل إلى تعلم الصلاة';
+
+  @override
+  String get contentPreviewBanner =>
+      'مسودة بمساعدة الذكاء الاصطناعي، لم يراجعها العلماء ولم يعتمدوها. للتطوير فقط، فلا تعمل بها دون سؤال عالم.';
+
+  @override
+  String get contentPendingTitle => 'بانتظار اعتماد العلماء';
+
+  @override
+  String get contentPendingBody =>
+      'يُفتح هذا القسم بعد مراجعة العلماء للمحتوى واعتماده.';
+
+  @override
+  String get locatorUnverified => 'غير موثق (يجب أن يتحقق منه مراجع)';
+
+  @override
+  String get locatorVerified => 'موثق';
+
+  @override
+  String get referenceFieldQuote => 'النص';
 }

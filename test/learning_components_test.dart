@@ -14,27 +14,27 @@ void main() {
       WidgetTester tester,
     ) async {
       final TestApp app = await pumpApp(tester, initial: Routes.wuduGuide());
-      expect(find.text('Tallaabo 1 / 5'), findsOneWidget);
+      expect(find.text('Tallaabo 1 / 11'), findsOneWidget);
 
       final Finder prev = find.widgetWithText(OutlinedButton, 'Hore');
       expect(tester.widget<OutlinedButton>(prev).onPressed, isNull);
 
       await tester.tap(find.text('Xiga'));
       await app.settle();
-      expect(find.text('Tallaabo 2 / 5'), findsOneWidget);
+      expect(find.text('Tallaabo 2 / 11'), findsOneWidget);
       expect(
         app.container.read(settingsProvider).lastPosition?.route,
-        Routes.wuduGuide(1),
+        Routes.wuduLearnStep('complete', 1),
       );
 
-      for (int i = 0; i < 3; i++) {
+      for (int i = 0; i < 9; i++) {
         await tester.tap(find.text('Xiga'));
         await app.settle();
       }
-      expect(find.text('Tallaabo 5 / 5'), findsOneWidget);
+      expect(find.text('Tallaabo 11 / 11'), findsOneWidget);
       await tester.tap(find.text('Dhammee'));
       await app.settle();
-      expect(find.text('Mahadsanid, waad dhammeysay!'), findsOneWidget);
+      expect(find.text('Waad dhammaysay casharka weysada'), findsOneWidget);
       expect(app.container.read(settingsProvider).lastPosition, isNull);
     });
 
@@ -42,7 +42,7 @@ void main() {
       final TestApp app = await pumpApp(tester, initial: Routes.wuduGuide());
       await tester.fling(find.byType(PageView), const Offset(-300, 0), 1000);
       await app.settle();
-      expect(find.text('Tallaabo 2 / 5'), findsOneWidget);
+      expect(find.text('Tallaabo 2 / 11'), findsOneWidget);
     });
 
     testWidgets('RTL: swipe follows reading direction', (
@@ -55,7 +55,7 @@ void main() {
       );
       await tester.fling(find.byType(PageView), const Offset(300, 0), 1000);
       await app.settle();
-      expect(find.text('الخطوة 2 من 5'), findsOneWidget);
+      expect(find.text('الخطوة 2 من 11'), findsOneWidget);
     });
 
     testWidgets('rak\'ah selection opens the guide at that rak\'ah', (

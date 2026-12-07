@@ -14,6 +14,8 @@ import '../../features/references/references_screens.dart';
 import '../../features/salah/salah_screens.dart';
 import '../../features/settings/design_gallery_screen.dart';
 import '../../features/settings/settings_screens.dart';
+import '../../features/wudu/data/wudu_repository.dart';
+import '../../features/wudu/wudu_learning.dart';
 import '../../features/wudu/wudu_screens.dart';
 import '../not_found_screen.dart';
 import 'app_shell.dart';
@@ -81,6 +83,10 @@ final Provider<GoRouter> routerProvider = Provider<GoRouter>((Ref ref) {
                 routes: <RouteBase>[
                   GoRoute(
                     path: ':id',
+                    // Root navigator: references are opened from full-screen
+                    // learning pages too; pushing a shell page on top of a
+                    // root page would duplicate the shell's page key.
+                    parentNavigatorKey: rootKey,
                     builder: (_, GoRouterState s) =>
                         ReferenceDetailScreen(id: s.pathParameters['id']!),
                   ),
@@ -118,10 +124,46 @@ final Provider<GoRouter> routerProvider = Provider<GoRouter>((Ref ref) {
                     builder: (_, _) => const WuduDuaScreen(),
                   ),
                   GoRoute(
+                    path: 'learn',
+                    builder: (_, GoRouterState s) => WuduLearnScreen(
+                      initialMode:
+                          WuduMode.fromSegment(s.uri.queryParameters['mode']) ??
+                          WuduMode.complete,
+                    ),
+                    routes: <RouteBase>[
+                      GoRoute(
+                        path: ':mode/done',
+                        parentNavigatorKey: rootKey,
+                        redirect: (_, GoRouterState s) =>
+                            WuduMode.fromSegment(s.pathParameters['mode']) ==
+                                null
+                            ? Routes.wuduLearn
+                            : null,
+                        builder: (_, GoRouterState s) => WuduCompletionScreen(
+                          mode: WuduMode.fromSegment(s.pathParameters['mode'])!,
+                        ),
+                      ),
+                      GoRoute(
+                        path: ':mode/:step',
+                        parentNavigatorKey: rootKey,
+                        redirect: (_, GoRouterState s) =>
+                            WuduMode.fromSegment(s.pathParameters['mode']) ==
+                                null
+                            ? Routes.wuduLearn
+                            : null,
+                        builder: (_, GoRouterState s) => WuduStepScreen(
+                          mode: WuduMode.fromSegment(s.pathParameters['mode'])!,
+                          initialStep: intParam(s, 'step'),
+                        ),
+                      ),
+                    ],
+                  ),
+                  GoRoute(
                     path: 'guide/:step',
-                    parentNavigatorKey: rootKey,
-                    builder: (_, GoRouterState s) =>
-                        WuduGuideScreen(initialStep: intParam(s, 'step')),
+                    redirect: (_, GoRouterState s) => Routes.wuduLearnStep(
+                      WuduMode.complete.segment,
+                      intParam(s, 'step'),
+                    ),
                   ),
                 ],
               ),

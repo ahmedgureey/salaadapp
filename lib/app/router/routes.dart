@@ -16,6 +16,13 @@ abstract final class Routes {
   static const String wuduCompare = '/wudu/compare';
   static const String wuduNullifiers = '/wudu/nullifiers';
   static const String wuduDua = '/wudu/dua';
+  static const String wuduLearn = '/wudu/learn';
+  static String wuduLearnStep(String mode, [int step = 0]) =>
+      '/wudu/learn/$mode/$step';
+  static String wuduLearnDone(String mode) => '/wudu/learn/$mode/done';
+
+  /// Phase 2 path, kept so saved "continue" links still open (redirects to
+  /// the complete mode).
   static String wuduGuide([int step = 0]) => '/wudu/guide/$step';
   static String wuduCompareDetail(String id) => '/wudu/compare/$id';
 

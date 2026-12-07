@@ -1,11 +1,14 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 
 import '../../app/not_found_screen.dart';
 import '../../app/router/routes.dart';
+import '../../core/content/content_models.dart';
 import '../../core/dev/dev_content.dart';
 import '../../core/l10n/l10n_ext.dart';
 import '../../core/theme/app_tokens.dart';
+import '../../core/theme/app_typography.dart';
 import '../../core/theme/classification.dart';
 import '../../core/widgets/app_scaffold.dart';
 import '../../core/widgets/badges.dart';
@@ -13,6 +16,7 @@ import '../../core/widgets/cards.dart';
 import '../../core/widgets/responsive.dart';
 import '../../core/widgets/states.dart';
 import '../learning/learning_models.dart';
+import '../wudu/data/wudu_repository.dart';
 
 /// R01: Islamic References (placeholder sources only in Phase 2).
 class ReferencesScreen extends StatefulWidget {
@@ -77,16 +81,25 @@ class _ReferencesScreenState extends State<ReferencesScreen> {
 
 /// R01a / R02: reference details. Every field shows "Pending" until a
 /// reviewer enters the real citation (no fabricated references).
-class ReferenceDetailScreen extends StatelessWidget {
+class ReferenceDetailScreen extends ConsumerWidget {
   const ReferenceDetailScreen({super.key, required this.id});
 
   final String id;
 
   @override
-  Widget build(BuildContext context) {
+  Widget build(BuildContext context, WidgetRef ref) {
     final l = context.l10n;
-    final ReferenceData? ref = DevContent.referenceById(l, id);
-    if (ref == null) return const NotFoundScreen();
+    if (id.startsWith('cit.')) {
+      final WuduContent? content = ref.watch(wuduContentProvider).value;
+      final Citation? c = content?.citation(id);
+      if (content == null) {
+        return const Scaffold(body: Center(child: CircularProgressIndicator()));
+      }
+      if (c == null) return const NotFoundScreen();
+      return CitationDetailView(content: content, citation: c);
+    }
+    final ReferenceData? devRef = DevContent.referenceById(l, id);
+    if (devRef == null) return const NotFoundScreen();
     final TextTheme t = Theme.of(context).textTheme;
     final ColorScheme s = Theme.of(context).colorScheme;
     final List<(String, String)> fields = <(String, String)>[
@@ -100,9 +113,9 @@ class ReferenceDetailScreen extends StatelessWidget {
       body: PageListView(
         children: <Widget>[
           const DevContentBanner(),
-          Text(ref.title, style: t.headlineSmall),
+          Text(devRef.title, style: t.headlineSmall),
           const SizedBox(height: AppSpacing.xs),
-          Text(ref.id, style: t.labelSmall),
+          Text(devRef.id, style: t.labelSmall),
           const SizedBox(height: AppSpacing.lg),
           SurfaceCard(
             padding: EdgeInsets.zero,
@@ -134,6 +147,85 @@ class ReferenceDetailScreen extends StatelessWidget {
             l.devReferenceDetail,
             style: t.bodyMedium?.copyWith(color: s.onSurfaceVariant),
           ),
+        ],
+      ),
+    );
+  }
+}
+
+/// Details of a citation from the content bundle (Phase 5). Every field
+/// comes from references/citations.json and sources.json; the verification
+/// state is shown as stored (no locator is presented as verified unless a
+/// reviewer marked it so).
+class CitationDetailView extends StatelessWidget {
+  const CitationDetailView({
+    super.key,
+    required this.content,
+    required this.citation,
+  });
+
+  final WuduContent content;
+  final Citation citation;
+
+  @override
+  Widget build(BuildContext context) {
+    final l = context.l10n;
+    final String lang = Localizations.localeOf(context).languageCode;
+    final TextTheme t = Theme.of(context).textTheme;
+    final SourceWork? source = content.source(citation.sourceId);
+    final List<(String, String)> fields = <(String, String)>[
+      (l.referenceFieldSource, source?.title.of(lang) ?? l.pendingValue),
+      if (source?.author != null)
+        (l.referenceFieldAuthor, source!.author!.of(lang)),
+      (
+        l.referenceFieldLocation,
+        citation.locatorLabel.isEmpty ? l.pendingValue : citation.locatorLabel,
+      ),
+      if (citation.gradingClaim != null)
+        (l.referenceFieldGrade, citation.gradingClaim!),
+      (
+        l.referenceFieldStatus,
+        citation.locatorVerified ? l.locatorVerified : l.locatorUnverified,
+      ),
+    ];
+    return AppScaffold(
+      title: l.referenceDetailTitle,
+      body: PageListView(
+        children: <Widget>[
+          if (content.isPreview)
+            DevContentBanner(message: l.contentPreviewBanner),
+          Text(source?.title.of(lang) ?? citation.id, style: t.headlineSmall),
+          const SizedBox(height: AppSpacing.xs),
+          Text(citation.id, style: t.labelSmall),
+          const SizedBox(height: AppSpacing.lg),
+          SurfaceCard(
+            padding: EdgeInsets.zero,
+            child: Column(
+              children: <Widget>[
+                for (int i = 0; i < fields.length; i++) ...<Widget>[
+                  if (i > 0) const Divider(),
+                  ListTile(
+                    title: Text(fields[i].$1, style: t.labelLarge),
+                    subtitle: Text(fields[i].$2),
+                  ),
+                ],
+              ],
+            ),
+          ),
+          if (citation.quote != null) ...<Widget>[
+            const SizedBox(height: AppSpacing.md),
+            Text(l.referenceFieldQuote, style: t.labelLarge),
+            const SizedBox(height: AppSpacing.xs),
+            Directionality(
+              textDirection: TextDirection.rtl,
+              child: Text.rich(
+                TextSpan(text: citation.quote, locale: const Locale('ar')),
+                style: AppTypography.arabicRecitation(
+                  Theme.of(context).colorScheme,
+                ),
+              ),
+            ),
+          ],
         ],
       ),
     );

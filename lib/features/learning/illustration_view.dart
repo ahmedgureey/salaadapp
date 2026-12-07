@@ -52,7 +52,8 @@ class IllustrationView extends StatelessWidget {
     if (maxHeight != null) {
       frame = ConstrainedBox(
         constraints: BoxConstraints(maxHeight: maxHeight!),
-        child: Center(child: frame),
+        // heightFactor 1: take only the artwork height, no empty band.
+        child: Center(heightFactor: 1, child: frame),
       );
     }
     return Semantics(

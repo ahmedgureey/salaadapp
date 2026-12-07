@@ -2,27 +2,41 @@ import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
 
 import '../../app/router/routes.dart';
+import '../../core/content/content_models.dart';
 import '../../core/dev/dev_content.dart';
 import '../../core/l10n/l10n_ext.dart';
+import '../../core/theme/app_tokens.dart';
 import '../../core/theme/classification.dart';
+import '../../core/widgets/app_scaffold.dart';
 import '../../core/widgets/cards.dart';
+import '../../core/widgets/responsive.dart';
 import '../../l10n/gen/app_localizations.dart';
+import '../learning/content_item_card.dart';
 import '../learning/generic_screens.dart';
 import '../learning/learning_models.dart';
-import '../learning/step_viewer.dart';
+import '../learning/reference_section.dart';
+import 'data/wudu_repository.dart';
+import 'wudu_widgets.dart';
 
-/// Wudu topic screens that use the shared topic template.
+/// Wudu topic screens.
+///
+/// Intro, conditions, obligatory and sunnah read the reviewed content
+/// bundle. Mistakes and nullifiers are Phase 6: their navigation entries
+/// exist and still show the Phase 2 development samples.
 enum WuduTopic {
-  intro('intro'),
-  conditions('conditions'),
-  obligatory('obligatory'),
-  sunnah('sunnah'),
-  mistakes('mistakes'),
-  nullifiers('nullifiers');
+  intro('intro', WuduIds.topicIntro),
+  conditions('conditions', WuduIds.topicConditions),
+  obligatory('obligatory', WuduIds.topicObligatory),
+  sunnah('sunnah', WuduIds.topicSunnah),
+  mistakes('mistakes', null),
+  nullifiers('nullifiers', null);
 
-  const WuduTopic(this.segment);
+  const WuduTopic(this.segment, this.topicId);
 
   final String segment;
+
+  /// Content record id, or null for Phase 6 placeholders.
+  final String? topicId;
 
   String title(AppLocalizations l) => switch (this) {
     WuduTopic.intro => l.wuduIntro,
@@ -36,26 +50,13 @@ enum WuduTopic {
   List<ContentItemData> devItems(AppLocalizations l) {
     final String p = 'wudu.$segment';
     return switch (this) {
-      WuduTopic.intro => DevContent.items(
-        l,
-        p,
-        Classification.pending,
-        count: 2,
-      ),
-      WuduTopic.conditions => DevContent.items(l, p, Classification.condition),
-      WuduTopic.obligatory => DevContent.items(l, p, Classification.obligatory),
-      WuduTopic.sunnah => DevContent.items(l, p, Classification.sunnah),
       WuduTopic.mistakes => DevContent.mistakes(l, p),
-      WuduTopic.nullifiers => DevContent.items(
-        l,
-        p,
-        Classification.wuduNullifier,
-      ),
+      _ => DevContent.items(l, p, Classification.wuduNullifier),
     };
   }
 }
 
-/// W00: Wudu overview hub.
+/// W00: Wudu overview with the eight sections (Phase 5 §2).
 class WuduHubScreen extends StatelessWidget {
   const WuduHubScreen({super.key});
 
@@ -67,12 +68,6 @@ class WuduHubScreen extends StatelessWidget {
       title: l.wuduTitle,
       intro: l.wuduHubIntro,
       cards: <Widget>[
-        NavCard(
-          icon: Icons.format_list_numbered,
-          title: l.wuduGuide,
-          emphasized: true,
-          onTap: () => push(Routes.wuduGuide()),
-        ),
         NavCard(
           icon: Icons.info_outline,
           title: l.wuduIntro,
@@ -94,14 +89,15 @@ class WuduHubScreen extends StatelessWidget {
           onTap: () => push(Routes.wuduSunnah),
         ),
         NavCard(
+          icon: Icons.format_list_numbered,
+          title: l.wuduGuide,
+          emphasized: true,
+          onTap: () => push(Routes.wuduLearn),
+        ),
+        NavCard(
           icon: Icons.report_outlined,
           title: l.wuduMistakes,
           onTap: () => push(Routes.wuduMistakes),
-        ),
-        NavCard(
-          icon: Icons.compare_outlined,
-          title: l.wuduCompare,
-          onTap: () => push(Routes.wuduCompare),
         ),
         NavCard(
           icon: Icons.block,
@@ -118,6 +114,36 @@ class WuduHubScreen extends StatelessWidget {
   }
 }
 
+/// Converts a content item to the shared card model.
+ContentItemData wuduItemCard(
+  BuildContext context,
+  WuduContent content,
+  WuduItem item,
+) {
+  final l = context.l10n;
+  final String lang = langOf(context);
+  return ContentItemData(
+    id: item.id,
+    title: item.title.of(lang),
+    body: item.description?.of(lang) ?? '',
+    classification: item.ruling.badge,
+    points: <String>[for (final LocalizedText p in item.points) p.of(lang)],
+    notes: <ContentNote>[
+      if (item.minimum != null)
+        ContentNote(label: l.wuduMinimumLabel, body: item.minimum!.of(lang)),
+      if (item.complete != null)
+        ContentNote(label: l.wuduCompleteLabel, body: item.complete!.of(lang)),
+      for (final KhilafNote k in item.khilaf)
+        ContentNote(
+          label: l.classScholarlyDifference,
+          body: k.summary.of(lang),
+          icon: Icons.balance,
+        ),
+    ],
+    references: referencesOf(context, content, item.citationIds),
+  );
+}
+
 class WuduTopicScreen extends StatelessWidget {
   const WuduTopicScreen({super.key, required this.topic});
 
@@ -126,29 +152,93 @@ class WuduTopicScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final l = context.l10n;
-    return TopicScreen(
+    final String? id = topic.topicId;
+    if (id == null) {
+      // Phase 6 placeholder (development samples).
+      return TopicScreen(title: topic.title(l), items: topic.devItems(l));
+    }
+    return AppScaffold(
       title: topic.title(l),
-      intro: topic == WuduTopic.intro ? l.devIntroBody : null,
-      items: topic.devItems(l),
+      body: WuduContentGate(
+        hasContent: (WuduContent c) => c.itemsOf(id).isNotEmpty,
+        builder: (BuildContext context, WuduContent content) {
+          final String lang = langOf(context);
+          return PageListView(
+            children: <Widget>[
+              ContentItemList(
+                bannerMessage: content.isPreview
+                    ? l.contentPreviewBanner
+                    : null,
+                intro: content.topic(id)?.description?.of(lang),
+                items: <ContentItemData>[
+                  for (final WuduItem item in content.itemsOf(id))
+                    wuduItemCard(context, content, item),
+                ],
+              ),
+              if (topic == WuduTopic.obligatory ||
+                  topic == WuduTopic.sunnah) ...<Widget>[
+                const SizedBox(height: AppSpacing.lg),
+                FilledButton.icon(
+                  onPressed: () => context.push(
+                    Routes.wuduLearnStep(
+                      topic == WuduTopic.obligatory
+                          ? WuduMode.essential.segment
+                          : WuduMode.complete.segment,
+                    ),
+                  ),
+                  icon: const Icon(Icons.play_arrow_rounded),
+                  label: Text(
+                    topic == WuduTopic.obligatory
+                        ? l.wuduModeEssential
+                        : l.wuduModeComplete,
+                  ),
+                ),
+              ],
+            ],
+          );
+        },
+      ),
     );
   }
 }
 
-/// W05: step-by-step Wudu on the shared learning screen.
-class WuduGuideScreen extends StatelessWidget {
-  const WuduGuideScreen({super.key, this.initialStep = 0});
-
-  final int initialStep;
+/// W09: supplication after Wudu.
+class WuduDuaScreen extends StatelessWidget {
+  const WuduDuaScreen({super.key});
 
   @override
   Widget build(BuildContext context) {
     final l = context.l10n;
-    return StepViewerScreen(
-      title: l.wuduGuide,
-      steps: DevContent.steps(l, 'wudu.step', count: 5),
-      initialIndex: initialStep,
-      positionKey: 'wudu',
-      routeForIndex: Routes.wuduGuide,
+    return AppScaffold(
+      title: l.wuduDua,
+      body: WuduContentGate(
+        hasContent: (WuduContent c) => c.item(WuduIds.duaItem) != null,
+        builder: (BuildContext context, WuduContent content) {
+          final String lang = langOf(context);
+          final WuduItem dua = content.item(WuduIds.duaItem)!;
+          return PageListView(
+            children: <Widget>[
+              PreviewBanner(content: content),
+              if (dua.description != null) ...<Widget>[
+                Text(
+                  dua.description!.of(lang),
+                  style: Theme.of(context).textTheme.bodyLarge,
+                ),
+                const SizedBox(height: AppSpacing.md),
+              ],
+              for (final Recitation r in content.recitationsOf(
+                dua.recitationIds,
+              )) ...<Widget>[
+                RecitationBlock(recitation: r, content: content),
+                const SizedBox(height: AppSpacing.md),
+              ],
+              ReferenceSection(
+                references: referencesOf(context, content, dua.citationIds),
+              ),
+            ],
+          );
+        },
+      ),
     );
   }
 }
@@ -176,20 +266,4 @@ class WuduComparisonDetailScreen extends StatelessWidget {
   Widget build(BuildContext context) => ComparisonDetailScreen(
     data: DevContent.comparisonById(context.l10n, 'wudu.comparison', id),
   );
-}
-
-/// W09: supplication after Wudu (placeholder Arabic only).
-class WuduDuaScreen extends StatelessWidget {
-  const WuduDuaScreen({super.key});
-
-  @override
-  Widget build(BuildContext context) {
-    final l = context.l10n;
-    return ArabicDetailScreen(
-      title: l.wuduDua,
-      arabic: DevContent.arabic(l),
-      body: l.devItemBody,
-      references: DevContent.references(l),
-    );
-  }
 }

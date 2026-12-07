@@ -34,6 +34,14 @@ class ClassificationStyle {
 }
 
 extension ClassificationVisuals on Classification {
+  /// The fiqh term in Arabic for the three core categories, else null.
+  String? get arabicTerm => switch (this) {
+    Classification.obligatory => 'فرض',
+    Classification.sunnah => 'سنة',
+    Classification.condition => 'شرط',
+    _ => null,
+  };
+
   IconData get icon => switch (this) {
     Classification.pillar => Icons.foundation_outlined,
     Classification.obligatory => Icons.priority_high,

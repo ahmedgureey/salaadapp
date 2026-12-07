@@ -571,25 +571,25 @@ abstract class AppLocalizations {
   /// No description provided for @wuduObligatory.
   ///
   /// In en, this message translates to:
-  /// **'Obligatory acts'**
+  /// **'Obligatory Acts of Wudu'**
   String get wuduObligatory;
 
   /// No description provided for @wuduSunnah.
   ///
   /// In en, this message translates to:
-  /// **'Sunnah acts'**
+  /// **'Sunnah Acts of Wudu'**
   String get wuduSunnah;
 
   /// No description provided for @wuduGuide.
   ///
   /// In en, this message translates to:
-  /// **'Step-by-step Wudu'**
+  /// **'How to Perform Wudu'**
   String get wuduGuide;
 
   /// No description provided for @wuduMistakes.
   ///
   /// In en, this message translates to:
-  /// **'Common Wudu mistakes'**
+  /// **'Common Wudu Mistakes'**
   String get wuduMistakes;
 
   /// No description provided for @wuduCompare.
@@ -607,7 +607,7 @@ abstract class AppLocalizations {
   /// No description provided for @wuduDua.
   ///
   /// In en, this message translates to:
-  /// **'Supplication after Wudu'**
+  /// **'Supplication After Wudu'**
   String get wuduDua;
 
   /// No description provided for @salahTitle.
@@ -1113,6 +1113,156 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Coming soon'**
   String get comingSoon;
+
+  /// No description provided for @wuduModeEssential.
+  ///
+  /// In en, this message translates to:
+  /// **'Wudu: Obligatory acts'**
+  String get wuduModeEssential;
+
+  /// No description provided for @wuduModeComplete.
+  ///
+  /// In en, this message translates to:
+  /// **'Wudu: Obligatory and Sunnah'**
+  String get wuduModeComplete;
+
+  /// No description provided for @wuduModeHeading.
+  ///
+  /// In en, this message translates to:
+  /// **'Choose a learning mode'**
+  String get wuduModeHeading;
+
+  /// No description provided for @wuduStart.
+  ///
+  /// In en, this message translates to:
+  /// **'Start'**
+  String get wuduStart;
+
+  /// No description provided for @wuduContinueAt.
+  ///
+  /// In en, this message translates to:
+  /// **'Continue at step {step}'**
+  String wuduContinueAt(int step);
+
+  /// No description provided for @wuduRestart.
+  ///
+  /// In en, this message translates to:
+  /// **'Restart'**
+  String get wuduRestart;
+
+  /// No description provided for @wuduRestarted.
+  ///
+  /// In en, this message translates to:
+  /// **'Progress for this mode was cleared. Your preferences are unchanged.'**
+  String get wuduRestarted;
+
+  /// No description provided for @wuduStepsHeading.
+  ///
+  /// In en, this message translates to:
+  /// **'Steps'**
+  String get wuduStepsHeading;
+
+  /// No description provided for @wuduStepCount.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} steps'**
+  String wuduStepCount(int count);
+
+  /// No description provided for @wuduStepDone.
+  ///
+  /// In en, this message translates to:
+  /// **'Completed'**
+  String get wuduStepDone;
+
+  /// No description provided for @wuduMinimumLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'What is required (minimum)'**
+  String get wuduMinimumLabel;
+
+  /// No description provided for @wuduCompleteLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Complete form'**
+  String get wuduCompleteLabel;
+
+  /// No description provided for @wuduValidityLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Boundaries and validity'**
+  String get wuduValidityLabel;
+
+  /// No description provided for @wuduMovementLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Movement'**
+  String get wuduMovementLabel;
+
+  /// No description provided for @illustrationChoice.
+  ///
+  /// In en, this message translates to:
+  /// **'Illustration {current} of {total}'**
+  String illustrationChoice(int current, int total);
+
+  /// No description provided for @wuduCompleteTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'You have completed the Wudu lesson'**
+  String get wuduCompleteTitle;
+
+  /// No description provided for @wuduCompleteDisclaimer.
+  ///
+  /// In en, this message translates to:
+  /// **'Completing this lesson is for learning only. It does not confirm that your actual wudu is valid.'**
+  String get wuduCompleteDisclaimer;
+
+  /// No description provided for @wuduRepeatGuide.
+  ///
+  /// In en, this message translates to:
+  /// **'Repeat the Wudu guide'**
+  String get wuduRepeatGuide;
+
+  /// No description provided for @wuduGoToSalah.
+  ///
+  /// In en, this message translates to:
+  /// **'Go to Salah learning'**
+  String get wuduGoToSalah;
+
+  /// No description provided for @contentPreviewBanner.
+  ///
+  /// In en, this message translates to:
+  /// **'AI-assisted draft, not checked or approved by scholars. Development only. Do not act on it without asking a scholar.'**
+  String get contentPreviewBanner;
+
+  /// No description provided for @contentPendingTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Awaiting scholarly approval'**
+  String get contentPendingTitle;
+
+  /// No description provided for @contentPendingBody.
+  ///
+  /// In en, this message translates to:
+  /// **'This section opens once scholars have reviewed and approved the content.'**
+  String get contentPendingBody;
+
+  /// No description provided for @locatorUnverified.
+  ///
+  /// In en, this message translates to:
+  /// **'Not verified (a reviewer must check it)'**
+  String get locatorUnverified;
+
+  /// No description provided for @locatorVerified.
+  ///
+  /// In en, this message translates to:
+  /// **'Verified'**
+  String get locatorVerified;
+
+  /// No description provided for @referenceFieldQuote.
+  ///
+  /// In en, this message translates to:
+  /// **'Text'**
+  String get referenceFieldQuote;
 }
 
 class _AppLocalizationsDelegate

@@ -27,7 +27,7 @@ darteed **credit lama isticmaalin**, waxaana la diyaariyay brief buuxa sawir kas
 (`ILLUSTRATION_PROMPTS.md`).
 
 **Go'aanka milkiilaha (2026-12-07):** 71-ka sawir ee qofka leh waxaa samaynaya
-**sawir-qaade qof ah**. AI looma isticmaalayo; CI-08 way taagan tahay. Sawir-qaade
+**sawir-qaade qof ah**. *(Go'aankan waa la beddelay isla maalintaas: milkiiluhu wuxuu doortay AI; CI-08 waa la cusboonaysiiyay. Eeg `art_drafts/AI_DRAFT_LOG.md`.)* Sawir-qaade
 weli lama shaqaalaysiin.
 
 ## 3. Hubinta SVG-yada — khaladaadka la helay oo la saxay

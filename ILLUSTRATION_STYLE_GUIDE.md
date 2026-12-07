@@ -7,7 +7,7 @@
 
 | Nooc | Qaab | Cidda samaysa | Xaalad |
 |---|---|---|---|
-| Sawirro qof leh (weysada, salaadda, khaladaadka) | WebP raster, semi-realistic | Sawir-qaade qof ah (go'aanka milkiilaha 2026-12-07; AI ma aha, CI-08) | 71 maqan |
+| Sawirro qof leh (weysada, salaadda, khaladaadka) | WebP raster, semi-realistic | AI (go'aanka milkiilaha 2026-12-07, CI-08 la cusboonaysiiyay) | 71 maqan; 2 qabyo AI ah oo lama ansixin (`art_drafts/AI_DRAFT_LOG.md`) |
 | Jaantusyo aan qof lahayn (waqtiyada, fallaadhaha, sharaxaadda) | SVG vector | Koodh (`svg_kit.dart`) | 33 diyaar |
 
 ## 2. Qaabka guud

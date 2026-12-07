@@ -76,7 +76,7 @@ void main() {
   ) async {
     final TestApp app = await pumpApp(tester, size: const Size(860, 400));
     await app.go(Routes.wuduGuide());
-    expect(find.text('Tallaabo 1 / 5'), findsOneWidget);
+    expect(find.text('Tallaabo 1 / 11'), findsOneWidget);
   });
 
   testWidgets('unknown routes and ids show Not Found with a way home', (
@@ -104,7 +104,7 @@ void main() {
     final TestApp app = await pumpApp(tester);
     await tester.tap(find.text('Barashada Weyso'));
     await app.settle();
-    expect(find.text('Weysada tallaabo-tallaabo'), findsOneWidget);
+    expect(find.text('Sida Loo Weysaysto'), findsOneWidget);
 
     await app.go(Routes.home);
     await tester.drag(find.byType(ListView).first, const Offset(0, -600));

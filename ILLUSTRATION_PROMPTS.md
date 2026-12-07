@@ -2,7 +2,7 @@
 
 > **Faylkan si toos ah ayaa loo soo saaray** (`dart run tool/build_assets.dart`) laga soo bilaabo `tool/assets/inventory.dart`.
 > Qeexidda muuqaal kasta (SCENE) waa Ingiriisi si sawir-qaade kasta u fahmo; sharaxaadda dukumeentiguna waa Soomaali.
-> **Go'aan (2026-12-07):** sawirrada waxaa samaynaya **sawir-qaade qof ah** — AI looma isticmaalo (CI-08). Sawir kasta waa in dib-u-eege muuqaal ah iyo culimo ay ansixiyaan ka hor inta aan app-ka lagu darin.
+> **Go'aan (2026-12-07):** sawirrada waxaa lagu samaynayaa **AI** (CI-08 waa la cusboonaysiiyay); prompt-yada hoose ayaa la isticmaalayaa. Sawir kasta waa in dib-u-eege muuqaal ah iyo culimo ay ansixiyaan ka hor inta aan app-ka lagu darin.
 
 ## Sida loo isticmaalo
 

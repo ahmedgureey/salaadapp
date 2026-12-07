@@ -3,16 +3,13 @@
   "appTitle": "Barosalaada",
   "appTagline": "Learn Wudu and Salah",
   "madhhabLine": "According to the Shafi'i school",
-
   "navHome": "Home",
   "navWudu": "Wudu",
   "navSalah": "Salah",
   "navTimes": "Times",
-
   "languageTitle": "Choose your language",
   "languageSubtitle": "You can change this later in Settings.",
   "continueButton": "Continue",
-
   "homeGreeting": "Assalamu alaykum",
   "homeSubtitle": "What would you like to learn today?",
   "homeLearnWudu": "Learn Wudu",
@@ -28,7 +25,6 @@
   "homeSettings": "Settings",
   "homeSettingsDesc": "Language, look, text",
   "homeContinue": "Continue where you left off",
-
   "settingsTitle": "Settings",
   "settingsLanguage": "Language",
   "settingsAppearance": "Appearance",
@@ -41,38 +37,71 @@
   "textSizePreview": "Preview",
   "textSizeSample": "This is sample text showing the size you chose.",
   "textSizePercent": "{percent}%",
-  "@textSizePercent": { "placeholders": { "percent": { "type": "int" } } },
+  "@textSizePercent": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
   "textSizeSmaller": "Smaller text",
   "textSizeLarger": "Larger text",
   "textSizeSystemNote": "Your device's text size setting is also applied.",
-
   "aboutPurpose": "Barosalaada helps you learn Wudu, Salah and the prayer times according to the Shafi'i school, without needing the internet.",
   "aboutVersion": "Version {version}",
-  "@aboutVersion": { "placeholders": { "version": { "type": "String" } } },
+  "@aboutVersion": {
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
   "aboutReviewTitle": "Content review",
   "aboutReviewBody": "All religious content will be written and approved by qualified scholars. This development build contains no verified religious content.",
   "aboutPrivacyTitle": "Privacy",
   "aboutPrivacyBody": "No data leaves your device. The app does not use the internet.",
   "aboutLicenses": "Licences",
-
   "devContentBanner": "Sample content — development only. Not a religious ruling.",
   "devItemTitle": "Sample item {number}",
-  "@devItemTitle": { "placeholders": { "number": { "type": "int" } } },
+  "@devItemTitle": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
   "devItemBody": "The real text will be written by scholars and then reviewed.",
   "devIntroBody": "This introduction will be written by scholars. A short explanation will appear here.",
   "devStepTitle": "Sample step {number}",
-  "@devStepTitle": { "placeholders": { "number": { "type": "int" } } },
+  "@devStepTitle": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
   "devStepBody": "The explanation for this step is awaiting the scholars' text.",
   "devTranslation": "Translation: awaiting review",
   "devReferenceTitle": "Sample reference {number}",
-  "@devReferenceTitle": { "placeholders": { "number": { "type": "int" } } },
+  "@devReferenceTitle": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
   "devReferenceDetail": "Book title, author, chapter and page will be entered by reviewers.",
   "devComparisonTitle": "Sample comparison {number}",
-  "@devComparisonTitle": { "placeholders": { "number": { "type": "int" } } },
+  "@devComparisonTitle": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
   "devRakahNote": "Rak'ah count shown here is development data and must be reviewed.",
   "illustrationPending": "Illustration in preparation",
   "illustrationPendingNote": "A scholar-approved illustration will appear here.",
-
   "classPillar": "Pillar",
   "classObligatory": "Obligatory",
   "classCondition": "Condition",
@@ -87,19 +116,17 @@
   "classCorrectableMistake": "Correctable mistake",
   "classScholarlyDifference": "Scholarly difference",
   "classPending": "Awaiting review",
-
   "wuduTitle": "Wudu",
   "wuduHubIntro": "Learn Wudu in small parts.",
   "wuduIntro": "Introduction to Wudu",
   "wuduConditions": "Conditions of Wudu",
-  "wuduObligatory": "Obligatory acts",
-  "wuduSunnah": "Sunnah acts",
-  "wuduGuide": "Step-by-step Wudu",
-  "wuduMistakes": "Common Wudu mistakes",
+  "wuduObligatory": "Obligatory Acts of Wudu",
+  "wuduSunnah": "Sunnah Acts of Wudu",
+  "wuduGuide": "How to Perform Wudu",
+  "wuduMistakes": "Common Wudu Mistakes",
   "wuduCompare": "Correct vs. incorrect",
   "wuduNullifiers": "Nullifiers of Wudu",
-  "wuduDua": "Supplication after Wudu",
-
+  "wuduDua": "Supplication After Wudu",
   "salahTitle": "Salah",
   "salahHubIntro": "Learn Salah and the five daily prayers.",
   "salahIntro": "Introduction to Salah",
@@ -115,22 +142,41 @@
   "salahNullifiers": "Nullifiers of Salah",
   "salahSahw": "Sujud al-Sahw",
   "salahSahwGuide": "How to perform it",
-
   "prayerFajr": "Fajr",
   "prayerDhuhr": "Dhuhr",
   "prayerAsr": "Asr",
   "prayerMaghrib": "Maghrib",
   "prayerIsha": "Isha",
   "rakahCount": "{count, plural, =1{1 rak'ah} other{{count} rak'ahs}}",
-  "@rakahCount": { "placeholders": { "count": { "type": "int" } } },
+  "@rakahCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "rakahLabel": "Rak'ah {number}",
-  "@rakahLabel": { "placeholders": { "number": { "type": "int" } } },
+  "@rakahLabel": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
   "prayerStart": "Start learning",
   "prayerChooseRakah": "Choose a rak'ah",
   "prayerTimeLink": "Time of this prayer",
-
   "stepProgress": "Step {current} of {total}",
-  "@stepProgress": { "placeholders": { "current": { "type": "int" }, "total": { "type": "int" } } },
+  "@stepProgress": {
+    "placeholders": {
+      "current": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
   "previous": "Previous",
   "next": "Next",
   "finish": "Finish",
@@ -141,7 +187,6 @@
   "nextPrayer": "Next prayer",
   "translationLabel": "Translation",
   "arabicLabel": "Arabic text",
-
   "referencesTitle": "References",
   "referencesSearch": "Search references",
   "referencesEmpty": "No results",
@@ -153,24 +198,27 @@
   "referenceFieldStatus": "Review status",
   "pendingValue": "Pending",
   "openReference": "Open reference",
-
   "compareCorrect": "Correct",
   "compareIncorrect": "Incorrect",
   "compareExplanation": "Explanation",
   "compareConsequence": "Religious consequence",
-
   "audioPlay": "Listen",
   "audioPause": "Pause",
   "audioReplay": "Replay",
   "audioLoading": "Loading…",
   "audioUnavailable": "No verified recording yet",
   "audioError": "Audio could not be played",
-
   "timesTitle": "Prayer times",
   "timesIntro": "Learn the natural signs that mark each prayer time.",
   "timesDisclaimer": "This app teaches the signs only. Take the actual times from a trusted local timetable or your mosque.",
   "timeOf": "{prayer} time",
-  "@timeOf": { "placeholders": { "prayer": { "type": "String" } } },
+  "@timeOf": {
+    "placeholders": {
+      "prayer": {
+        "type": "String"
+      }
+    }
+  },
   "timeStart": "Start of the time",
   "timeEnd": "End of the time",
   "timeSegments": "Parts of the time",
@@ -184,10 +232,8 @@
   "phaseSunset": "Sunset",
   "phaseTwilight": "Red twilight",
   "phaseDarkNight": "Full darkness",
-
   "mistakesTitle": "Common mistakes",
   "mistakesIntro": "Common mistakes in Wudu and Salah.",
-
   "notFoundTitle": "Page not found",
   "notFoundBody": "This page may have moved.",
   "goHome": "Go to Home",
@@ -195,5 +241,54 @@
   "retry": "Try again",
   "emptyTitle": "Nothing here yet",
   "emptyBody": "Reviewed content will appear here.",
-  "comingSoon": "Coming soon"
+  "comingSoon": "Coming soon",
+  "wuduModeEssential": "Wudu: Obligatory acts",
+  "wuduModeComplete": "Wudu: Obligatory and Sunnah",
+  "wuduModeHeading": "Choose a learning mode",
+  "wuduStart": "Start",
+  "wuduContinueAt": "Continue at step {step}",
+  "wuduRestart": "Restart",
+  "wuduRestarted": "Progress for this mode was cleared. Your preferences are unchanged.",
+  "wuduStepsHeading": "Steps",
+  "wuduStepCount": "{count} steps",
+  "wuduStepDone": "Completed",
+  "wuduMinimumLabel": "What is required (minimum)",
+  "wuduCompleteLabel": "Complete form",
+  "wuduValidityLabel": "Boundaries and validity",
+  "wuduMovementLabel": "Movement",
+  "illustrationChoice": "Illustration {current} of {total}",
+  "wuduCompleteTitle": "You have completed the Wudu lesson",
+  "wuduCompleteDisclaimer": "Completing this lesson is for learning only. It does not confirm that your actual wudu is valid.",
+  "wuduRepeatGuide": "Repeat the Wudu guide",
+  "wuduGoToSalah": "Go to Salah learning",
+  "contentPreviewBanner": "AI-assisted draft, not checked or approved by scholars. Development only. Do not act on it without asking a scholar.",
+  "contentPendingTitle": "Awaiting scholarly approval",
+  "contentPendingBody": "This section opens once scholars have reviewed and approved the content.",
+  "locatorUnverified": "Not verified (a reviewer must check it)",
+  "locatorVerified": "Verified",
+  "referenceFieldQuote": "Text",
+  "@wuduContinueAt": {
+    "placeholders": {
+      "step": {
+        "type": "int"
+      }
+    }
+  },
+  "@wuduStepCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "@illustrationChoice": {
+    "placeholders": {
+      "current": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  }
 }

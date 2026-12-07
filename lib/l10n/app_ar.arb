@@ -3,16 +3,13 @@
   "appTitle": "Barosalaada",
   "appTagline": "تعلّم الوضوء والصلاة",
   "madhhabLine": "على المذهب الشافعي",
-
   "navHome": "الرئيسية",
   "navWudu": "الوضوء",
   "navSalah": "الصلاة",
   "navTimes": "المواقيت",
-
   "languageTitle": "اختر اللغة",
   "languageSubtitle": "يمكنك تغييرها لاحقًا من الإعدادات.",
   "continueButton": "متابعة",
-
   "homeGreeting": "السلام عليكم",
   "homeSubtitle": "ماذا تريد أن تتعلم اليوم؟",
   "homeLearnWudu": "تعلّم الوضوء",
@@ -28,7 +25,6 @@
   "homeSettings": "الإعدادات",
   "homeSettingsDesc": "اللغة والمظهر والنص",
   "homeContinue": "تابع من حيث توقفت",
-
   "settingsTitle": "الإعدادات",
   "settingsLanguage": "اللغة",
   "settingsAppearance": "المظهر",
@@ -44,7 +40,6 @@
   "textSizeSmaller": "تصغير الخط",
   "textSizeLarger": "تكبير الخط",
   "textSizeSystemNote": "يُطبَّق أيضًا حجم الخط المحدد في جهازك.",
-
   "aboutPurpose": "يساعدك هذا التطبيق على تعلّم الوضوء والصلاة ومواقيتها على المذهب الشافعي، دون الحاجة إلى الإنترنت.",
   "aboutVersion": "الإصدار {version}",
   "aboutReviewTitle": "مراجعة المحتوى",
@@ -52,7 +47,6 @@
   "aboutPrivacyTitle": "الخصوصية",
   "aboutPrivacyBody": "لا تغادر أي بيانات جهازك. لا يستخدم التطبيق الإنترنت.",
   "aboutLicenses": "التراخيص",
-
   "devContentBanner": "محتوى تجريبي — للتطوير فقط. ليس حكمًا شرعيًا.",
   "devItemTitle": "عنصر تجريبي {number}",
   "devItemBody": "سيكتب العلماء النص الحقيقي ثم يُراجَع.",
@@ -66,7 +60,6 @@
   "devRakahNote": "عدد الركعات المعروض هنا بيانات تطوير ويجب مراجعته.",
   "illustrationPending": "الرسم قيد الإعداد",
   "illustrationPendingNote": "سيظهر هنا رسم معتمد من العلماء.",
-
   "classPillar": "ركن",
   "classObligatory": "فرض",
   "classCondition": "شرط",
@@ -81,19 +74,17 @@
   "classCorrectableMistake": "خطأ يمكن تداركه",
   "classScholarlyDifference": "خلاف فقهي",
   "classPending": "بانتظار المراجعة",
-
   "wuduTitle": "الوضوء",
   "wuduHubIntro": "تعلّم الوضوء على أجزاء صغيرة.",
   "wuduIntro": "مقدمة الوضوء",
   "wuduConditions": "شروط الوضوء",
   "wuduObligatory": "فروض الوضوء",
   "wuduSunnah": "سنن الوضوء",
-  "wuduGuide": "الوضوء خطوة بخطوة",
-  "wuduMistakes": "أخطاء الوضوء الشائعة",
+  "wuduGuide": "كيفية الوضوء",
+  "wuduMistakes": "أخطاء الوضوء",
   "wuduCompare": "الصحيح والخطأ",
   "wuduNullifiers": "نواقض الوضوء",
   "wuduDua": "الدعاء بعد الوضوء",
-
   "salahTitle": "الصلاة",
   "salahHubIntro": "تعلّم الصلاة والصلوات الخمس.",
   "salahIntro": "مقدمة الصلاة",
@@ -109,7 +100,6 @@
   "salahNullifiers": "مبطلات الصلاة",
   "salahSahw": "سجود السهو",
   "salahSahwGuide": "كيفية أدائه",
-
   "prayerFajr": "الفجر",
   "prayerDhuhr": "الظهر",
   "prayerAsr": "العصر",
@@ -120,7 +110,6 @@
   "prayerStart": "ابدأ التعلم",
   "prayerChooseRakah": "اختر الركعة",
   "prayerTimeLink": "وقت هذه الصلاة",
-
   "stepProgress": "الخطوة {current} من {total}",
   "previous": "السابق",
   "next": "التالي",
@@ -132,7 +121,6 @@
   "nextPrayer": "الصلاة التالية",
   "translationLabel": "الترجمة",
   "arabicLabel": "النص العربي",
-
   "referencesTitle": "المراجع",
   "referencesSearch": "ابحث في المراجع",
   "referencesEmpty": "لا توجد نتائج",
@@ -144,19 +132,16 @@
   "referenceFieldStatus": "حالة المراجعة",
   "pendingValue": "قيد الانتظار",
   "openReference": "افتح المرجع",
-
   "compareCorrect": "صحيح",
   "compareIncorrect": "خطأ",
   "compareExplanation": "الشرح",
   "compareConsequence": "الأثر الشرعي",
-
   "audioPlay": "استمع",
   "audioPause": "إيقاف مؤقت",
   "audioReplay": "إعادة",
   "audioLoading": "جارٍ التحميل…",
   "audioUnavailable": "لا يوجد تسجيل معتمد بعد",
   "audioError": "تعذّر تشغيل الصوت",
-
   "timesTitle": "مواقيت الصلاة",
   "timesIntro": "تعرّف على العلامات الطبيعية لكل وقت صلاة.",
   "timesDisclaimer": "يعلّم هذا التطبيق العلامات فقط. خذ المواقيت الفعلية من تقويم محلي موثوق أو من مسجدك.",
@@ -174,10 +159,8 @@
   "phaseSunset": "الغروب",
   "phaseTwilight": "الشفق الأحمر",
   "phaseDarkNight": "الظلام التام",
-
   "mistakesTitle": "الأخطاء الشائعة",
   "mistakesIntro": "الأخطاء الشائعة في الوضوء والصلاة.",
-
   "notFoundTitle": "الصفحة غير موجودة",
   "notFoundBody": "ربما نُقلت هذه الصفحة.",
   "goHome": "العودة إلى الرئيسية",
@@ -185,5 +168,30 @@
   "retry": "حاول مجددًا",
   "emptyTitle": "لا يوجد شيء بعد",
   "emptyBody": "سيظهر المحتوى المعتمد هنا.",
-  "comingSoon": "قريبًا"
+  "comingSoon": "قريبًا",
+  "wuduModeEssential": "الوضوء: الفروض",
+  "wuduModeComplete": "الوضوء: الفروض والسنن",
+  "wuduModeHeading": "اختر طريقة التعلم",
+  "wuduStart": "ابدأ",
+  "wuduContinueAt": "تابع من الخطوة {step}",
+  "wuduRestart": "ابدأ من جديد",
+  "wuduRestarted": "مُسح التقدم في هذه الطريقة، ولم تتغير تفضيلاتك.",
+  "wuduStepsHeading": "الخطوات",
+  "wuduStepCount": "{count} خطوات",
+  "wuduStepDone": "مكتملة",
+  "wuduMinimumLabel": "الواجب (الحد الأدنى)",
+  "wuduCompleteLabel": "الصفة الكاملة",
+  "wuduValidityLabel": "الحدود والصحة",
+  "wuduMovementLabel": "الحركة",
+  "illustrationChoice": "الرسم {current} من {total}",
+  "wuduCompleteTitle": "أكملت درس الوضوء",
+  "wuduCompleteDisclaimer": "إكمال هذا الدرس للتعلم فقط، ولا يثبت صحة وضوئك الفعلي.",
+  "wuduRepeatGuide": "أعد دليل الوضوء",
+  "wuduGoToSalah": "انتقل إلى تعلم الصلاة",
+  "contentPreviewBanner": "مسودة بمساعدة الذكاء الاصطناعي، لم يراجعها العلماء ولم يعتمدوها. للتطوير فقط، فلا تعمل بها دون سؤال عالم.",
+  "contentPendingTitle": "بانتظار اعتماد العلماء",
+  "contentPendingBody": "يُفتح هذا القسم بعد مراجعة العلماء للمحتوى واعتماده.",
+  "locatorUnverified": "غير موثق (يجب أن يتحقق منه مراجع)",
+  "locatorVerified": "موثق",
+  "referenceFieldQuote": "النص"
 }

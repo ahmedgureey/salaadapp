@@ -268,16 +268,16 @@ class AppLocalizationsEn extends AppLocalizations {
   String get wuduConditions => 'Conditions of Wudu';
 
   @override
-  String get wuduObligatory => 'Obligatory acts';
+  String get wuduObligatory => 'Obligatory Acts of Wudu';
 
   @override
-  String get wuduSunnah => 'Sunnah acts';
+  String get wuduSunnah => 'Sunnah Acts of Wudu';
 
   @override
-  String get wuduGuide => 'Step-by-step Wudu';
+  String get wuduGuide => 'How to Perform Wudu';
 
   @override
-  String get wuduMistakes => 'Common Wudu mistakes';
+  String get wuduMistakes => 'Common Wudu Mistakes';
 
   @override
   String get wuduCompare => 'Correct vs. incorrect';
@@ -286,7 +286,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get wuduNullifiers => 'Nullifiers of Wudu';
 
   @override
-  String get wuduDua => 'Supplication after Wudu';
+  String get wuduDua => 'Supplication After Wudu';
 
   @override
   String get salahTitle => 'Salah';
@@ -555,4 +555,89 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get comingSoon => 'Coming soon';
+
+  @override
+  String get wuduModeEssential => 'Wudu: Obligatory acts';
+
+  @override
+  String get wuduModeComplete => 'Wudu: Obligatory and Sunnah';
+
+  @override
+  String get wuduModeHeading => 'Choose a learning mode';
+
+  @override
+  String get wuduStart => 'Start';
+
+  @override
+  String wuduContinueAt(int step) {
+    return 'Continue at step $step';
+  }
+
+  @override
+  String get wuduRestart => 'Restart';
+
+  @override
+  String get wuduRestarted =>
+      'Progress for this mode was cleared. Your preferences are unchanged.';
+
+  @override
+  String get wuduStepsHeading => 'Steps';
+
+  @override
+  String wuduStepCount(int count) {
+    return '$count steps';
+  }
+
+  @override
+  String get wuduStepDone => 'Completed';
+
+  @override
+  String get wuduMinimumLabel => 'What is required (minimum)';
+
+  @override
+  String get wuduCompleteLabel => 'Complete form';
+
+  @override
+  String get wuduValidityLabel => 'Boundaries and validity';
+
+  @override
+  String get wuduMovementLabel => 'Movement';
+
+  @override
+  String illustrationChoice(int current, int total) {
+    return 'Illustration $current of $total';
+  }
+
+  @override
+  String get wuduCompleteTitle => 'You have completed the Wudu lesson';
+
+  @override
+  String get wuduCompleteDisclaimer =>
+      'Completing this lesson is for learning only. It does not confirm that your actual wudu is valid.';
+
+  @override
+  String get wuduRepeatGuide => 'Repeat the Wudu guide';
+
+  @override
+  String get wuduGoToSalah => 'Go to Salah learning';
+
+  @override
+  String get contentPreviewBanner =>
+      'AI-assisted draft, not checked or approved by scholars. Development only. Do not act on it without asking a scholar.';
+
+  @override
+  String get contentPendingTitle => 'Awaiting scholarly approval';
+
+  @override
+  String get contentPendingBody =>
+      'This section opens once scholars have reviewed and approved the content.';
+
+  @override
+  String get locatorUnverified => 'Not verified (a reviewer must check it)';
+
+  @override
+  String get locatorVerified => 'Verified';
+
+  @override
+  String get referenceFieldQuote => 'Text';
 }

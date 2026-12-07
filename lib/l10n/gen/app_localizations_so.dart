@@ -229,7 +229,7 @@ class AppLocalizationsSo extends AppLocalizations {
   String get classSunnahAbad => 'Sunne (ab\'aad)';
 
   @override
-  String get classSunnah => 'Sunne';
+  String get classSunnah => 'Sunno';
 
   @override
   String get classRecommended => 'La jecel yahay';
@@ -262,31 +262,31 @@ class AppLocalizationsSo extends AppLocalizations {
   String get wuduHubIntro => 'Baro weysada qaybo yaryar.';
 
   @override
-  String get wuduIntro => 'Hordhaca weysada';
+  String get wuduIntro => 'Hordhaca Weysada';
 
   @override
-  String get wuduConditions => 'Shuruudaha weysada';
+  String get wuduConditions => 'Shuruudaha Weysada';
 
   @override
-  String get wuduObligatory => 'Faraa\'idka weysada';
+  String get wuduObligatory => 'Faralka Weysada';
 
   @override
-  String get wuduSunnah => 'Sunnooyinka weysada';
+  String get wuduSunnah => 'Sunnada Weysada';
 
   @override
-  String get wuduGuide => 'Weysada tallaabo-tallaabo';
+  String get wuduGuide => 'Sida Loo Weysaysto';
 
   @override
-  String get wuduMistakes => 'Khaladaadka weysada';
+  String get wuduMistakes => 'Khaladaadka Weysada';
 
   @override
   String get wuduCompare => 'Sax iyo khalad';
 
   @override
-  String get wuduNullifiers => 'Waxyaabaha burisa weysada';
+  String get wuduNullifiers => 'Waxyaabaha Weysada Buriya';
 
   @override
-  String get wuduDua => 'Ducada weysada kadib';
+  String get wuduDua => 'Ducada Weysada Kadib';
 
   @override
   String get salahTitle => 'Salaadda';
@@ -555,4 +555,89 @@ class AppLocalizationsSo extends AppLocalizations {
 
   @override
   String get comingSoon => 'Dhowaan';
+
+  @override
+  String get wuduModeEssential => 'Weyso: Faralka';
+
+  @override
+  String get wuduModeComplete => 'Weyso: Faral iyo Sunno';
+
+  @override
+  String get wuduModeHeading => 'Dooro habka waxbarashada';
+
+  @override
+  String get wuduStart => 'Bilow';
+
+  @override
+  String wuduContinueAt(int step) {
+    return 'Ka sii wad tallaabo $step';
+  }
+
+  @override
+  String get wuduRestart => 'Dib u bilow';
+
+  @override
+  String get wuduRestarted =>
+      'Horumarka habkan waa la tirtiray. Dookhyadaada lama beddelin.';
+
+  @override
+  String get wuduStepsHeading => 'Tallaabooyinka';
+
+  @override
+  String wuduStepCount(int count) {
+    return '$count tallaabo';
+  }
+
+  @override
+  String get wuduStepDone => 'La dhammeeyay';
+
+  @override
+  String get wuduMinimumLabel => 'Waxa waajibka ah (ugu yar)';
+
+  @override
+  String get wuduCompleteLabel => 'Sida dhammaystiran';
+
+  @override
+  String get wuduValidityLabel => 'Xuduudda iyo ansaxnaanta';
+
+  @override
+  String get wuduMovementLabel => 'Dhaqdhaqaaqa';
+
+  @override
+  String illustrationChoice(int current, int total) {
+    return 'Sawir $current / $total';
+  }
+
+  @override
+  String get wuduCompleteTitle => 'Waad dhammaysay casharka weysada';
+
+  @override
+  String get wuduCompleteDisclaimer =>
+      'Dhammaystirka casharkan waa waxbarasho oo keliya. Ma caddaynayo in weysadaada dhabta ahi ansax tahay.';
+
+  @override
+  String get wuduRepeatGuide => 'Ku celi casharka weysada';
+
+  @override
+  String get wuduGoToSalah => 'U gudub barashada salaadda';
+
+  @override
+  String get contentPreviewBanner =>
+      'Qabyo AI ah oo aan culimo hubin ama ansixin. Horumarin oo keliya. Ha ku dhaqmin adigoon culimo weydiin.';
+
+  @override
+  String get contentPendingTitle => 'Wuxuu sugayaa ansixinta culimada';
+
+  @override
+  String get contentPendingBody =>
+      'Qaybtan waxay furmaysaa marka culimo hubiyaan oo ansixiyaan nuxurka.';
+
+  @override
+  String get locatorUnverified => 'Lama xaqiijin (waa in tifaftire hubiyaa)';
+
+  @override
+  String get locatorVerified => 'La xaqiijiyay';
+
+  @override
+  String get referenceFieldQuote => 'Qoraalka';
 }

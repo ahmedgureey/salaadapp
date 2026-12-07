@@ -216,10 +216,10 @@ String buildMissingDoc(List<AssetSpec> assets, Map<String, Object?> manifest) {
     )
     ..writeln()
     ..writeln(
-      '1. **Go\'aanka milkiilaha (2026-12-07):** sawirrada qofka leh waxaa samaynaya **sawir-qaade qof ah**. AI looma isticmaalo; shuruudda **CI-08** (REQUIREMENTS.md) way taagan tahay.',
+      '1. **Go\'aanka milkiilaha (2026-12-07):** sawirrada qofka leh waxaa lagu samaynayaa **AI** (go\'aankii hore ee sawir-qaadaha waa la beddelay; CI-08 waa la cusboonaysiiyay). Qabyada AI waxay ku jiraan `art_drafts/ai/` (`art_drafts/AI_DRAFT_LOG.md`), app-kana ma galaan ilaa dib-u-eegis muuqaal iyo culimo.',
     )
     ..writeln(
-      '2. Sawir-qaade weli lama shaqaalaysiin. Marka faylasha la keeno, ku dhig meelaha hoose oo orod `dart run tool/build_assets.dart`.',
+      '2. Credit-ka sawir-samaynta waa dhammaaday (2/73 qabyo ayaa la sameeyay). Marka faylasha la keeno, ku dhig meelaha hoose oo orod `dart run tool/build_assets.dart`.',
     )
     ..writeln()
     ..writeln(
@@ -290,7 +290,7 @@ String buildPromptsDoc(List<AssetSpec> assets) {
       '> Qeexidda muuqaal kasta (SCENE) waa Ingiriisi si sawir-qaade kasta u fahmo; sharaxaadda dukumeentiguna waa Soomaali.',
     )
     ..writeln(
-      '> **Go\'aan (2026-12-07):** sawirrada waxaa samaynaya **sawir-qaade qof ah** — AI looma isticmaalo (CI-08). Sawir kasta waa in dib-u-eege muuqaal ah iyo culimo ay ansixiyaan ka hor inta aan app-ka lagu darin.',
+      '> **Go\'aan (2026-12-07):** sawirrada waxaa lagu samaynayaa **AI** (CI-08 waa la cusboonaysiiyay); prompt-yada hoose ayaa la isticmaalayaa. Sawir kasta waa in dib-u-eege muuqaal ah iyo culimo ay ansixiyaan ka hor inta aan app-ka lagu darin.',
     )
     ..writeln()
     ..writeln('## Sida loo isticmaalo')

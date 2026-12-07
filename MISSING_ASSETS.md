@@ -4,8 +4,8 @@
 
 **71 sawir** ayaa maqan. Dhammaantood waa sawirro qof (WebP) ah. Lama samayn sababtoo ah:
 
-1. **Go'aanka milkiilaha (2026-12-07):** sawirrada qofka leh waxaa samaynaya **sawir-qaade qof ah**. AI looma isticmaalo; shuruudda **CI-08** (REQUIREMENTS.md) way taagan tahay.
-2. Sawir-qaade weli lama shaqaalaysiin. Marka faylasha la keeno, ku dhig meelaha hoose oo orod `dart run tool/build_assets.dart`.
+1. **Go'aanka milkiilaha (2026-12-07):** sawirrada qofka leh waxaa lagu samaynayaa **AI** (go'aankii hore ee sawir-qaadaha waa la beddelay; CI-08 waa la cusboonaysiiyay). Qabyada AI waxay ku jiraan `art_drafts/ai/` (`art_drafts/AI_DRAFT_LOG.md`), app-kana ma galaan ilaa dib-u-eegis muuqaal iyo culimo.
+2. Credit-ka sawir-samaynta waa dhammaaday (2/73 qabyo ayaa la sameeyay). Marka faylasha la keeno, ku dhig meelaha hoose oo orod `dart run tool/build_assets.dart`.
 
 Sawir kasta wuxuu leeyahay brief buuxa oo ku jira `ILLUSTRATION_PROMPTS.md`. Ilaa sawirka la helo oo la ansixiyo, app-ku wuxuu muujinayaa guddiga dhexdhexaadka ah ee "Sawirka waa la diyaarinayaa" (FR-LRN-15).
 

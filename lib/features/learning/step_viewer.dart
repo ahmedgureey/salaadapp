@@ -36,12 +36,20 @@ class StepViewerScreen extends ConsumerStatefulWidget {
   const StepViewerScreen({
     super.key,
     required this.title,
-    required this.steps,
+    this.steps = const <LearningStep>[],
     this.initialIndex = 0,
     this.positionKey,
     this.routeForIndex,
     this.completionAction,
-  });
+    this.stepCount,
+    this.pageBuilder,
+    this.onStepChanged,
+    this.onAdvance,
+    this.onFinish,
+  }) : assert(
+         pageBuilder == null || stepCount != null,
+         'pageBuilder needs stepCount',
+       );
 
   final String title;
   final List<LearningStep> steps;
@@ -53,6 +61,22 @@ class StepViewerScreen extends ConsumerStatefulWidget {
   final String Function(int index)? routeForIndex;
   final StepViewerAction? completionAction;
 
+  /// Number of pages when [pageBuilder] is used instead of [steps].
+  final int? stepCount;
+
+  /// Custom page content (e.g. the Wudu module). The app bar, progress,
+  /// swipe and Previous / Next bar stay shared.
+  final IndexedWidgetBuilder? pageBuilder;
+
+  /// Called whenever the visible step changes.
+  final ValueChanged<int>? onStepChanged;
+
+  /// Called when the learner presses Next (or Finish) on a step.
+  final ValueChanged<int>? onAdvance;
+
+  /// Replaces the built-in completion view, e.g. to open a completion screen.
+  final VoidCallback? onFinish;
+
   @override
   ConsumerState<StepViewerScreen> createState() => _StepViewerScreenState();
 }
@@ -62,7 +86,7 @@ class _StepViewerScreenState extends ConsumerState<StepViewerScreen> {
   late int _index;
   bool _completed = false;
 
-  int get _total => widget.steps.length;
+  int get _total => widget.stepCount ?? widget.steps.length;
 
   @override
   void initState() {
@@ -105,6 +129,10 @@ class _StepViewerScreenState extends ConsumerState<StepViewerScreen> {
   }
 
   void _finish() {
+    if (widget.onFinish != null) {
+      widget.onFinish!();
+      return;
+    }
     setState(() => _completed = true);
     if (widget.positionKey != null) {
       ref.read(settingsProvider.notifier).setLastPosition(null);
@@ -150,8 +178,10 @@ class _StepViewerScreenState extends ConsumerState<StepViewerScreen> {
               onPageChanged: (int i) {
                 setState(() => _index = i);
                 _savePosition();
+                widget.onStepChanged?.call(i);
               },
               itemBuilder: (BuildContext context, int i) =>
+                  widget.pageBuilder?.call(context, i) ??
                   _StepPage(step: widget.steps[i], index: i, total: _total),
             ),
       bottomNavigationBar: _completed
@@ -160,7 +190,14 @@ class _StepViewerScreenState extends ConsumerState<StepViewerScreen> {
               canGoBack: _index > 0,
               isLast: isLast,
               onPrevious: () => _goTo(_index - 1),
-              onNext: isLast ? _finish : () => _goTo(_index + 1),
+              onNext: () {
+                widget.onAdvance?.call(_index);
+                if (isLast) {
+                  _finish();
+                } else {
+                  _goTo(_index + 1);
+                }
+              },
             ),
     );
   }
@@ -224,6 +261,36 @@ class _StepPage extends StatelessWidget {
       const DevContentBanner(),
     ];
 
+    return StepPageLayout(
+      header: header,
+      illustration: (double maxHeight) => IllustrationView(
+        semanticLabel: step.illustrationLabel,
+        maxHeight: maxHeight,
+      ),
+      details: details,
+    );
+  }
+}
+
+/// Shared page layout of the learning screen: header, large illustration,
+/// then details. On wide screens the illustration sits on the start side and
+/// the text on the end side.
+class StepPageLayout extends StatelessWidget {
+  const StepPageLayout({
+    super.key,
+    required this.header,
+    required this.illustration,
+    required this.details,
+  });
+
+  final Widget header;
+
+  /// Builds the illustration area for the given maximum height.
+  final Widget Function(double maxHeight) illustration;
+  final List<Widget> details;
+
+  @override
+  Widget build(BuildContext context) {
     return LayoutBuilder(
       builder: (BuildContext context, BoxConstraints c) {
         final bool wide = c.maxWidth >= 720;
@@ -234,7 +301,6 @@ class _StepPage extends StatelessWidget {
           AppSpacing.lg,
         );
         if (wide) {
-          // Two panes: illustration on the start side, text on the end side.
           return Padding(
             padding: pad,
             child: Row(
@@ -243,9 +309,8 @@ class _StepPage extends StatelessWidget {
                 Expanded(
                   flex: 5,
                   child: Center(
-                    child: IllustrationView(
-                      semanticLabel: step.illustrationLabel,
-                      maxHeight: c.maxHeight - pad.vertical,
+                    child: SingleChildScrollView(
+                      child: illustration(c.maxHeight - pad.vertical),
                     ),
                   ),
                 ),
@@ -269,11 +334,8 @@ class _StepPage extends StatelessWidget {
           children: <Widget>[
             header,
             const SizedBox(height: AppSpacing.md),
-            IllustrationView(
-              semanticLabel: step.illustrationLabel,
-              // Primary visual element, capped so the text stays reachable.
-              maxHeight: c.maxHeight * 0.48,
-            ),
+            // Primary visual element, capped so the text stays reachable.
+            illustration(c.maxHeight * 0.48),
             const SizedBox(height: AppSpacing.md),
             ...details,
           ],

@@ -1,9 +1,13 @@
 import 'package:barosalaada/app/app.dart';
 import 'package:barosalaada/app/router/app_router.dart';
 import 'package:barosalaada/app/router/routes.dart';
+import 'package:barosalaada/core/content/content_channel.dart';
+import 'package:barosalaada/core/content/preview/wudu_preview.g.dart';
 import 'package:barosalaada/core/settings/settings_controller.dart';
+import 'package:barosalaada/features/wudu/data/wudu_repository.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:flutter_riverpod/misc.dart' show Override;
 import 'package:flutter_test/flutter_test.dart';
 import 'package:go_router/go_router.dart';
 import 'package:shared_preferences/shared_preferences.dart';
@@ -22,6 +26,11 @@ final List<String> allRoutes = <String>[
   Routes.wuduSunnah,
   Routes.wuduGuide(),
   Routes.wuduGuide(3),
+  Routes.wuduLearn,
+  Routes.wuduLearnStep('essential'),
+  Routes.wuduLearnStep('complete', 5),
+  Routes.wuduLearnDone('complete'),
+  Routes.referenceDetail('cit.quran.5_6'),
   Routes.wuduMistakes,
   Routes.wuduCompare,
   Routes.wuduCompareDetail('wudu.comparison.dev_1'),
@@ -93,6 +102,8 @@ Future<TestApp> pumpApp(
   Size size = const Size(400, 860),
   double systemTextScale = 1.0,
   Map<String, Object> extraPrefs = const <String, Object>{},
+  WuduContent? wuduContent,
+  List<Override> overrides = const <Override>[],
 }) async {
   SharedPreferences.setMockInitialValues(<String, Object>{
     'pref.locale': ?locale,
@@ -111,6 +122,10 @@ Future<TestApp> pumpApp(
     overrides: [
       sharedPreferencesProvider.overrideWithValue(prefs),
       initialLocationProvider.overrideWithValue(initial),
+      wuduContentProvider.overrideWith(
+        (Ref ref) async => wuduContent ?? previewWuduContent,
+      ),
+      ...overrides,
     ],
   );
   addTearDown(container.dispose);
@@ -125,6 +140,18 @@ Future<TestApp> pumpApp(
   await app.settle();
   return app;
 }
+
+/// The unapproved preview bundle, parsed once. Tests use it so that the
+/// Wudu screens have content; production builds never contain it.
+final WuduContent previewWuduContent = WuduContent.parse(
+  kWuduPreviewJson,
+  ContentChannel.preview,
+);
+
+/// What a production build shows today (nothing approved).
+final WuduContent releaseWuduContent = WuduContent.empty(
+  ContentChannel.release,
+);
 
 TextDirection directionAt(WidgetTester tester, Finder finder) =>
     Directionality.of(tester.element(finder));

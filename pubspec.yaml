@@ -31,5 +31,10 @@ flutter:
   # Religious illustrations (assets/images/wudu|salah|prayer_times) are added
   # here ONLY after scholarly approval; tool/build_assets.dart fails the
   # build if an unapproved illustration is registered (CI-06, CI-08).
+  #
+  # assets/app_content/ holds the RELEASE content bundle written by
+  # tool/build_app_content.dart: approved records only (CI-06). The raw
+  # draft folder is never registered.
   assets:
     - assets/images/icons/
+    - assets/app_content/
