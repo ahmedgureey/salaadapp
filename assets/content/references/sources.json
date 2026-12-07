@@ -1,0 +1,542 @@
+{
+  "schemaVersion": 1,
+  "file": "references/sources",
+  "note": "Source works only. Editions are NOT chosen yet: page and hadith numbers in citations.json must be checked against the edition a reviewer selects.",
+  "records": [
+    {
+      "id": "src.quran",
+      "type": "source",
+      "kind": "quran",
+      "title": {
+        "so": "Qur'aanka Kariimka ah",
+        "en": "The Noble Qur'an",
+        "ar": "القرآن الكريم"
+      },
+      "author": null,
+      "authorDeathHijri": null,
+      "edition": {
+        "chosen": false,
+        "recommendation": "Mushaf al-Madinah (King Fahd Complex), Hafs 'an 'Asim, licensed digital text",
+        "numberingScheme": "surah:ayah (Kufan count)"
+      },
+      "verification": {
+        "status": "source_verification_pending",
+        "preparedBy": "AI-assisted draft (Claude). Not a scholar. Not approved.",
+        "preparedAt": "2026-12-07",
+        "sourceCheckedBy": null,
+        "sourceCheckedAt": null,
+        "reviewer": null,
+        "reviewerQualification": null,
+        "approvedBy": [],
+        "approvalDate": null,
+        "translationReview": {
+          "so": "pending",
+          "en": "pending",
+          "ar": "pending"
+        },
+        "notes": null
+      }
+    },
+    {
+      "id": "src.bukhari",
+      "type": "source",
+      "kind": "hadith_collection",
+      "title": {
+        "so": "Saxiixul Bukhaari",
+        "en": "Sahih al-Bukhari",
+        "ar": "صحيح البخاري"
+      },
+      "author": {
+        "so": "Imaam Al-Bukhaari",
+        "en": "Imam al-Bukhari",
+        "ar": "الإمام محمد بن إسماعيل البخاري"
+      },
+      "authorDeathHijri": 256,
+      "edition": {
+        "chosen": false,
+        "recommendation": "Numbering as in Fath al-Bari / Dar Tawq al-Najah",
+        "numberingScheme": "Fu'ad 'Abd al-Baqi-compatible running number"
+      },
+      "verification": {
+        "status": "source_verification_pending",
+        "preparedBy": "AI-assisted draft (Claude). Not a scholar. Not approved.",
+        "preparedAt": "2026-12-07",
+        "sourceCheckedBy": null,
+        "sourceCheckedAt": null,
+        "reviewer": null,
+        "reviewerQualification": null,
+        "approvedBy": [],
+        "approvalDate": null,
+        "translationReview": {
+          "so": "pending",
+          "en": "pending",
+          "ar": "pending"
+        },
+        "notes": null
+      }
+    },
+    {
+      "id": "src.muslim",
+      "type": "source",
+      "kind": "hadith_collection",
+      "title": {
+        "so": "Saxiix Muslim",
+        "en": "Sahih Muslim",
+        "ar": "صحيح مسلم"
+      },
+      "author": {
+        "so": "Imaam Muslim",
+        "en": "Imam Muslim",
+        "ar": "الإمام مسلم بن الحجاج"
+      },
+      "authorDeathHijri": 261,
+      "edition": {
+        "chosen": false,
+        "recommendation": "Muhammad Fu'ad 'Abd al-Baqi edition",
+        "numberingScheme": "Fu'ad 'Abd al-Baqi main number"
+      },
+      "verification": {
+        "status": "source_verification_pending",
+        "preparedBy": "AI-assisted draft (Claude). Not a scholar. Not approved.",
+        "preparedAt": "2026-12-07",
+        "sourceCheckedBy": null,
+        "sourceCheckedAt": null,
+        "reviewer": null,
+        "reviewerQualification": null,
+        "approvedBy": [],
+        "approvalDate": null,
+        "translationReview": {
+          "so": "pending",
+          "en": "pending",
+          "ar": "pending"
+        },
+        "notes": null
+      }
+    },
+    {
+      "id": "src.abu_dawud",
+      "type": "source",
+      "kind": "hadith_collection",
+      "title": {
+        "so": "Sunan Abii Daawuud",
+        "en": "Sunan Abi Dawud",
+        "ar": "سنن أبي داود"
+      },
+      "author": {
+        "so": "Imaam Abuu Daawuud",
+        "en": "Imam Abu Dawud",
+        "ar": "الإمام أبو داود السجستاني"
+      },
+      "authorDeathHijri": 275,
+      "edition": {
+        "chosen": false,
+        "recommendation": "Muhyi al-Din 'Abd al-Hamid edition numbering",
+        "numberingScheme": "running number"
+      },
+      "verification": {
+        "status": "source_verification_pending",
+        "preparedBy": "AI-assisted draft (Claude). Not a scholar. Not approved.",
+        "preparedAt": "2026-12-07",
+        "sourceCheckedBy": null,
+        "sourceCheckedAt": null,
+        "reviewer": null,
+        "reviewerQualification": null,
+        "approvedBy": [],
+        "approvalDate": null,
+        "translationReview": {
+          "so": "pending",
+          "en": "pending",
+          "ar": "pending"
+        },
+        "notes": null
+      }
+    },
+    {
+      "id": "src.tirmidhi",
+      "type": "source",
+      "kind": "hadith_collection",
+      "title": {
+        "so": "Jaamicut Tirmidi",
+        "en": "Jami' al-Tirmidhi",
+        "ar": "جامع الترمذي"
+      },
+      "author": {
+        "so": "Imaam At-Tirmidi",
+        "en": "Imam al-Tirmidhi",
+        "ar": "الإمام أبو عيسى الترمذي"
+      },
+      "authorDeathHijri": 279,
+      "edition": {
+        "chosen": false,
+        "recommendation": "Ahmad Shakir edition numbering",
+        "numberingScheme": "running number"
+      },
+      "verification": {
+        "status": "source_verification_pending",
+        "preparedBy": "AI-assisted draft (Claude). Not a scholar. Not approved.",
+        "preparedAt": "2026-12-07",
+        "sourceCheckedBy": null,
+        "sourceCheckedAt": null,
+        "reviewer": null,
+        "reviewerQualification": null,
+        "approvedBy": [],
+        "approvalDate": null,
+        "translationReview": {
+          "so": "pending",
+          "en": "pending",
+          "ar": "pending"
+        },
+        "notes": null
+      }
+    },
+    {
+      "id": "src.nasai",
+      "type": "source",
+      "kind": "hadith_collection",
+      "title": {
+        "so": "Sunanun Nasaa'i",
+        "en": "Sunan al-Nasa'i",
+        "ar": "سنن النسائي"
+      },
+      "author": {
+        "so": "Imaam An-Nasaa'i",
+        "en": "Imam al-Nasa'i",
+        "ar": "الإمام أحمد بن شعيب النسائي"
+      },
+      "authorDeathHijri": 303,
+      "edition": {
+        "chosen": false,
+        "recommendation": "al-Mujtaba, Abu Ghuddah numbering",
+        "numberingScheme": "running number"
+      },
+      "verification": {
+        "status": "source_verification_pending",
+        "preparedBy": "AI-assisted draft (Claude). Not a scholar. Not approved.",
+        "preparedAt": "2026-12-07",
+        "sourceCheckedBy": null,
+        "sourceCheckedAt": null,
+        "reviewer": null,
+        "reviewerQualification": null,
+        "approvedBy": [],
+        "approvalDate": null,
+        "translationReview": {
+          "so": "pending",
+          "en": "pending",
+          "ar": "pending"
+        },
+        "notes": null
+      }
+    },
+    {
+      "id": "src.ibn_majah",
+      "type": "source",
+      "kind": "hadith_collection",
+      "title": {
+        "so": "Sunan Ibnu Maajah",
+        "en": "Sunan Ibn Majah",
+        "ar": "سنن ابن ماجه"
+      },
+      "author": {
+        "so": "Imaam Ibnu Maajah",
+        "en": "Imam Ibn Majah",
+        "ar": "الإمام ابن ماجه القزويني"
+      },
+      "authorDeathHijri": 273,
+      "edition": {
+        "chosen": false,
+        "recommendation": "Fu'ad 'Abd al-Baqi edition numbering",
+        "numberingScheme": "running number"
+      },
+      "verification": {
+        "status": "source_verification_pending",
+        "preparedBy": "AI-assisted draft (Claude). Not a scholar. Not approved.",
+        "preparedAt": "2026-12-07",
+        "sourceCheckedBy": null,
+        "sourceCheckedAt": null,
+        "reviewer": null,
+        "reviewerQualification": null,
+        "approvedBy": [],
+        "approvalDate": null,
+        "translationReview": {
+          "so": "pending",
+          "en": "pending",
+          "ar": "pending"
+        },
+        "notes": null
+      }
+    },
+    {
+      "id": "src.umm",
+      "type": "source",
+      "kind": "fiqh_text",
+      "title": {
+        "so": "Al-Umm",
+        "en": "al-Umm",
+        "ar": "الأم"
+      },
+      "author": {
+        "so": "Imaam Ash-Shaafici",
+        "en": "Imam al-Shafi'i",
+        "ar": "الإمام محمد بن إدريس الشافعي"
+      },
+      "authorDeathHijri": 204,
+      "madhhab": "shafii",
+      "edition": {
+        "chosen": false,
+        "recommendation": "Reviewer to select",
+        "numberingScheme": "volume/page"
+      },
+      "verification": {
+        "status": "source_verification_pending",
+        "preparedBy": "AI-assisted draft (Claude). Not a scholar. Not approved.",
+        "preparedAt": "2026-12-07",
+        "sourceCheckedBy": null,
+        "sourceCheckedAt": null,
+        "reviewer": null,
+        "reviewerQualification": null,
+        "approvedBy": [],
+        "approvalDate": null,
+        "translationReview": {
+          "so": "pending",
+          "en": "pending",
+          "ar": "pending"
+        },
+        "notes": null
+      }
+    },
+    {
+      "id": "src.majmu",
+      "type": "source",
+      "kind": "fiqh_commentary",
+      "title": {
+        "so": "Al-Majmuuc Sharxul Muhadhab",
+        "en": "al-Majmu' Sharh al-Muhadhdhab",
+        "ar": "المجموع شرح المهذب"
+      },
+      "author": {
+        "so": "Imaam An-Nawawi",
+        "en": "Imam al-Nawawi",
+        "ar": "الإمام يحيى بن شرف النووي"
+      },
+      "authorDeathHijri": 676,
+      "madhhab": "shafii",
+      "edition": {
+        "chosen": false,
+        "recommendation": "Reviewer to select",
+        "numberingScheme": "volume/page"
+      },
+      "verification": {
+        "status": "source_verification_pending",
+        "preparedBy": "AI-assisted draft (Claude). Not a scholar. Not approved.",
+        "preparedAt": "2026-12-07",
+        "sourceCheckedBy": null,
+        "sourceCheckedAt": null,
+        "reviewer": null,
+        "reviewerQualification": null,
+        "approvedBy": [],
+        "approvalDate": null,
+        "translationReview": {
+          "so": "pending",
+          "en": "pending",
+          "ar": "pending"
+        },
+        "notes": null
+      }
+    },
+    {
+      "id": "src.minhaj",
+      "type": "source",
+      "kind": "fiqh_text",
+      "title": {
+        "so": "Minhaajut Taalibiin",
+        "en": "Minhaj al-Talibin",
+        "ar": "منهاج الطالبين"
+      },
+      "author": {
+        "so": "Imaam An-Nawawi",
+        "en": "Imam al-Nawawi",
+        "ar": "الإمام يحيى بن شرف النووي"
+      },
+      "authorDeathHijri": 676,
+      "madhhab": "shafii",
+      "edition": {
+        "chosen": false,
+        "recommendation": "Reviewer to select",
+        "numberingScheme": "kitab/bab"
+      },
+      "verification": {
+        "status": "source_verification_pending",
+        "preparedBy": "AI-assisted draft (Claude). Not a scholar. Not approved.",
+        "preparedAt": "2026-12-07",
+        "sourceCheckedBy": null,
+        "sourceCheckedAt": null,
+        "reviewer": null,
+        "reviewerQualification": null,
+        "approvedBy": [],
+        "approvalDate": null,
+        "translationReview": {
+          "so": "pending",
+          "en": "pending",
+          "ar": "pending"
+        },
+        "notes": null
+      }
+    },
+    {
+      "id": "src.mughni",
+      "type": "source",
+      "kind": "fiqh_commentary",
+      "title": {
+        "so": "Mughnil Muxtaaj",
+        "en": "Mughni al-Muhtaj",
+        "ar": "مغني المحتاج"
+      },
+      "author": {
+        "so": "Al-Khadiib Ash-Sharbiini",
+        "en": "al-Khatib al-Shirbini",
+        "ar": "الخطيب الشربيني"
+      },
+      "authorDeathHijri": 977,
+      "madhhab": "shafii",
+      "edition": {
+        "chosen": false,
+        "recommendation": "Reviewer to select",
+        "numberingScheme": "volume/page"
+      },
+      "verification": {
+        "status": "source_verification_pending",
+        "preparedBy": "AI-assisted draft (Claude). Not a scholar. Not approved.",
+        "preparedAt": "2026-12-07",
+        "sourceCheckedBy": null,
+        "sourceCheckedAt": null,
+        "reviewer": null,
+        "reviewerQualification": null,
+        "approvedBy": [],
+        "approvalDate": null,
+        "translationReview": {
+          "so": "pending",
+          "en": "pending",
+          "ar": "pending"
+        },
+        "notes": null
+      }
+    },
+    {
+      "id": "src.fath_muin",
+      "type": "source",
+      "kind": "fiqh_text",
+      "title": {
+        "so": "Fatxul Mucayn",
+        "en": "Fath al-Mu'in",
+        "ar": "فتح المعين"
+      },
+      "author": {
+        "so": "Zaynud Diin Al-Malibaari",
+        "en": "Zayn al-Din al-Malibari",
+        "ar": "زين الدين المليباري"
+      },
+      "authorDeathHijri": null,
+      "madhhab": "shafii",
+      "edition": {
+        "chosen": false,
+        "recommendation": "Reviewer to select",
+        "numberingScheme": "bab/fasl"
+      },
+      "verification": {
+        "status": "source_verification_pending",
+        "preparedBy": "AI-assisted draft (Claude). Not a scholar. Not approved.",
+        "preparedAt": "2026-12-07",
+        "sourceCheckedBy": null,
+        "sourceCheckedAt": null,
+        "reviewer": null,
+        "reviewerQualification": null,
+        "approvedBy": [],
+        "approvalDate": null,
+        "translationReview": {
+          "so": "pending",
+          "en": "pending",
+          "ar": "pending"
+        },
+        "notes": null
+      }
+    },
+    {
+      "id": "src.safina",
+      "type": "source",
+      "kind": "fiqh_text",
+      "title": {
+        "so": "Safiinatun Najaa",
+        "en": "Safinat al-Naja",
+        "ar": "سفينة النجاة"
+      },
+      "author": {
+        "so": "Saalim bin Sumayr Al-Xadrami",
+        "en": "Salim ibn Sumayr al-Hadrami",
+        "ar": "سالم بن سمير الحضرمي"
+      },
+      "authorDeathHijri": null,
+      "madhhab": "shafii",
+      "edition": {
+        "chosen": false,
+        "recommendation": "Reviewer to select",
+        "numberingScheme": "fasl"
+      },
+      "verification": {
+        "status": "source_verification_pending",
+        "preparedBy": "AI-assisted draft (Claude). Not a scholar. Not approved.",
+        "preparedAt": "2026-12-07",
+        "sourceCheckedBy": null,
+        "sourceCheckedAt": null,
+        "reviewer": null,
+        "reviewerQualification": null,
+        "approvedBy": [],
+        "approvalDate": null,
+        "translationReview": {
+          "so": "pending",
+          "en": "pending",
+          "ar": "pending"
+        },
+        "notes": null
+      }
+    },
+    {
+      "id": "src.abu_shuja",
+      "type": "source",
+      "kind": "fiqh_text",
+      "title": {
+        "so": "Matnu Abii Shujaac (Al-Ghaayah wat-Taqriib)",
+        "en": "Matn Abi Shuja' (al-Ghayah wa al-Taqrib)",
+        "ar": "متن أبي شجاع (الغاية والتقريب)"
+      },
+      "author": {
+        "so": "Al-Qaadi Abuu Shujaac",
+        "en": "al-Qadi Abu Shuja'",
+        "ar": "القاضي أبو شجاع الأصفهاني"
+      },
+      "authorDeathHijri": null,
+      "madhhab": "shafii",
+      "edition": {
+        "chosen": false,
+        "recommendation": "Reviewer to select",
+        "numberingScheme": "kitab/fasl"
+      },
+      "verification": {
+        "status": "source_verification_pending",
+        "preparedBy": "AI-assisted draft (Claude). Not a scholar. Not approved.",
+        "preparedAt": "2026-12-07",
+        "sourceCheckedBy": null,
+        "sourceCheckedAt": null,
+        "reviewer": null,
+        "reviewerQualification": null,
+        "approvedBy": [],
+        "approvalDate": null,
+        "translationReview": {
+          "so": "pending",
+          "en": "pending",
+          "ar": "pending"
+        },
+        "notes": null
+      }
+    }
+  ]
+}

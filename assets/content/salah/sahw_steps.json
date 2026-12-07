@@ -1,0 +1,327 @@
+{
+  "schemaVersion": 1,
+  "file": "salah/sahw_steps",
+  "records": [
+    {
+      "id": "salah.guide.sahw",
+      "type": "guide",
+      "moduleId": "salah.module",
+      "title": {
+        "so": "Sujuudda sahwiga tallaabo-tallaabo",
+        "en": "Sujud al-sahw step by step",
+        "ar": "سجود السهو خطوة بخطوة"
+      },
+      "description": {
+        "so": "Qaabka sujuudda sahwiga sida qowlka cusub ee Shaaficiga: salaanta ka hor.",
+        "en": "How to perform sujud al-sahw per the Shafi'i new opinion: before the taslim.",
+        "ar": "كيفية سجود السهو على الجديد: قبل السلام."
+      },
+      "classification": "sunnah",
+      "madhhabPosition": "mutamad",
+      "stepIds": [
+        "salah.sahw.step.after_tashahhud",
+        "salah.sahw.step.first_sujud",
+        "salah.sahw.step.sitting",
+        "salah.sahw.step.second_sujud",
+        "salah.sahw.step.taslim"
+      ],
+      "citationIds": [
+        "cit.bukhari.sahw_ibn_buhaynah",
+        "cit.muslim.sahw_doubt",
+        "cit.minhaj.sahw"
+      ],
+      "verification": {
+        "status": "source_verification_pending",
+        "preparedBy": "AI-assisted draft (Claude). Not a scholar. Not approved.",
+        "preparedAt": "2026-12-07",
+        "sourceCheckedBy": null,
+        "sourceCheckedAt": null,
+        "reviewer": null,
+        "reviewerQualification": null,
+        "approvedBy": [],
+        "approvalDate": null,
+        "translationReview": {
+          "so": "pending",
+          "en": "pending",
+          "ar": "pending"
+        },
+        "notes": null
+      }
+    },
+    {
+      "id": "salah.sahw.step.after_tashahhud",
+      "type": "step",
+      "moduleId": "salah.module",
+      "stepNumber": 1,
+      "title": {
+        "so": "Dhammee tashahhudka iyo salliga",
+        "en": "Complete the tashahhud and salawat",
+        "ar": "أتمّ التشهد والصلاة على النبي ﷺ"
+      },
+      "description": {
+        "so": "Fadhiga dambe ku akhri tashahhudka iyo salliga Nabiga ﷺ sidii caadiga ahayd. Fadhiga waxaa sunno ah iftiraash, maadaama sujuud la sugayo.",
+        "en": "In the final sitting, recite the tashahhud and salawat as usual. Sit in iftirash, since prostrations are still due.",
+        "ar": "اقرأ التشهد والصلاة على النبي ﷺ كالمعتاد مفترشًا لأن عليه سجودًا."
+      },
+      "minimum": null,
+      "complete": null,
+      "classification": "rukn",
+      "madhhabPosition": "mutamad",
+      "validity": null,
+      "movement": {
+        "so": "Fadhi iftiraash ah.",
+        "en": "Iftirash sitting.",
+        "ar": "جلوس مفترش."
+      },
+      "recitationIds": [
+        "recitation.tashahhud_ibn_abbas",
+        "recitation.salawat_ibrahimiyyah"
+      ],
+      "illustrationId": null,
+      "illustrationSpecId": "ill.salah.tashahhud_first.main",
+      "audioId": null,
+      "citationIds": [
+        "cit.minhaj.sahw"
+      ],
+      "verification": {
+        "status": "source_verification_pending",
+        "preparedBy": "AI-assisted draft (Claude). Not a scholar. Not approved.",
+        "preparedAt": "2026-12-07",
+        "sourceCheckedBy": null,
+        "sourceCheckedAt": null,
+        "reviewer": null,
+        "reviewerQualification": null,
+        "approvedBy": [],
+        "approvalDate": null,
+        "translationReview": {
+          "so": "pending",
+          "en": "pending",
+          "ar": "pending"
+        },
+        "notes": null
+      }
+    },
+    {
+      "id": "salah.sahw.step.first_sujud",
+      "type": "step",
+      "moduleId": "salah.module",
+      "stepNumber": 2,
+      "title": {
+        "so": "Sujuudda sahwiga koowaad",
+        "en": "First prostration of sahw",
+        "ar": "سجدة السهو الأولى"
+      },
+      "description": {
+        "so": "Niyadda sahwiga qalbiga ku hay (qofka keligii tukanaya iyo imaamka), dheh «Allaahu akbar» oo u sujuud sida sujuudda salaadda.",
+        "en": "Intend sujud al-sahw in the heart (one praying alone and the imam), say «Allahu akbar» and prostrate as in the prayer.",
+        "ar": "انوِ سجود السهو بقلبك (للإمام والمنفرد)، وكبّر واسجد كسجود الصلاة."
+      },
+      "minimum": null,
+      "complete": null,
+      "classification": "sunnah",
+      "madhhabPosition": "mutamad",
+      "validity": null,
+      "movement": {
+        "so": "Fallaadh hoos u socota (fadhi → sujuud).",
+        "en": "Downward arrow (sitting → sujud).",
+        "ar": "سهم من الجلوس إلى السجود."
+      },
+      "recitationIds": [
+        "recitation.takbir",
+        "recitation.sujud_tasbih"
+      ],
+      "illustrationId": null,
+      "illustrationSpecId": "ill.salah.sujud.main",
+      "audioId": null,
+      "citationIds": [
+        "cit.bukhari.sahw_ibn_buhaynah",
+        "cit.minhaj.sahw"
+      ],
+      "openQuestions": [
+        "Scholar to confirm the requirement of intention for sujud al-sahw for the imam and the one praying alone, and what is said in it (the jurists mention the glorification of sujud)."
+      ],
+      "verification": {
+        "status": "source_verification_pending",
+        "preparedBy": "AI-assisted draft (Claude). Not a scholar. Not approved.",
+        "preparedAt": "2026-12-07",
+        "sourceCheckedBy": null,
+        "sourceCheckedAt": null,
+        "reviewer": null,
+        "reviewerQualification": null,
+        "approvedBy": [],
+        "approvalDate": null,
+        "translationReview": {
+          "so": "pending",
+          "en": "pending",
+          "ar": "pending"
+        },
+        "notes": null
+      }
+    },
+    {
+      "id": "salah.sahw.step.sitting",
+      "type": "step",
+      "moduleId": "salah.module",
+      "stepNumber": 3,
+      "title": {
+        "so": "Fadhiga labada sujuud dhexdooda",
+        "en": "Sitting between them",
+        "ar": "الجلوس بينهما"
+      },
+      "description": {
+        "so": "Dheh «Allaahu akbar» oo fadhiiso, deg.",
+        "en": "Say «Allahu akbar», sit and be still.",
+        "ar": "كبّر واجلس مطمئنًا."
+      },
+      "minimum": null,
+      "complete": null,
+      "classification": "sunnah",
+      "madhhabPosition": "mutamad",
+      "validity": null,
+      "movement": {
+        "so": "Fallaadh kor u socota (sujuud → fadhi).",
+        "en": "Upward arrow (sujud → sitting).",
+        "ar": "سهم من السجود إلى الجلوس."
+      },
+      "recitationIds": [
+        "recitation.takbir"
+      ],
+      "illustrationId": null,
+      "illustrationSpecId": "ill.salah.jalsa.main",
+      "audioId": null,
+      "citationIds": [
+        "cit.minhaj.sahw"
+      ],
+      "verification": {
+        "status": "source_verification_pending",
+        "preparedBy": "AI-assisted draft (Claude). Not a scholar. Not approved.",
+        "preparedAt": "2026-12-07",
+        "sourceCheckedBy": null,
+        "sourceCheckedAt": null,
+        "reviewer": null,
+        "reviewerQualification": null,
+        "approvedBy": [],
+        "approvalDate": null,
+        "translationReview": {
+          "so": "pending",
+          "en": "pending",
+          "ar": "pending"
+        },
+        "notes": null
+      }
+    },
+    {
+      "id": "salah.sahw.step.second_sujud",
+      "type": "step",
+      "moduleId": "salah.module",
+      "stepNumber": 4,
+      "title": {
+        "so": "Sujuudda sahwiga labaad",
+        "en": "Second prostration of sahw",
+        "ar": "سجدة السهو الثانية"
+      },
+      "description": {
+        "so": "Dheh «Allaahu akbar» oo mar kale u sujuud, kadib fadhiiso.",
+        "en": "Say «Allahu akbar» and prostrate again, then sit up.",
+        "ar": "كبّر واسجد ثانية ثم اجلس."
+      },
+      "minimum": null,
+      "complete": null,
+      "classification": "sunnah",
+      "madhhabPosition": "mutamad",
+      "validity": null,
+      "movement": {
+        "so": "Fallaadh hoos u socota, kadib kor.",
+        "en": "Downward arrow, then upward.",
+        "ar": "سهم إلى أسفل ثم إلى أعلى."
+      },
+      "recitationIds": [
+        "recitation.takbir",
+        "recitation.sujud_tasbih"
+      ],
+      "illustrationId": null,
+      "illustrationSpecId": "ill.salah.sujud.main",
+      "audioId": null,
+      "citationIds": [
+        "cit.minhaj.sahw"
+      ],
+      "verification": {
+        "status": "source_verification_pending",
+        "preparedBy": "AI-assisted draft (Claude). Not a scholar. Not approved.",
+        "preparedAt": "2026-12-07",
+        "sourceCheckedBy": null,
+        "sourceCheckedAt": null,
+        "reviewer": null,
+        "reviewerQualification": null,
+        "approvedBy": [],
+        "approvalDate": null,
+        "translationReview": {
+          "so": "pending",
+          "en": "pending",
+          "ar": "pending"
+        },
+        "notes": null
+      }
+    },
+    {
+      "id": "salah.sahw.step.taslim",
+      "type": "step",
+      "moduleId": "salah.module",
+      "stepNumber": 5,
+      "title": {
+        "so": "Salaanta",
+        "en": "Taslim",
+        "ar": "السلام"
+      },
+      "description": {
+        "so": "Salaan midig iyo bidix. Salaaddu way dhammaatay.",
+        "en": "Give taslim to the right and left. The prayer is complete.",
+        "ar": "سلّم يمينًا وشمالًا، وتمت الصلاة."
+      },
+      "minimum": {
+        "so": "«Assalaamu calaykum» midig.",
+        "en": "«al-salamu 'alaykum» to the right.",
+        "ar": "«السلام عليكم» يمينًا."
+      },
+      "complete": {
+        "so": "Labada salaan.",
+        "en": "Both taslims.",
+        "ar": "التسليمتان."
+      },
+      "classification": "rukn",
+      "madhhabPosition": "mutamad",
+      "validity": null,
+      "movement": {
+        "so": "Madaxa midig, kadib bidix.",
+        "en": "Head right, then left.",
+        "ar": "الالتفات يمينًا ثم شمالًا."
+      },
+      "recitationIds": [
+        "recitation.taslim"
+      ],
+      "illustrationId": null,
+      "illustrationSpecId": "ill.salah.taslim.main",
+      "audioId": null,
+      "citationIds": [
+        "cit.muslim.taslim_two_sides"
+      ],
+      "verification": {
+        "status": "source_verification_pending",
+        "preparedBy": "AI-assisted draft (Claude). Not a scholar. Not approved.",
+        "preparedAt": "2026-12-07",
+        "sourceCheckedBy": null,
+        "sourceCheckedAt": null,
+        "reviewer": null,
+        "reviewerQualification": null,
+        "approvedBy": [],
+        "approvalDate": null,
+        "translationReview": {
+          "so": "pending",
+          "en": "pending",
+          "ar": "pending"
+        },
+        "notes": null
+      }
+    }
+  ]
+}

@@ -1,0 +1,1770 @@
+{
+  "schemaVersion": 1,
+  "file": "salah/salah_topics",
+  "records": [
+    {
+      "id": "salah.module",
+      "type": "module",
+      "moduleId": "salah.module",
+      "title": {
+        "so": "Barashada Salaadda",
+        "en": "Learning Salah",
+        "ar": "تعلم الصلاة"
+      },
+      "description": {
+        "so": "Salaadda sida madhabka Imaam Shaafici: shuruudaha, rukumada, sunnooyinka, waxyaabaha burinaya iyo shanta salaadood rakcad-rakcad.",
+        "en": "Salah according to the Shafi'i school: conditions, pillars, sunnahs, invalidators and the five prayers rak'ah by rak'ah.",
+        "ar": "الصلاة على مذهب الشافعي: شروطها وأركانها وسننها ومبطلاتها والصلوات الخمس ركعة ركعة."
+      },
+      "classification": "informational",
+      "madhhabPosition": "not_applicable",
+      "topicIds": [
+        "salah.topic.intro",
+        "salah.topic.obligation",
+        "salah.topic.conditions",
+        "salah.topic.pillars",
+        "salah.topic.sunnah",
+        "salah.topic.tumaninah",
+        "salah.topic.nullifiers",
+        "salah.topic.disliked",
+        "salah.topic.sahw",
+        "salah.topic.prayers",
+        "salah.topic.mistakes"
+      ],
+      "guideIds": [
+        "salah.guide.sahw"
+      ],
+      "citationIds": [],
+      "verification": {
+        "status": "source_verification_pending",
+        "preparedBy": "AI-assisted draft (Claude). Not a scholar. Not approved.",
+        "preparedAt": "2026-12-07",
+        "sourceCheckedBy": null,
+        "sourceCheckedAt": null,
+        "reviewer": null,
+        "reviewerQualification": null,
+        "approvedBy": [],
+        "approvalDate": null,
+        "translationReview": {
+          "so": "pending",
+          "en": "pending",
+          "ar": "pending"
+        },
+        "notes": null
+      }
+    },
+    {
+      "id": "salah.topic.intro",
+      "type": "topic",
+      "moduleId": "salah.module",
+      "title": {
+        "so": "Hordhac: waa maxay salaaddu?",
+        "en": "Introduction: what is salah?",
+        "ar": "مقدمة: ما الصلاة؟"
+      },
+      "description": {
+        "so": "Macnaha salaadda iyo muhiimaddeeda.",
+        "en": "Meaning and importance of salah.",
+        "ar": "معنى الصلاة وأهميتها."
+      },
+      "classification": "informational",
+      "madhhabPosition": "not_applicable",
+      "itemIds": [
+        "salah.item.definition",
+        "salah.item.importance"
+      ],
+      "citationIds": [],
+      "verification": {
+        "status": "source_verification_pending",
+        "preparedBy": "AI-assisted draft (Claude). Not a scholar. Not approved.",
+        "preparedAt": "2026-12-07",
+        "sourceCheckedBy": null,
+        "sourceCheckedAt": null,
+        "reviewer": null,
+        "reviewerQualification": null,
+        "approvedBy": [],
+        "approvalDate": null,
+        "translationReview": {
+          "so": "pending",
+          "en": "pending",
+          "ar": "pending"
+        },
+        "notes": null
+      }
+    },
+    {
+      "id": "salah.topic.obligation",
+      "type": "topic",
+      "moduleId": "salah.module",
+      "title": {
+        "so": "Shuruudaha waajibnimada",
+        "en": "Conditions of obligation",
+        "ar": "شروط وجوب الصلاة"
+      },
+      "description": {
+        "so": "Ayaa salaaddu ku waajibtaa?",
+        "en": "Who is required to pray?",
+        "ar": "على من تجب الصلاة؟"
+      },
+      "classification": "informational",
+      "madhhabPosition": "not_applicable",
+      "itemIds": [
+        "salah.item.obligation_conditions",
+        "salah.item.children"
+      ],
+      "citationIds": [],
+      "verification": {
+        "status": "source_verification_pending",
+        "preparedBy": "AI-assisted draft (Claude). Not a scholar. Not approved.",
+        "preparedAt": "2026-12-07",
+        "sourceCheckedBy": null,
+        "sourceCheckedAt": null,
+        "reviewer": null,
+        "reviewerQualification": null,
+        "approvedBy": [],
+        "approvalDate": null,
+        "translationReview": {
+          "so": "pending",
+          "en": "pending",
+          "ar": "pending"
+        },
+        "notes": null
+      }
+    },
+    {
+      "id": "salah.topic.conditions",
+      "type": "topic",
+      "moduleId": "salah.module",
+      "title": {
+        "so": "Shuruudaha ansaxnimada",
+        "en": "Conditions of validity",
+        "ar": "شروط صحة الصلاة"
+      },
+      "description": {
+        "so": "Waxyaabaha salaaddu aysan ku ansaxayn la'aantood.",
+        "en": "What the prayer cannot be valid without.",
+        "ar": "ما لا تصح الصلاة إلا به."
+      },
+      "classification": "informational",
+      "madhhabPosition": "not_applicable",
+      "itemIds": [
+        "salah.item.validity_conditions"
+      ],
+      "citationIds": [],
+      "verification": {
+        "status": "source_verification_pending",
+        "preparedBy": "AI-assisted draft (Claude). Not a scholar. Not approved.",
+        "preparedAt": "2026-12-07",
+        "sourceCheckedBy": null,
+        "sourceCheckedAt": null,
+        "reviewer": null,
+        "reviewerQualification": null,
+        "approvedBy": [],
+        "approvalDate": null,
+        "translationReview": {
+          "so": "pending",
+          "en": "pending",
+          "ar": "pending"
+        },
+        "notes": null
+      }
+    },
+    {
+      "id": "salah.topic.pillars",
+      "type": "topic",
+      "moduleId": "salah.module",
+      "title": {
+        "so": "Rukumada salaadda",
+        "en": "Pillars of salah",
+        "ar": "أركان الصلاة"
+      },
+      "description": {
+        "so": "Qaybaha salaadda; mid haddii laga tago salaaddu ma ansaxdo.",
+        "en": "The essential parts; if one is missing the prayer is not valid.",
+        "ar": "أجزاء الصلاة التي لا تصح بدونها."
+      },
+      "classification": "informational",
+      "madhhabPosition": "not_applicable",
+      "itemIds": [
+        "salah.item.pillars"
+      ],
+      "citationIds": [],
+      "verification": {
+        "status": "source_verification_pending",
+        "preparedBy": "AI-assisted draft (Claude). Not a scholar. Not approved.",
+        "preparedAt": "2026-12-07",
+        "sourceCheckedBy": null,
+        "sourceCheckedAt": null,
+        "reviewer": null,
+        "reviewerQualification": null,
+        "approvedBy": [],
+        "approvalDate": null,
+        "translationReview": {
+          "so": "pending",
+          "en": "pending",
+          "ar": "pending"
+        },
+        "notes": null
+      }
+    },
+    {
+      "id": "salah.topic.sunnah",
+      "type": "topic",
+      "moduleId": "salah.module",
+      "title": {
+        "so": "Sunnooyinka salaadda: Abcaad iyo Hay'aat",
+        "en": "Sunnahs of salah: Ab'ad and Hay'at",
+        "ar": "سنن الصلاة: الأبعاض والهيئات"
+      },
+      "description": {
+        "so": "Labada nooc ee sunnooyinka iyo farqiga u dhexeeya.",
+        "en": "The two kinds of sunnah and the difference between them.",
+        "ar": "نوعا السنن والفرق بينهما."
+      },
+      "classification": "informational",
+      "madhhabPosition": "not_applicable",
+      "itemIds": [
+        "salah.item.abad",
+        "salah.item.hayat"
+      ],
+      "citationIds": [],
+      "verification": {
+        "status": "source_verification_pending",
+        "preparedBy": "AI-assisted draft (Claude). Not a scholar. Not approved.",
+        "preparedAt": "2026-12-07",
+        "sourceCheckedBy": null,
+        "sourceCheckedAt": null,
+        "reviewer": null,
+        "reviewerQualification": null,
+        "approvedBy": [],
+        "approvalDate": null,
+        "translationReview": {
+          "so": "pending",
+          "en": "pending",
+          "ar": "pending"
+        },
+        "notes": null
+      }
+    },
+    {
+      "id": "salah.topic.tumaninah",
+      "type": "topic",
+      "moduleId": "salah.module",
+      "title": {
+        "so": "Degganaanta (tumaniino)",
+        "en": "Tranquility (tuma'ninah)",
+        "ar": "الطمأنينة"
+      },
+      "description": {
+        "so": "Rukun ku jira rukuuca, i'tidaalka, sujuudda iyo fadhiga.",
+        "en": "A pillar within ruku, i'tidal, sujud and the sitting.",
+        "ar": "ركن في الركوع والاعتدال والسجود والجلوس بين السجدتين."
+      },
+      "classification": "informational",
+      "madhhabPosition": "not_applicable",
+      "itemIds": [
+        "salah.item.tumaninah"
+      ],
+      "citationIds": [],
+      "verification": {
+        "status": "source_verification_pending",
+        "preparedBy": "AI-assisted draft (Claude). Not a scholar. Not approved.",
+        "preparedAt": "2026-12-07",
+        "sourceCheckedBy": null,
+        "sourceCheckedAt": null,
+        "reviewer": null,
+        "reviewerQualification": null,
+        "approvedBy": [],
+        "approvalDate": null,
+        "translationReview": {
+          "so": "pending",
+          "en": "pending",
+          "ar": "pending"
+        },
+        "notes": null
+      }
+    },
+    {
+      "id": "salah.topic.nullifiers",
+      "type": "topic",
+      "moduleId": "salah.module",
+      "title": {
+        "so": "Waxyaabaha salaadda burinaya",
+        "en": "Invalidators of salah",
+        "ar": "مبطلات الصلاة"
+      },
+      "description": {
+        "so": "Arrimaha salaadda jebiya.",
+        "en": "What breaks the prayer.",
+        "ar": "ما يبطل الصلاة."
+      },
+      "classification": "informational",
+      "madhhabPosition": "not_applicable",
+      "itemIds": [
+        "salah.item.invalidators",
+        "salah.item.excuses"
+      ],
+      "citationIds": [],
+      "verification": {
+        "status": "source_verification_pending",
+        "preparedBy": "AI-assisted draft (Claude). Not a scholar. Not approved.",
+        "preparedAt": "2026-12-07",
+        "sourceCheckedBy": null,
+        "sourceCheckedAt": null,
+        "reviewer": null,
+        "reviewerQualification": null,
+        "approvedBy": [],
+        "approvalDate": null,
+        "translationReview": {
+          "so": "pending",
+          "en": "pending",
+          "ar": "pending"
+        },
+        "notes": null
+      }
+    },
+    {
+      "id": "salah.topic.disliked",
+      "type": "topic",
+      "moduleId": "salah.module",
+      "title": {
+        "so": "Waxyaabaha salaadda ku makruuhka ah",
+        "en": "Disliked acts in salah",
+        "ar": "مكروهات الصلاة"
+      },
+      "description": {
+        "so": "Arrimo ajarka yareeya laakiin aan salaadda burin.",
+        "en": "Acts that reduce reward but do not invalidate the prayer.",
+        "ar": "أمور تنقص الأجر ولا تبطل الصلاة."
+      },
+      "classification": "informational",
+      "madhhabPosition": "not_applicable",
+      "itemIds": [
+        "salah.item.disliked"
+      ],
+      "citationIds": [],
+      "verification": {
+        "status": "source_verification_pending",
+        "preparedBy": "AI-assisted draft (Claude). Not a scholar. Not approved.",
+        "preparedAt": "2026-12-07",
+        "sourceCheckedBy": null,
+        "sourceCheckedAt": null,
+        "reviewer": null,
+        "reviewerQualification": null,
+        "approvedBy": [],
+        "approvalDate": null,
+        "translationReview": {
+          "so": "pending",
+          "en": "pending",
+          "ar": "pending"
+        },
+        "notes": null
+      }
+    },
+    {
+      "id": "salah.topic.sahw",
+      "type": "topic",
+      "moduleId": "salah.module",
+      "title": {
+        "so": "Sujuudda halmaanka (sahwi)",
+        "en": "Prostration of forgetfulness (sujud al-sahw)",
+        "ar": "سجود السهو"
+      },
+      "description": {
+        "so": "Xukunkeeda, sababaheeda iyo qaabkeeda.",
+        "en": "Its ruling, causes and method.",
+        "ar": "حكمه وأسبابه وكيفيته."
+      },
+      "classification": "informational",
+      "madhhabPosition": "not_applicable",
+      "itemIds": [
+        "salah.item.sahw_ruling",
+        "salah.item.sahw_causes",
+        "salah.item.sahw_doubt_rakah"
+      ],
+      "citationIds": [],
+      "verification": {
+        "status": "source_verification_pending",
+        "preparedBy": "AI-assisted draft (Claude). Not a scholar. Not approved.",
+        "preparedAt": "2026-12-07",
+        "sourceCheckedBy": null,
+        "sourceCheckedAt": null,
+        "reviewer": null,
+        "reviewerQualification": null,
+        "approvedBy": [],
+        "approvalDate": null,
+        "translationReview": {
+          "so": "pending",
+          "en": "pending",
+          "ar": "pending"
+        },
+        "notes": null
+      }
+    },
+    {
+      "id": "salah.topic.prayers",
+      "type": "topic",
+      "moduleId": "salah.module",
+      "title": {
+        "so": "Shanta salaadood",
+        "en": "The five prayers",
+        "ar": "الصلوات الخمس"
+      },
+      "description": {
+        "so": "Salaad kasta rakcad-rakcad.",
+        "en": "Each prayer rak'ah by rak'ah.",
+        "ar": "كل صلاة ركعة ركعة."
+      },
+      "classification": "informational",
+      "madhhabPosition": "not_applicable",
+      "itemIds": [
+        "salah.prayer.fajr",
+        "salah.prayer.dhuhr",
+        "salah.prayer.asr",
+        "salah.prayer.maghrib",
+        "salah.prayer.isha"
+      ],
+      "citationIds": [],
+      "verification": {
+        "status": "source_verification_pending",
+        "preparedBy": "AI-assisted draft (Claude). Not a scholar. Not approved.",
+        "preparedAt": "2026-12-07",
+        "sourceCheckedBy": null,
+        "sourceCheckedAt": null,
+        "reviewer": null,
+        "reviewerQualification": null,
+        "approvedBy": [],
+        "approvalDate": null,
+        "translationReview": {
+          "so": "pending",
+          "en": "pending",
+          "ar": "pending"
+        },
+        "notes": null
+      }
+    },
+    {
+      "id": "salah.topic.mistakes",
+      "type": "topic",
+      "moduleId": "salah.module",
+      "title": {
+        "so": "Khaladaadka salaadda",
+        "en": "Common salah mistakes",
+        "ar": "أخطاء الصلاة الشائعة"
+      },
+      "description": {
+        "so": "Khaladaadka caadiga ah, saameyntooda iyo sixitaankooda.",
+        "en": "Common mistakes, their effect and correction.",
+        "ar": "الأخطاء الشائعة وأثرها وتصحيحها."
+      },
+      "classification": "informational",
+      "madhhabPosition": "not_applicable",
+      "itemIds": [
+        "salah.mistake.no_tumaninah",
+        "salah.mistake.fatiha_errors",
+        "salah.mistake.silent_without_tongue",
+        "salah.mistake.forehead_covered",
+        "salah.mistake.feet_lifted",
+        "salah.mistake.incomplete_itidal",
+        "salah.mistake.first_tashahhud_left",
+        "salah.mistake.returned_for_tashahhud",
+        "salah.mistake.qunut_left",
+        "salah.mistake.extra_rakah",
+        "salah.mistake.doubt_rakahs",
+        "salah.mistake.speech_forgetful",
+        "salah.mistake.excess_movement",
+        "salah.mistake.looking_around",
+        "salah.mistake.salawat_final_left",
+        "salah.mistake.sahw_for_hayah"
+      ],
+      "citationIds": [],
+      "verification": {
+        "status": "source_verification_pending",
+        "preparedBy": "AI-assisted draft (Claude). Not a scholar. Not approved.",
+        "preparedAt": "2026-12-07",
+        "sourceCheckedBy": null,
+        "sourceCheckedAt": null,
+        "reviewer": null,
+        "reviewerQualification": null,
+        "approvedBy": [],
+        "approvalDate": null,
+        "translationReview": {
+          "so": "pending",
+          "en": "pending",
+          "ar": "pending"
+        },
+        "notes": null
+      }
+    },
+    {
+      "id": "salah.item.definition",
+      "type": "item",
+      "moduleId": "salah.module",
+      "title": {
+        "so": "Macnaha salaadda",
+        "en": "Definition of salah",
+        "ar": "تعريف الصلاة"
+      },
+      "description": {
+        "so": "Luqad ahaan salaaddu waa duco. Shareeco ahaan waa erayo iyo ficillo gaar ah oo ku bilaabma takbiir kuna dhammaada salaan, shuruud gaar ah leh.",
+        "en": "Linguistically, salah means supplication. In the Shari'ah it is specific words and actions beginning with the takbir and ending with the taslim, under specific conditions.",
+        "ar": "الصلاة لغةً الدعاء، وشرعًا أقوال وأفعال مخصوصة مفتتحة بالتكبير مختتمة بالتسليم بشرائط مخصوصة."
+      },
+      "classification": "informational",
+      "madhhabPosition": "ittifaq",
+      "citationIds": [
+        "cit.mughni.sifat_salah",
+        "cit.abu_dawud.tahrim_takbir"
+      ],
+      "verification": {
+        "status": "source_verification_pending",
+        "preparedBy": "AI-assisted draft (Claude). Not a scholar. Not approved.",
+        "preparedAt": "2026-12-07",
+        "sourceCheckedBy": null,
+        "sourceCheckedAt": null,
+        "reviewer": null,
+        "reviewerQualification": null,
+        "approvedBy": [],
+        "approvalDate": null,
+        "translationReview": {
+          "so": "pending",
+          "en": "pending",
+          "ar": "pending"
+        },
+        "notes": null
+      }
+    },
+    {
+      "id": "salah.item.importance",
+      "type": "item",
+      "moduleId": "salah.module",
+      "title": {
+        "so": "Muhiimadda salaadda",
+        "en": "Importance of salah",
+        "ar": "أهمية الصلاة"
+      },
+      "description": {
+        "so": "Salaaddu waa tiirka labaad ee Islaamka, shahaadada kadib. Allaah wuxuu ka dhigay waqtiyo go'an, wuxuuna amray in la ilaaliyo. Shan salaadood ayaa maalin iyo habeenkiiba waajib ah.",
+        "en": "Salah is the second pillar of Islam after the shahadah. Allah fixed it at set times and commanded that it be guarded. Five prayers are obligatory every day and night.",
+        "ar": "الصلاة الركن الثاني من أركان الإسلام بعد الشهادتين، فرضها الله في أوقات محددة وأمر بالمحافظة عليها، وهي خمس في اليوم والليلة."
+      },
+      "classification": "informational",
+      "madhhabPosition": "ittifaq",
+      "citationIds": [
+        "cit.bukhari.five_pillars",
+        "cit.muslim.five_pillars",
+        "cit.quran.4_103",
+        "cit.quran.2_238"
+      ],
+      "verification": {
+        "status": "source_verification_pending",
+        "preparedBy": "AI-assisted draft (Claude). Not a scholar. Not approved.",
+        "preparedAt": "2026-12-07",
+        "sourceCheckedBy": null,
+        "sourceCheckedAt": null,
+        "reviewer": null,
+        "reviewerQualification": null,
+        "approvedBy": [],
+        "approvalDate": null,
+        "translationReview": {
+          "so": "pending",
+          "en": "pending",
+          "ar": "pending"
+        },
+        "notes": null
+      }
+    },
+    {
+      "id": "salah.item.obligation_conditions",
+      "type": "item",
+      "moduleId": "salah.module",
+      "title": {
+        "so": "Ayaa salaaddu ku waajibtaa?",
+        "en": "Conditions of obligation",
+        "ar": "شروط وجوب الصلاة"
+      },
+      "description": {
+        "so": "Salaaddu waxay ku waajibtaa qofka ay ka buuxsamaan shuruudahan:",
+        "en": "Salah is obligatory on the person who meets these conditions:",
+        "ar": "تجب الصلاة على من اجتمعت فيه هذه الشروط:"
+      },
+      "points": [
+        {
+          "so": "Islaam.",
+          "en": "Being Muslim.",
+          "ar": "الإسلام."
+        },
+        {
+          "so": "Qaan-gaadh (baaluq).",
+          "en": "Puberty.",
+          "ar": "البلوغ."
+        },
+        {
+          "so": "Caqli (miyir).",
+          "en": "Sanity.",
+          "ar": "العقل."
+        },
+        {
+          "so": "Ka nadiifnaanta caadada iyo nifaaska (dumarka).",
+          "en": "Being free of menstruation and post-natal bleeding (women).",
+          "ar": "النقاء من الحيض والنفاس."
+        }
+      ],
+      "classification": "shart",
+      "madhhabPosition": "mutamad",
+      "citationIds": [
+        "cit.abu_shuja.obligation",
+        "cit.minhaj.shurut_salah"
+      ],
+      "openQuestions": [
+        "Scholar to confirm whether to add 'the message of Islam has reached him' and soundness of senses, as mentioned in some texts."
+      ],
+      "verification": {
+        "status": "source_verification_pending",
+        "preparedBy": "AI-assisted draft (Claude). Not a scholar. Not approved.",
+        "preparedAt": "2026-12-07",
+        "sourceCheckedBy": null,
+        "sourceCheckedAt": null,
+        "reviewer": null,
+        "reviewerQualification": null,
+        "approvedBy": [],
+        "approvalDate": null,
+        "translationReview": {
+          "so": "pending",
+          "en": "pending",
+          "ar": "pending"
+        },
+        "notes": null
+      }
+    },
+    {
+      "id": "salah.item.children",
+      "type": "item",
+      "moduleId": "salah.module",
+      "title": {
+        "so": "Carruurta iyo salaadda",
+        "en": "Children and salah",
+        "ar": "الصبي والصلاة"
+      },
+      "description": {
+        "so": "Ilmaha aan qaan-gaarin salaaddu kuma waajibto, laakiin waalidka waxaa la faray inuu ku amro marka uu toddoba jir noqdo, oo uu ku edbiyo marka uu toban jir noqdo.",
+        "en": "Salah is not obligatory on a child before puberty, but the guardian is commanded to instruct the child at seven and to discipline at ten.",
+        "ar": "لا تجب على الصبي، لكن يؤمر بها لسبع ويُضرب عليها لعشر."
+      },
+      "classification": "informational",
+      "madhhabPosition": "mutamad",
+      "citationIds": [
+        "cit.abu_dawud.children_seven",
+        "cit.minhaj.shurut_salah"
+      ],
+      "openQuestions": [
+        "Scholar to decide how the 'discipline at ten' instruction is worded for a modern audience without changing the ruling."
+      ],
+      "verification": {
+        "status": "source_verification_pending",
+        "preparedBy": "AI-assisted draft (Claude). Not a scholar. Not approved.",
+        "preparedAt": "2026-12-07",
+        "sourceCheckedBy": null,
+        "sourceCheckedAt": null,
+        "reviewer": null,
+        "reviewerQualification": null,
+        "approvedBy": [],
+        "approvalDate": null,
+        "translationReview": {
+          "so": "pending",
+          "en": "pending",
+          "ar": "pending"
+        },
+        "notes": null
+      }
+    },
+    {
+      "id": "salah.item.validity_conditions",
+      "type": "item",
+      "moduleId": "salah.module",
+      "title": {
+        "so": "Shuruudaha ansaxnimada salaadda",
+        "en": "Conditions of validity",
+        "ar": "شروط صحة الصلاة"
+      },
+      "description": {
+        "so": "Salaaddu ma ansaxdo haddii mid ka mid ah kuwan maqan yahay:",
+        "en": "The prayer is not valid if any of these is missing:",
+        "ar": "لا تصح الصلاة إلا بهذه الشروط:"
+      },
+      "points": [
+        {
+          "so": "Daahirnimada labada xadas (yar: weyso; weyn: qubeys).",
+          "en": "Purity from both hadaths (minor: wudu; major: ghusl).",
+          "ar": "الطهارة عن الحدثين."
+        },
+        {
+          "so": "Nadiifnaanta najaasada: jirka, dharka iyo meesha la tukanayo.",
+          "en": "Freedom from impurity on body, clothing and place.",
+          "ar": "الطهارة عن النجاسة في البدن والثوب والمكان."
+        },
+        {
+          "so": "Asturidda cawrada.",
+          "en": "Covering the 'awrah.",
+          "ar": "ستر العورة."
+        },
+        {
+          "so": "U jeedidda qiblada.",
+          "en": "Facing the qiblah.",
+          "ar": "استقبال القبلة."
+        },
+        {
+          "so": "Waqtiga oo galay (ama in si macquul ah loo malaysto).",
+          "en": "The time having entered (known or reasonably determined).",
+          "ar": "دخول الوقت."
+        },
+        {
+          "so": "In la ogyahay in salaaddu faral tahay.",
+          "en": "Knowing that the prayer is obligatory.",
+          "ar": "العلم بفرضيتها."
+        },
+        {
+          "so": "In aan faral ka mid ah salaadda loo haysan sunno.",
+          "en": "Not believing one of its obligatory acts to be sunnah.",
+          "ar": "ألا يعتقد فرضًا من فروضها سنة."
+        },
+        {
+          "so": "Ka fogaanshaha waxyaabaha burinaya.",
+          "en": "Avoiding the invalidators.",
+          "ar": "اجتناب المبطلات."
+        }
+      ],
+      "classification": "shart",
+      "madhhabPosition": "mutamad",
+      "citationIds": [
+        "cit.safina.salah_conditions",
+        "cit.minhaj.shurut_salah"
+      ],
+      "openQuestions": [
+        "The 'awrah differs for men and women (D-04). Scholar to provide audience-specific wording."
+      ],
+      "verification": {
+        "status": "source_verification_pending",
+        "preparedBy": "AI-assisted draft (Claude). Not a scholar. Not approved.",
+        "preparedAt": "2026-12-07",
+        "sourceCheckedBy": null,
+        "sourceCheckedAt": null,
+        "reviewer": null,
+        "reviewerQualification": null,
+        "approvedBy": [],
+        "approvalDate": null,
+        "translationReview": {
+          "so": "pending",
+          "en": "pending",
+          "ar": "pending"
+        },
+        "notes": null
+      }
+    },
+    {
+      "id": "salah.item.pillars",
+      "type": "item",
+      "moduleId": "salah.module",
+      "title": {
+        "so": "Rukumada salaadda",
+        "en": "The pillars of salah",
+        "ar": "أركان الصلاة"
+      },
+      "description": {
+        "so": "Safiinatun Najaa waxay tirisaa 17 rukun, iyadoo degganaanta afarta meelood si gaar ah loo tiriyay. Kutubta kale (sida Minhaaj) tiro yar ayay sheegaan iyadoo degganaanta lagu daray rukunkeeda. Farqigu waa tirinta oo keliya, xukunka ma aha.",
+        "en": "Safinat al-Naja counts 17 pillars, counting tuma'ninah in four places separately. Other texts (e.g. the Minhaj) give a smaller number by folding tuma'ninah into its pillar. The difference is in counting only, not in the ruling.",
+        "ar": "عدّها في سفينة النجاة سبعة عشر بعدّ الطمأنينة في مواضعها الأربعة مستقلة، وعدّها غيره كالمنهاج أقل بإدخال الطمأنينة في أركانها، والخلاف لفظي."
+      },
+      "points": [
+        {
+          "so": "Niyadda.",
+          "en": "Intention.",
+          "ar": "النية."
+        },
+        {
+          "so": "Takbiirta ihraamka.",
+          "en": "Opening takbir.",
+          "ar": "تكبيرة الإحرام."
+        },
+        {
+          "so": "Istaagga salaadda faralka (qofka awooda).",
+          "en": "Standing in obligatory prayer (if able).",
+          "ar": "القيام في الفرض للقادر."
+        },
+        {
+          "so": "Akhriska Al-Faatixa.",
+          "en": "Reciting al-Fatihah.",
+          "ar": "قراءة الفاتحة."
+        },
+        {
+          "so": "Rukuuca.",
+          "en": "Ruku.",
+          "ar": "الركوع."
+        },
+        {
+          "so": "Degganaanta rukuuca.",
+          "en": "Tuma'ninah in ruku.",
+          "ar": "الطمأنينة فيه."
+        },
+        {
+          "so": "I'tidaalka.",
+          "en": "I'tidal.",
+          "ar": "الاعتدال."
+        },
+        {
+          "so": "Degganaanta i'tidaalka.",
+          "en": "Tuma'ninah in i'tidal.",
+          "ar": "الطمأنينة فيه."
+        },
+        {
+          "so": "Labada sujuud.",
+          "en": "The two prostrations.",
+          "ar": "السجود مرتين."
+        },
+        {
+          "so": "Degganaanta sujuudda.",
+          "en": "Tuma'ninah in sujud.",
+          "ar": "الطمأنينة فيه."
+        },
+        {
+          "so": "Fadhiga labada sujuud dhexdooda.",
+          "en": "Sitting between the prostrations.",
+          "ar": "الجلوس بين السجدتين."
+        },
+        {
+          "so": "Degganaanta fadhigaas.",
+          "en": "Tuma'ninah in that sitting.",
+          "ar": "الطمأنينة فيه."
+        },
+        {
+          "so": "Tashahhudka dambe.",
+          "en": "Final tashahhud.",
+          "ar": "التشهد الأخير."
+        },
+        {
+          "so": "Fadhiga tashahhudka dambe.",
+          "en": "Sitting for it.",
+          "ar": "القعود فيه."
+        },
+        {
+          "so": "Salliga Nabiga ﷺ tashahhudka dambe.",
+          "en": "Salawat on the Prophet ﷺ in it.",
+          "ar": "الصلاة على النبي ﷺ فيه."
+        },
+        {
+          "so": "Salaanta koowaad.",
+          "en": "The (first) taslim.",
+          "ar": "السلام."
+        },
+        {
+          "so": "Tartiibka.",
+          "en": "Order (tartib).",
+          "ar": "الترتيب."
+        }
+      ],
+      "classification": "rukn",
+      "madhhabPosition": "mutamad",
+      "citationIds": [
+        "cit.safina.salah_pillars",
+        "cit.minhaj.sifat_salah",
+        "cit.bukhari.musi_salatahu"
+      ],
+      "verification": {
+        "status": "source_verification_pending",
+        "preparedBy": "AI-assisted draft (Claude). Not a scholar. Not approved.",
+        "preparedAt": "2026-12-07",
+        "sourceCheckedBy": null,
+        "sourceCheckedAt": null,
+        "reviewer": null,
+        "reviewerQualification": null,
+        "approvedBy": [],
+        "approvalDate": null,
+        "translationReview": {
+          "so": "pending",
+          "en": "pending",
+          "ar": "pending"
+        },
+        "notes": null
+      }
+    },
+    {
+      "id": "salah.item.abad",
+      "type": "item",
+      "moduleId": "salah.module",
+      "title": {
+        "so": "Sunnooyinka Abcaadka",
+        "en": "Sunnah Ab'ad",
+        "ar": "سنن الأبعاض"
+      },
+      "description": {
+        "so": "Abcaadku waa sunnooyin adag. Haddii mid laga tago (ula kac ama illoobid), salaaddu way ansaxdaa, laakiin sujuudda sahwiga ayaa sunno ah.",
+        "en": "The ab'ad are emphasised sunnahs. If one is left (intentionally or forgetfully), the prayer remains valid, but sujud al-sahw is recommended.",
+        "ar": "الأبعاض سنن مؤكدة، إذا تُرك منها شيء عمدًا أو سهوًا صحت الصلاة وسُنّ سجود السهو."
+      },
+      "points": [
+        {
+          "so": "Tashahhudka koowaad.",
+          "en": "The first tashahhud.",
+          "ar": "التشهد الأول."
+        },
+        {
+          "so": "Fadhiga tashahhudka koowaad.",
+          "en": "Sitting for it.",
+          "ar": "القعود له."
+        },
+        {
+          "so": "Salliga Nabiga ﷺ tashahhudka koowaad.",
+          "en": "Salawat on the Prophet ﷺ in it.",
+          "ar": "الصلاة على النبي ﷺ فيه."
+        },
+        {
+          "so": "Salliga ehelka Nabiga tashahhudka dambe.",
+          "en": "Salawat on the Prophet's family in the final tashahhud.",
+          "ar": "الصلاة على الآل في التشهد الأخير."
+        },
+        {
+          "so": "Qunuudka Subaxda (iyo witriga badhka dambe ee Ramadaan).",
+          "en": "Qunut in Fajr (and in witr in the second half of Ramadan).",
+          "ar": "القنوت في الصبح ووتر النصف الثاني من رمضان."
+        },
+        {
+          "so": "Istaagga qunuudka.",
+          "en": "Standing for the qunut.",
+          "ar": "القيام له."
+        },
+        {
+          "so": "Salliga Nabiga ﷺ, ehelkiisa iyo asxaabtiisa qunuudka.",
+          "en": "Salawat on the Prophet ﷺ, his family and companions in the qunut.",
+          "ar": "الصلاة والسلام على النبي ﷺ وآله وصحبه في القنوت."
+        }
+      ],
+      "classification": "sunnah_abad",
+      "madhhabPosition": "mutamad",
+      "citationIds": [
+        "cit.safina.sahw",
+        "cit.abu_shuja.salah",
+        "cit.minhaj.sahw",
+        "cit.bukhari.sahw_ibn_buhaynah"
+      ],
+      "openQuestions": [
+        "Scholar to confirm the exact list of ab'ad as relied upon, especially the companions in the qunut salawat."
+      ],
+      "verification": {
+        "status": "source_verification_pending",
+        "preparedBy": "AI-assisted draft (Claude). Not a scholar. Not approved.",
+        "preparedAt": "2026-12-07",
+        "sourceCheckedBy": null,
+        "sourceCheckedAt": null,
+        "reviewer": null,
+        "reviewerQualification": null,
+        "approvedBy": [],
+        "approvalDate": null,
+        "translationReview": {
+          "so": "pending",
+          "en": "pending",
+          "ar": "pending"
+        },
+        "notes": null
+      }
+    },
+    {
+      "id": "salah.item.hayat",
+      "type": "item",
+      "moduleId": "salah.module",
+      "title": {
+        "so": "Sunnooyinka Hay'aadka",
+        "en": "Sunnah Hay'at",
+        "ar": "سنن الهيئات"
+      },
+      "description": {
+        "so": "Hay'aadku waa sunnooyin aan sujuudda sahwi lagu beddelin. Haddii laga tago, salaaddu way ansaxdaa, sujuud sahwina looma sameeyo.",
+        "en": "The hay'at are sunnahs not compensated by sujud al-sahw. If left, the prayer is valid and no sujud al-sahw is made for them.",
+        "ar": "الهيئات سنن لا تُجبر بسجود السهو، فإن تُركت صحت الصلاة ولا يُسجد لها."
+      },
+      "points": [
+        {
+          "so": "Gacmaha kor u qaadidda: takbiirta ihraamka, rukuuca, ka soo kaca rukuuca, iyo istaagga tashahhudka koowaad kadib.",
+          "en": "Raising the hands: opening takbir, ruku, rising from ruku, and rising from the first tashahhud.",
+          "ar": "رفع اليدين عند الإحرام والركوع والرفع منه والقيام من التشهد الأول."
+        },
+        {
+          "so": "Gacanta midig oo bidixda la saaro laabta hoosteeda.",
+          "en": "Right hand over left below the chest.",
+          "ar": "وضع اليمنى على اليسرى تحت الصدر."
+        },
+        {
+          "so": "Indhaha oo meesha sujuudda la eego.",
+          "en": "Looking at the place of prostration.",
+          "ar": "النظر إلى موضع السجود."
+        },
+        {
+          "so": "Ducada furitaanka.",
+          "en": "Opening supplication.",
+          "ar": "دعاء الاستفتاح."
+        },
+        {
+          "so": "Acuudu.",
+          "en": "Ta'awwudh.",
+          "ar": "التعوذ."
+        },
+        {
+          "so": "Aamiin.",
+          "en": "Amin.",
+          "ar": "التأمين."
+        },
+        {
+          "so": "Suurad labada rakcadood ee hore.",
+          "en": "A surah in the first two rak'ahs.",
+          "ar": "السورة في الأوليين."
+        },
+        {
+          "so": "Kor iyo hoos u akhriska meelaha loogu talagalay.",
+          "en": "Reciting aloud or silently in their places.",
+          "ar": "الجهر والإسرار في مواضعهما."
+        },
+        {
+          "so": "Takbiirada u gudbidda.",
+          "en": "Transition takbirs.",
+          "ar": "تكبيرات الانتقال."
+        },
+        {
+          "so": "Tasbiixda rukuuca iyo sujuudda; tasmiicda iyo taxmiidka.",
+          "en": "Glorifications in ruku and sujud; tasmi' and tahmid.",
+          "ar": "التسبيح في الركوع والسجود، والتسميع والتحميد."
+        },
+        {
+          "so": "Ducada labada sujuud dhexdooda.",
+          "en": "Supplication between the prostrations.",
+          "ar": "الدعاء بين السجدتين."
+        },
+        {
+          "so": "Fadhiga nasashada.",
+          "en": "Sitting of rest.",
+          "ar": "جلسة الاستراحة."
+        },
+        {
+          "so": "Iftiraash iyo tawarruk.",
+          "en": "Iftirash and tawarruk.",
+          "ar": "الافتراش والتورك."
+        },
+        {
+          "so": "Farta murugsato oo tashahhudka lagu tilmaamo.",
+          "en": "Pointing with the index finger in tashahhud.",
+          "ar": "الإشارة بالمسبحة."
+        },
+        {
+          "so": "Ducada salaanta ka hor.",
+          "en": "Supplication before taslim.",
+          "ar": "الدعاء قبل السلام."
+        },
+        {
+          "so": "Salaanta labaad.",
+          "en": "The second taslim.",
+          "ar": "التسليمة الثانية."
+        }
+      ],
+      "classification": "sunnah_hayah",
+      "madhhabPosition": "mutamad",
+      "citationIds": [
+        "cit.abu_shuja.salah",
+        "cit.minhaj.sifat_salah",
+        "cit.bukhari.raising_hands",
+        "cit.bukhari.abu_humayd"
+      ],
+      "verification": {
+        "status": "source_verification_pending",
+        "preparedBy": "AI-assisted draft (Claude). Not a scholar. Not approved.",
+        "preparedAt": "2026-12-07",
+        "sourceCheckedBy": null,
+        "sourceCheckedAt": null,
+        "reviewer": null,
+        "reviewerQualification": null,
+        "approvedBy": [],
+        "approvalDate": null,
+        "translationReview": {
+          "so": "pending",
+          "en": "pending",
+          "ar": "pending"
+        },
+        "notes": null
+      }
+    },
+    {
+      "id": "salah.item.tumaninah",
+      "type": "item",
+      "moduleId": "salah.module",
+      "title": {
+        "so": "Degganaanta (tumaniino)",
+        "en": "Tranquility (tuma'ninah)",
+        "ar": "الطمأنينة"
+      },
+      "description": {
+        "so": "Degganaanta waa in xubnuhu ay degaan (joogsadaan) dhaqdhaqaaqa kadib, ugu yaraan qiyaasta «Subxaanallaah». Waa rukun rukuuca, i'tidaalka, sujuudda iyo fadhiga labada sujuud dhexdooda. Nabiga ﷺ wuxuu ku amray ninkii si degdeg ah u tukaday inuu dib u tukado.",
+        "en": "Tuma'ninah is that the limbs settle after the movement, at least for the duration of «Subhan Allah». It is a pillar in ruku, i'tidal, sujud and the sitting between prostrations. The Prophet ﷺ told the man who rushed his prayer to pray again.",
+        "ar": "الطمأنينة سكون الأعضاء بعد الحركة بقدر «سبحان الله» على الأقل، وهي ركن في الركوع والاعتدال والسجود والجلوس بين السجدتين، وقد أمر النبي ﷺ المسيء صلاته بالإعادة."
+      },
+      "minimum": {
+        "so": "Xubnaha oo deggan qiyaasta «Subxaanallaah».",
+        "en": "Limbs settled for the length of «Subhan Allah».",
+        "ar": "سكون بقدر «سبحان الله»."
+      },
+      "complete": {
+        "so": "Degganaan ku filan tasbiixda saddex jeer.",
+        "en": "Enough stillness for the three glorifications.",
+        "ar": "طمأنينة تتسع للتسبيح ثلاثًا."
+      },
+      "classification": "rukn",
+      "madhhabPosition": "mutamad",
+      "citationIds": [
+        "cit.bukhari.musi_salatahu",
+        "cit.muslim.musi_salatahu",
+        "cit.safina.salah_pillars",
+        "cit.mughni.sifat_salah"
+      ],
+      "verification": {
+        "status": "source_verification_pending",
+        "preparedBy": "AI-assisted draft (Claude). Not a scholar. Not approved.",
+        "preparedAt": "2026-12-07",
+        "sourceCheckedBy": null,
+        "sourceCheckedAt": null,
+        "reviewer": null,
+        "reviewerQualification": null,
+        "approvedBy": [],
+        "approvalDate": null,
+        "translationReview": {
+          "so": "pending",
+          "en": "pending",
+          "ar": "pending"
+        },
+        "notes": null
+      }
+    },
+    {
+      "id": "salah.item.invalidators",
+      "type": "item",
+      "moduleId": "salah.module",
+      "title": {
+        "so": "Waxyaabaha salaadda burinaya",
+        "en": "What invalidates the prayer",
+        "ar": "مبطلات الصلاة"
+      },
+      "description": {
+        "so": "Salaaddu way burtaa haddii mid ka mid ah kuwan dhaco:",
+        "en": "The prayer is invalidated by any of the following:",
+        "ar": "تبطل الصلاة بما يلي:"
+      },
+      "points": [
+        {
+          "so": "Xadas (weysada oo jabta).",
+          "en": "Hadath (wudu breaking).",
+          "ar": "الحدث."
+        },
+        {
+          "so": "Najaas aan la cafin oo ku dhacda, oo aan isla markiiba laga tuurin.",
+          "en": "Non-excused impurity landing on one and not removed immediately.",
+          "ar": "وقوع نجاسة غير معفو عنها إن لم تُلقَ حالًا."
+        },
+        {
+          "so": "Cawrada oo qaawanaata oo aan isla markiiba la asturin.",
+          "en": "The 'awrah becoming exposed and not covered immediately.",
+          "ar": "انكشاف العورة إن لم تُستر حالًا."
+        },
+        {
+          "so": "Hadal ula kac ah oo ka kooban laba xaraf ama xaraf macne leh.",
+          "en": "Intentional speech of two letters, or one meaningful letter.",
+          "ar": "النطق عمدًا بحرفين أو حرف مفهم."
+        },
+        {
+          "so": "Hadal badan oo illoobid ah.",
+          "en": "A lot of speech, even forgetfully.",
+          "ar": "الكلام الكثير ولو سهوًا."
+        },
+        {
+          "so": "Dhaqdhaqaaq badan oo isku xiga (saddex dhaqdhaqaaq oo waaweyn).",
+          "en": "Excessive consecutive movement (three substantial movements).",
+          "ar": "الفعل الكثير المتوالي كثلاث حركات."
+        },
+        {
+          "so": "Cunid ama cabbid.",
+          "en": "Eating or drinking.",
+          "ar": "الأكل والشرب."
+        },
+        {
+          "so": "Rukun fi'li ah oo ula kac lagu kordhiyo (tusaale rukuuc dheeri ah).",
+          "en": "Intentionally adding a physical pillar (e.g. an extra ruku).",
+          "ar": "زيادة ركن فعلي عمدًا."
+        },
+        {
+          "so": "Laabta oo qiblada laga leexiyo.",
+          "en": "Turning the chest away from the qiblah.",
+          "ar": "تحويل الصدر عن القبلة."
+        },
+        {
+          "so": "Niyadda oo la jaro ama go'aan lagu gaaro in salaadda laga baxo.",
+          "en": "Cutting off the intention or resolving to leave the prayer.",
+          "ar": "نية قطع الصلاة."
+        },
+        {
+          "so": "Qosol sare (qahqaha) oo xarfo ka soo baxaan.",
+          "en": "Loud laughter producing letters.",
+          "ar": "القهقهة إن ظهر منها حرفان."
+        },
+        {
+          "so": "Riddo (Islaamka oo laga baxo).",
+          "en": "Apostasy.",
+          "ar": "الردة."
+        },
+        {
+          "so": "Imaamka oo laga hormaro laba rukun fi'li ah oo aan cudur-daar lahayn (kan ka dambeeya).",
+          "en": "Getting ahead of, or lagging behind, the imam by two physical pillars without excuse (follower).",
+          "ar": "التقدم على الإمام أو التخلف عنه بركنين فعليين بلا عذر."
+        }
+      ],
+      "classification": "mubtil",
+      "madhhabPosition": "mutamad",
+      "citationIds": [
+        "cit.safina.salah_invalidators",
+        "cit.minhaj.shurut_salah",
+        "cit.muslim.speech_in_prayer"
+      ],
+      "openQuestions": [
+        "Scholar to confirm list completeness against Safinat al-Naja's list and the definition of 'excessive movement' to present to beginners."
+      ],
+      "verification": {
+        "status": "source_verification_pending",
+        "preparedBy": "AI-assisted draft (Claude). Not a scholar. Not approved.",
+        "preparedAt": "2026-12-07",
+        "sourceCheckedBy": null,
+        "sourceCheckedAt": null,
+        "reviewer": null,
+        "reviewerQualification": null,
+        "approvedBy": [],
+        "approvalDate": null,
+        "translationReview": {
+          "so": "pending",
+          "en": "pending",
+          "ar": "pending"
+        },
+        "notes": null
+      }
+    },
+    {
+      "id": "salah.item.excuses",
+      "type": "item",
+      "moduleId": "salah.module",
+      "title": {
+        "so": "Illoobid, jahli iyo awood-darro",
+        "en": "Forgetfulness, ignorance and inability",
+        "ar": "النسيان والجهل والعجز"
+      },
+      "description": {
+        "so": "Hadal yar oo illoobid ama jahli ah (qof Islaamka ku cusub ama culimo ka fog) salaadda ma burinayo; sujuudda sahwiga ayaa sunno ah marka illoobid jirto. Illoobiddu ma soo celiso rukun maqan: waa in la soo gudo. Qofka awoodi waaya rukun (tusaale istaagga) wuxuu sameeyaa intii uu awoodo.",
+        "en": "A little speech out of forgetfulness or excusable ignorance (a new Muslim or one far from scholars) does not invalidate the prayer; sujud al-sahw is recommended for forgetfulness. Forgetfulness does not replace a missing pillar: it must be made up. One unable to perform a pillar (e.g. standing) does what they can.",
+        "ar": "الكلام اليسير سهوًا أو جهلًا يُعذر به (كقريب عهد بإسلام) لا يبطل، ويسن سجود السهو للسهو، والنسيان لا يُسقط الركن بل يُتدارك، والعاجز يأتي بما يقدر عليه."
+      },
+      "classification": "informational",
+      "madhhabPosition": "mutamad",
+      "citationIds": [
+        "cit.muslim.speech_in_prayer",
+        "cit.quran.2_286",
+        "cit.minhaj.shurut_salah",
+        "cit.minhaj.sahw"
+      ],
+      "verification": {
+        "status": "source_verification_pending",
+        "preparedBy": "AI-assisted draft (Claude). Not a scholar. Not approved.",
+        "preparedAt": "2026-12-07",
+        "sourceCheckedBy": null,
+        "sourceCheckedAt": null,
+        "reviewer": null,
+        "reviewerQualification": null,
+        "approvedBy": [],
+        "approvalDate": null,
+        "translationReview": {
+          "so": "pending",
+          "en": "pending",
+          "ar": "pending"
+        },
+        "notes": null
+      }
+    },
+    {
+      "id": "salah.item.disliked",
+      "type": "item",
+      "moduleId": "salah.module",
+      "title": {
+        "so": "Waxyaabaha makruuhka ah",
+        "en": "Disliked acts",
+        "ar": "المكروهات"
+      },
+      "description": {
+        "so": "Kuwan salaadda ma burinayaan, laakiin waa makruuh:",
+        "en": "These do not invalidate the prayer but are disliked:",
+        "ar": "هذه لا تبطل الصلاة لكنها مكروهة:"
+      },
+      "points": [
+        {
+          "so": "Wejiga oo la leexiyo baahi la'aan.",
+          "en": "Turning the face aside without need.",
+          "ar": "الالتفات بالوجه لغير حاجة."
+        },
+        {
+          "so": "Indhaha oo samada kor loogu qaado.",
+          "en": "Raising the gaze to the sky.",
+          "ar": "رفع البصر إلى السماء."
+        },
+        {
+          "so": "Gacmaha oo dhexda la saaro.",
+          "en": "Placing the hands on the waist.",
+          "ar": "وضع اليد على الخاصرة."
+        },
+        {
+          "so": "Salaad iyadoo musqul la celinayo ama cunto diyaar ah oo la jecel yahay.",
+          "en": "Praying while holding back the call of nature or with desired food present.",
+          "ar": "الصلاة مع مدافعة الأخبثين أو بحضرة طعام يتوق إليه."
+        },
+        {
+          "so": "Indhaha oo la isku qabto baahi la'aan.",
+          "en": "Closing the eyes without need.",
+          "ar": "تغميض العينين لغير حاجة."
+        },
+        {
+          "so": "Dharka ama jirka oo lagu ciyaaro.",
+          "en": "Fidgeting with clothes or body.",
+          "ar": "العبث بالثوب أو البدن."
+        },
+        {
+          "so": "Afka oo la daboolo; hamaansi aan la celin.",
+          "en": "Covering the mouth; yawning without suppressing it.",
+          "ar": "تغطية الفم، والتثاؤب دون كظم."
+        },
+        {
+          "so": "Tufid hore ama midig.",
+          "en": "Spitting forward or to the right.",
+          "ar": "البصق أمامًا أو يمينًا."
+        },
+        {
+          "so": "Xusullada oo dhulka la dhigo sujuudda (sida bahalka).",
+          "en": "Laying the forearms flat on the ground in sujud.",
+          "ar": "افتراش الذراعين في السجود."
+        }
+      ],
+      "classification": "makruh",
+      "madhhabPosition": "mutamad",
+      "citationIds": [
+        "cit.bukhari.looking_around",
+        "cit.bukhari.eyes_to_sky",
+        "cit.bukhari.hands_on_waist",
+        "cit.muslim.food_toilet",
+        "cit.minhaj.sifat_salah"
+      ],
+      "verification": {
+        "status": "source_verification_pending",
+        "preparedBy": "AI-assisted draft (Claude). Not a scholar. Not approved.",
+        "preparedAt": "2026-12-07",
+        "sourceCheckedBy": null,
+        "sourceCheckedAt": null,
+        "reviewer": null,
+        "reviewerQualification": null,
+        "approvedBy": [],
+        "approvalDate": null,
+        "translationReview": {
+          "so": "pending",
+          "en": "pending",
+          "ar": "pending"
+        },
+        "notes": null
+      }
+    },
+    {
+      "id": "salah.item.sahw_ruling",
+      "type": "item",
+      "moduleId": "salah.module",
+      "title": {
+        "so": "Xukunka iyo qaabka sujuudda sahwiga",
+        "en": "Ruling and method of sujud al-sahw",
+        "ar": "حكم سجود السهو وكيفيته"
+      },
+      "description": {
+        "so": "Sujuudda sahwigu waa sunno, ma aha waajib. Waa laba sujuud sida sujuudda salaadda, oo la sameeyo tashahhudka dambe iyo salliga kadib, salaanta ka hor. Kadib salaanta ayaa la bixiyaa.",
+        "en": "Sujud al-sahw is sunnah, not obligatory. It is two prostrations like those of the prayer, made after the final tashahhud and salawat, before the taslim. Then the taslim is given.",
+        "ar": "سجود السهو سنة، وهو سجدتان كسجود الصلاة بعد التشهد الأخير والصلاة على النبي ﷺ وقبل السلام، ثم يسلم."
+      },
+      "classification": "sunnah",
+      "madhhabPosition": "mutamad",
+      "citationIds": [
+        "cit.bukhari.sahw_ibn_buhaynah",
+        "cit.muslim.sahw_doubt",
+        "cit.minhaj.sahw",
+        "cit.abu_shuja.sahw"
+      ],
+      "relatedIds": [
+        "salah.guide.sahw"
+      ],
+      "khilaf": [
+        {
+          "id": "salah.item.sahw_ruling.khilaf.1",
+          "scope": "between_madhahib",
+          "summary": {
+            "so": "Madhabyada qaar waxay sahwiga ka dhigaan salaanta kadib xaalado gaar ah. Qowlka cusub ee Shaaficiga: salaanta ka hor.",
+            "en": "Some schools place it after the taslim in certain cases. The Shafi'i new opinion: before the taslim.",
+            "ar": "يجعله بعض المذاهب بعد السلام في أحوال، والجديد عند الشافعية قبله."
+          }
+        }
+      ],
+      "openQuestions": [
+        "Scholar to confirm the ruling when one forgets sujud al-sahw and gives taslim, then remembers soon after."
+      ],
+      "verification": {
+        "status": "source_verification_pending",
+        "preparedBy": "AI-assisted draft (Claude). Not a scholar. Not approved.",
+        "preparedAt": "2026-12-07",
+        "sourceCheckedBy": null,
+        "sourceCheckedAt": null,
+        "reviewer": null,
+        "reviewerQualification": null,
+        "approvedBy": [],
+        "approvalDate": null,
+        "translationReview": {
+          "so": "pending",
+          "en": "pending",
+          "ar": "pending"
+        },
+        "notes": null
+      }
+    },
+    {
+      "id": "salah.item.sahw_causes",
+      "type": "item",
+      "moduleId": "salah.module",
+      "title": {
+        "so": "Sababaha sujuudda sahwiga",
+        "en": "Causes of sujud al-sahw",
+        "ar": "أسباب سجود السهو"
+      },
+      "description": {
+        "so": "Sujuudda sahwiga waxaa sunno ka dhiga:",
+        "en": "Sujud al-sahw is recommended for:",
+        "ar": "يسن سجود السهو لما يلي:"
+      },
+      "points": [
+        {
+          "so": "In laga tago sunno bacd ah (tusaale tashahhudka koowaad ama qunuudka).",
+          "en": "Leaving a sunnah ba'd (e.g. first tashahhud or qunut).",
+          "ar": "ترك بعض من الأبعاض."
+        },
+        {
+          "so": "Wax burin lahaa haddii ula kac la sameeyo, laakiin aan burin marka illoobid tahay (tusaale hadal yar ama rakcad dheeri ah oo illoobid ah).",
+          "en": "Doing forgetfully something that would invalidate if intentional but not if forgetful (e.g. a little speech or an extra rak'ah).",
+          "ar": "فعل ما يبطل عمده لا سهوه كالكلام القليل وزيادة ركعة سهوًا."
+        },
+        {
+          "so": "Rukun qowli ah oo meel kale la dhigo (tusaale Faatixada oo rukuuca lagu akhriyo).",
+          "en": "Moving a spoken pillar to the wrong place (e.g. reciting al-Fatihah in ruku).",
+          "ar": "نقل ركن قولي إلى غير موضعه."
+        },
+        {
+          "so": "Shaki ku saabsan tirada rakcadaha ama in sunno bacd ah laga tagay.",
+          "en": "Doubt about the number of rak'ahs or about leaving a specific ba'd.",
+          "ar": "الشك في عدد الركعات أو في ترك بعض معين."
+        }
+      ],
+      "classification": "sunnah",
+      "madhhabPosition": "mutamad",
+      "citationIds": [
+        "cit.safina.sahw",
+        "cit.minhaj.sahw",
+        "cit.bukhari.sahw_forget"
+      ],
+      "verification": {
+        "status": "source_verification_pending",
+        "preparedBy": "AI-assisted draft (Claude). Not a scholar. Not approved.",
+        "preparedAt": "2026-12-07",
+        "sourceCheckedBy": null,
+        "sourceCheckedAt": null,
+        "reviewer": null,
+        "reviewerQualification": null,
+        "approvedBy": [],
+        "approvalDate": null,
+        "translationReview": {
+          "so": "pending",
+          "en": "pending",
+          "ar": "pending"
+        },
+        "notes": null
+      }
+    },
+    {
+      "id": "salah.item.sahw_doubt_rakah",
+      "type": "item",
+      "moduleId": "salah.module",
+      "title": {
+        "so": "Shaki tirada rakcadaha",
+        "en": "Doubt about the number of rak'ahs",
+        "ar": "الشك في عدد الركعات"
+      },
+      "description": {
+        "so": "Haddii aad shaki ka qabto inaad tukatay saddex ama afar, u qaado tirada yar (saddex) maxaa yeelay taas ayaa la hubaa. Tuko rakcada haray, kadib salaanta ka hor u sujuud sahwiga.",
+        "en": "If you doubt whether you prayed three or four, take the lower number (three), as that is certain. Pray the remaining rak'ah, then make sujud al-sahw before the taslim.",
+        "ar": "إن شك أصلى ثلاثًا أم أربعًا بنى على الأقل المتيقن، وأتى بالباقي، وسجد للسهو قبل السلام."
+      },
+      "classification": "informational",
+      "madhhabPosition": "mutamad",
+      "citationIds": [
+        "cit.muslim.sahw_doubt",
+        "cit.minhaj.sahw"
+      ],
+      "verification": {
+        "status": "source_verification_pending",
+        "preparedBy": "AI-assisted draft (Claude). Not a scholar. Not approved.",
+        "preparedAt": "2026-12-07",
+        "sourceCheckedBy": null,
+        "sourceCheckedAt": null,
+        "reviewer": null,
+        "reviewerQualification": null,
+        "approvedBy": [],
+        "approvalDate": null,
+        "translationReview": {
+          "so": "pending",
+          "en": "pending",
+          "ar": "pending"
+        },
+        "notes": null
+      }
+    },
+    {
+      "id": "salah.prayer.fajr",
+      "type": "prayer",
+      "moduleId": "salah.module",
+      "prayerKey": "fajr",
+      "rakahCount": 2,
+      "title": {
+        "so": "Salaadda Subax",
+        "en": "Fajr prayer",
+        "ar": "صلاة الصبح"
+      },
+      "description": {
+        "so": "Laba rakcadood. Akhriska kor (labada rakcadood). Qunuudka rakcada labaad (sunno bacd sida Shaaficiga).",
+        "en": "Two rak'ahs. Recitation aloud (both rak'ahs). Qunut in the second rak'ah (sunnah ba'd in the Shafi'i school).",
+        "ar": "ركعتان، جهرية فيهما، والقنوت في الثانية (سنة بعض عند الشافعية)."
+      },
+      "recitationMode": {
+        "aloudRakahs": [
+          1,
+          2
+        ]
+      },
+      "sequenceId": "salah.sequence.fajr",
+      "timeWindowId": "times.window.fajr",
+      "classification": "fard",
+      "madhhabPosition": "ittifaq",
+      "citationIds": [
+        "cit.abu_shuja.times",
+        "cit.majmu.sifat_salah"
+      ],
+      "verification": {
+        "status": "source_verification_pending",
+        "preparedBy": "AI-assisted draft (Claude). Not a scholar. Not approved.",
+        "preparedAt": "2026-12-07",
+        "sourceCheckedBy": null,
+        "sourceCheckedAt": null,
+        "reviewer": null,
+        "reviewerQualification": null,
+        "approvedBy": [],
+        "approvalDate": null,
+        "translationReview": {
+          "so": "pending",
+          "en": "pending",
+          "ar": "pending"
+        },
+        "notes": null
+      }
+    },
+    {
+      "id": "salah.prayer.dhuhr",
+      "type": "prayer",
+      "moduleId": "salah.module",
+      "prayerKey": "dhuhr",
+      "rakahCount": 4,
+      "title": {
+        "so": "Salaadda Duhur",
+        "en": "Dhuhr prayer",
+        "ar": "صلاة الظهر"
+      },
+      "description": {
+        "so": "Afar rakcadood. Akhriska hoos. Tashahhud koowaad rakcada labaad kadib.",
+        "en": "Four rak'ahs. Silent recitation. First tashahhud after the second rak'ah.",
+        "ar": "أربع ركعات سرية، والتشهد الأول بعد الثانية."
+      },
+      "recitationMode": {
+        "aloudRakahs": []
+      },
+      "sequenceId": "salah.sequence.dhuhr",
+      "timeWindowId": "times.window.dhuhr",
+      "classification": "fard",
+      "madhhabPosition": "ittifaq",
+      "citationIds": [
+        "cit.abu_shuja.times",
+        "cit.bukhari.surah_first_two"
+      ],
+      "verification": {
+        "status": "source_verification_pending",
+        "preparedBy": "AI-assisted draft (Claude). Not a scholar. Not approved.",
+        "preparedAt": "2026-12-07",
+        "sourceCheckedBy": null,
+        "sourceCheckedAt": null,
+        "reviewer": null,
+        "reviewerQualification": null,
+        "approvedBy": [],
+        "approvalDate": null,
+        "translationReview": {
+          "so": "pending",
+          "en": "pending",
+          "ar": "pending"
+        },
+        "notes": null
+      }
+    },
+    {
+      "id": "salah.prayer.asr",
+      "type": "prayer",
+      "moduleId": "salah.module",
+      "prayerKey": "asr",
+      "rakahCount": 4,
+      "title": {
+        "so": "Salaadda Casar",
+        "en": "Asr prayer",
+        "ar": "صلاة العصر"
+      },
+      "description": {
+        "so": "Afar rakcadood. Akhriska hoos. Tashahhud koowaad rakcada labaad kadib.",
+        "en": "Four rak'ahs. Silent recitation. First tashahhud after the second rak'ah.",
+        "ar": "أربع ركعات سرية، والتشهد الأول بعد الثانية."
+      },
+      "recitationMode": {
+        "aloudRakahs": []
+      },
+      "sequenceId": "salah.sequence.asr",
+      "timeWindowId": "times.window.asr",
+      "classification": "fard",
+      "madhhabPosition": "ittifaq",
+      "citationIds": [
+        "cit.abu_shuja.times",
+        "cit.bukhari.surah_first_two"
+      ],
+      "verification": {
+        "status": "source_verification_pending",
+        "preparedBy": "AI-assisted draft (Claude). Not a scholar. Not approved.",
+        "preparedAt": "2026-12-07",
+        "sourceCheckedBy": null,
+        "sourceCheckedAt": null,
+        "reviewer": null,
+        "reviewerQualification": null,
+        "approvedBy": [],
+        "approvalDate": null,
+        "translationReview": {
+          "so": "pending",
+          "en": "pending",
+          "ar": "pending"
+        },
+        "notes": null
+      }
+    },
+    {
+      "id": "salah.prayer.maghrib",
+      "type": "prayer",
+      "moduleId": "salah.module",
+      "prayerKey": "maghrib",
+      "rakahCount": 3,
+      "title": {
+        "so": "Salaadda Maqrib",
+        "en": "Maghrib prayer",
+        "ar": "صلاة المغرب"
+      },
+      "description": {
+        "so": "Saddex rakcadood. Akhriska kor labada hore, hoos tan saddexaad. Tashahhud koowaad rakcada labaad kadib.",
+        "en": "Three rak'ahs. Aloud in the first two, silent in the third. First tashahhud after the second rak'ah.",
+        "ar": "ثلاث ركعات، جهر في الأوليين وإسرار في الثالثة، والتشهد الأول بعد الثانية."
+      },
+      "recitationMode": {
+        "aloudRakahs": [
+          1,
+          2
+        ]
+      },
+      "sequenceId": "salah.sequence.maghrib",
+      "timeWindowId": "times.window.maghrib",
+      "classification": "fard",
+      "madhhabPosition": "ittifaq",
+      "citationIds": [
+        "cit.abu_shuja.times",
+        "cit.bukhari.jahr_maghrib"
+      ],
+      "verification": {
+        "status": "source_verification_pending",
+        "preparedBy": "AI-assisted draft (Claude). Not a scholar. Not approved.",
+        "preparedAt": "2026-12-07",
+        "sourceCheckedBy": null,
+        "sourceCheckedAt": null,
+        "reviewer": null,
+        "reviewerQualification": null,
+        "approvedBy": [],
+        "approvalDate": null,
+        "translationReview": {
+          "so": "pending",
+          "en": "pending",
+          "ar": "pending"
+        },
+        "notes": null
+      }
+    },
+    {
+      "id": "salah.prayer.isha",
+      "type": "prayer",
+      "moduleId": "salah.module",
+      "prayerKey": "isha",
+      "rakahCount": 4,
+      "title": {
+        "so": "Salaadda Cishe",
+        "en": "Isha prayer",
+        "ar": "صلاة العشاء"
+      },
+      "description": {
+        "so": "Afar rakcadood. Akhriska kor labada hore, hoos labada dambe. Tashahhud koowaad rakcada labaad kadib.",
+        "en": "Four rak'ahs. Aloud in the first two, silent in the last two. First tashahhud after the second rak'ah.",
+        "ar": "أربع ركعات، جهر في الأوليين وإسرار في الأخريين، والتشهد الأول بعد الثانية."
+      },
+      "recitationMode": {
+        "aloudRakahs": [
+          1,
+          2
+        ]
+      },
+      "sequenceId": "salah.sequence.isha",
+      "timeWindowId": "times.window.isha",
+      "classification": "fard",
+      "madhhabPosition": "ittifaq",
+      "citationIds": [
+        "cit.abu_shuja.times",
+        "cit.bukhari.jahr_isha"
+      ],
+      "verification": {
+        "status": "source_verification_pending",
+        "preparedBy": "AI-assisted draft (Claude). Not a scholar. Not approved.",
+        "preparedAt": "2026-12-07",
+        "sourceCheckedBy": null,
+        "sourceCheckedAt": null,
+        "reviewer": null,
+        "reviewerQualification": null,
+        "approvedBy": [],
+        "approvalDate": null,
+        "translationReview": {
+          "so": "pending",
+          "en": "pending",
+          "ar": "pending"
+        },
+        "notes": null
+      }
+    }
+  ]
+}

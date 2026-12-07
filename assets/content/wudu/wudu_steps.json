@@ -1,0 +1,784 @@
+{
+  "schemaVersion": 1,
+  "file": "wudu/wudu_steps",
+  "records": [
+    {
+      "id": "wudu.guide.complete",
+      "type": "guide",
+      "moduleId": "wudu.module",
+      "title": {
+        "so": "Weysada dhammaystiran tallaabo-tallaabo",
+        "en": "Complete wudu step by step",
+        "ar": "الوضوء الكامل خطوة بخطوة"
+      },
+      "description": {
+        "so": "Faraa'idka iyo sunnooyinka oo isku xigxiga. Tallaabo kasta waxay sheegaysaa inay faral ama sunno tahay.",
+        "en": "Obligatory and sunnah acts in order. Each step states whether it is obligatory or sunnah.",
+        "ar": "الفروض والسنن مرتبة، وكل خطوة تبين حكمها."
+      },
+      "classification": "informational",
+      "madhhabPosition": "mutamad",
+      "stepIds": [
+        "wudu.step.intention",
+        "wudu.step.bismillah",
+        "wudu.step.wash_hands",
+        "wudu.step.rinse_mouth",
+        "wudu.step.rinse_nose",
+        "wudu.step.wash_face",
+        "wudu.step.wash_arms",
+        "wudu.step.wipe_head",
+        "wudu.step.wipe_ears",
+        "wudu.step.wash_feet",
+        "wudu.step.dua_after"
+      ],
+      "citationIds": [
+        "cit.bukhari.uthman_wudu",
+        "cit.muslim.uthman_wudu",
+        "cit.abu_shuja.wudu"
+      ],
+      "verification": {
+        "status": "source_verification_pending",
+        "preparedBy": "AI-assisted draft (Claude). Not a scholar. Not approved.",
+        "preparedAt": "2026-12-07",
+        "sourceCheckedBy": null,
+        "sourceCheckedAt": null,
+        "reviewer": null,
+        "reviewerQualification": null,
+        "approvedBy": [],
+        "approvalDate": null,
+        "translationReview": {
+          "so": "pending",
+          "en": "pending",
+          "ar": "pending"
+        },
+        "notes": null
+      }
+    },
+    {
+      "id": "wudu.guide.minimum",
+      "type": "guide",
+      "moduleId": "wudu.module",
+      "title": {
+        "so": "Weysada ugu yar ee ansaxda",
+        "en": "Minimum valid wudu",
+        "ar": "أقل الوضوء المجزئ"
+      },
+      "description": {
+        "so": "Faraa'idka oo keliya. Waxay ku ansaxdaa weysada, laakiin ajarka sunnooyinka waa ka dhumayaa.",
+        "en": "Obligatory acts only. The wudu is valid, but the reward of the sunnahs is missed.",
+        "ar": "الفروض وحدها؛ يصح بها الوضوء وتفوت فضيلة السنن."
+      },
+      "classification": "informational",
+      "madhhabPosition": "mutamad",
+      "stepIds": [
+        "wudu.step.wash_face",
+        "wudu.step.wash_arms",
+        "wudu.step.wipe_head",
+        "wudu.step.wash_feet"
+      ],
+      "displayMode": "minimum",
+      "citationIds": [
+        "cit.quran.5_6",
+        "cit.safina.wudu_fard"
+      ],
+      "verification": {
+        "status": "source_verification_pending",
+        "preparedBy": "AI-assisted draft (Claude). Not a scholar. Not approved.",
+        "preparedAt": "2026-12-07",
+        "sourceCheckedBy": null,
+        "sourceCheckedAt": null,
+        "reviewer": null,
+        "reviewerQualification": null,
+        "approvedBy": [],
+        "approvalDate": null,
+        "translationReview": {
+          "so": "pending",
+          "en": "pending",
+          "ar": "pending"
+        },
+        "notes": null
+      }
+    },
+    {
+      "id": "wudu.step.intention",
+      "type": "step",
+      "moduleId": "wudu.module",
+      "stepNumber": 1,
+      "title": {
+        "so": "Niyadda",
+        "en": "Intention",
+        "ar": "النية"
+      },
+      "description": {
+        "so": "Qalbigaaga ku go'aami inaad weysaynayso si aad u gudato faralka weysada. Niyaddu waa qalbiga; ma jiro eray la yiraahdo oo waajib ah. Niyaddu waa inay jirto marka wejiga la bilaabo in la dhaqo.",
+        "en": "Resolve in your heart that you are making wudu to fulfil its obligation. The intention is in the heart; no spoken formula is obligatory. It must be present when you begin washing the face.",
+        "ar": "اقصد بقلبك أداء فرض الوضوء؛ فالنية محلها القلب ولا تتعين صيغة لفظية، ويجب وجودها عند أول غسل الوجه."
+      },
+      "minimum": {
+        "so": "Niyad qalbiga ah oo la socota bilowga dhaqidda wejiga.",
+        "en": "Intention in the heart at the start of washing the face.",
+        "ar": "نية قلبية مقرونة بأول غسل الوجه."
+      },
+      "complete": {
+        "so": "Niyadda ka bilow bilowga weysada, ku sii hay ilaa wejiga.",
+        "en": "Begin the intention at the start of wudu and keep it until the face.",
+        "ar": "ابدأ النية من أول الوضوء واستصحبها إلى الوجه."
+      },
+      "classification": "fard",
+      "madhhabPosition": "mutamad",
+      "validity": {
+        "so": "Haddii niyaddu aysan la socon wejiga (tusaale waxay timid wejiga kadib), waa in wejiga dib loo dhaqo iyadoo niyad la leeyahay.",
+        "en": "If the intention was not present with the face (e.g. it came after), the face must be washed again with the intention.",
+        "ar": "إن لم تقترن النية بغسل الوجه وجب إعادة غسله مع النية."
+      },
+      "movement": {
+        "so": "Sawir aan dhaqdhaqaaq lahayn: qofka oo diyaar u ah weysada, calaamad qalbiga ah.",
+        "en": "No movement: a person ready for wudu with a heart symbol.",
+        "ar": "لا حركة: شخص متهيئ للوضوء مع رمز للقلب."
+      },
+      "recitationIds": [],
+      "illustrationId": null,
+      "illustrationSpecId": "ill.wudu.intention.main",
+      "audioId": null,
+      "citationIds": [
+        "cit.bukhari.niyyah",
+        "cit.muslim.niyyah",
+        "cit.mughni.wudu"
+      ],
+      "relatedIds": [
+        "wudu.item.niyyah"
+      ],
+      "verification": {
+        "status": "source_verification_pending",
+        "preparedBy": "AI-assisted draft (Claude). Not a scholar. Not approved.",
+        "preparedAt": "2026-12-07",
+        "sourceCheckedBy": null,
+        "sourceCheckedAt": null,
+        "reviewer": null,
+        "reviewerQualification": null,
+        "approvedBy": [],
+        "approvalDate": null,
+        "translationReview": {
+          "so": "pending",
+          "en": "pending",
+          "ar": "pending"
+        },
+        "notes": null
+      }
+    },
+    {
+      "id": "wudu.step.bismillah",
+      "type": "step",
+      "moduleId": "wudu.module",
+      "stepNumber": 2,
+      "title": {
+        "so": "Bismillaah",
+        "en": "Bismillah",
+        "ar": "التسمية"
+      },
+      "description": {
+        "so": "Dheh «Bismillaah» bilowga weysada. Waa sunno; haddii la illoobo weysadu way ansaxdaa.",
+        "en": "Say «Bismillah» at the start of wudu. It is sunnah; if forgotten, the wudu is still valid.",
+        "ar": "قل «بسم الله» في أول الوضوء، وهي سنة يصح الوضوء بدونها."
+      },
+      "minimum": null,
+      "complete": {
+        "so": "«Bismillaahir Raxmaanir Raxiim» oo buuxda.",
+        "en": "The full basmalah.",
+        "ar": "البسملة كاملة."
+      },
+      "classification": "sunnah",
+      "madhhabPosition": "mutamad",
+      "validity": null,
+      "movement": {
+        "so": "Dhaqdhaqaaq ma leh.",
+        "en": "No movement.",
+        "ar": "لا حركة."
+      },
+      "recitationIds": [
+        "recitation.bismillah_wudu"
+      ],
+      "illustrationId": null,
+      "illustrationSpecId": null,
+      "audioId": null,
+      "citationIds": [
+        "cit.abu_dawud.basmala_wudu",
+        "cit.abu_shuja.wudu"
+      ],
+      "verification": {
+        "status": "source_verification_pending",
+        "preparedBy": "AI-assisted draft (Claude). Not a scholar. Not approved.",
+        "preparedAt": "2026-12-07",
+        "sourceCheckedBy": null,
+        "sourceCheckedAt": null,
+        "reviewer": null,
+        "reviewerQualification": null,
+        "approvedBy": [],
+        "approvalDate": null,
+        "translationReview": {
+          "so": "pending",
+          "en": "pending",
+          "ar": "pending"
+        },
+        "notes": null
+      }
+    },
+    {
+      "id": "wudu.step.wash_hands",
+      "type": "step",
+      "moduleId": "wudu.module",
+      "stepNumber": 3,
+      "title": {
+        "so": "Dhaqidda calaacalaha",
+        "en": "Washing the hands",
+        "ar": "غسل الكفين"
+      },
+      "description": {
+        "so": "Dhaq labada calaacal ilaa curcurka saddex jeer, faraha dhexdooda gali.",
+        "en": "Wash both hands up to the wrists three times, passing water between the fingers.",
+        "ar": "اغسل الكفين إلى الكوعين ثلاثًا مع تخليل الأصابع."
+      },
+      "minimum": null,
+      "complete": {
+        "so": "Saddex jeer, ka hor intaan gacanta weelka la gelin.",
+        "en": "Three times, before putting the hand into the vessel.",
+        "ar": "ثلاثًا قبل إدخالهما الإناء."
+      },
+      "classification": "sunnah",
+      "madhhabPosition": "mutamad",
+      "validity": null,
+      "movement": {
+        "so": "Labada calaacal oo biyo hoostooda isku xoqaya; fallaadho wareeg ah oo faraha dhexdooda ah.",
+        "en": "Both palms rubbed together under water; circular arrows between fingers.",
+        "ar": "دلك الكفين تحت الماء مع أسهم دائرية بين الأصابع."
+      },
+      "recitationIds": [],
+      "illustrationId": null,
+      "illustrationSpecId": "ill.wudu.wash_hands.main",
+      "audioId": null,
+      "citationIds": [
+        "cit.bukhari.uthman_wudu",
+        "cit.abu_shuja.wudu"
+      ],
+      "verification": {
+        "status": "source_verification_pending",
+        "preparedBy": "AI-assisted draft (Claude). Not a scholar. Not approved.",
+        "preparedAt": "2026-12-07",
+        "sourceCheckedBy": null,
+        "sourceCheckedAt": null,
+        "reviewer": null,
+        "reviewerQualification": null,
+        "approvedBy": [],
+        "approvalDate": null,
+        "translationReview": {
+          "so": "pending",
+          "en": "pending",
+          "ar": "pending"
+        },
+        "notes": null
+      }
+    },
+    {
+      "id": "wudu.step.rinse_mouth",
+      "type": "step",
+      "moduleId": "wudu.module",
+      "stepNumber": 4,
+      "title": {
+        "so": "Luqluqashada afka",
+        "en": "Rinsing the mouth",
+        "ar": "المضمضة"
+      },
+      "description": {
+        "so": "Biyo afka geli, wareeji, kadibna tuf. Saddex jeer. Waa sunno.",
+        "en": "Take water into the mouth, move it around and spit it out. Three times. It is sunnah.",
+        "ar": "أدخل الماء فمك وأدره ثم مجّه، ثلاثًا، وهي سنة."
+      },
+      "minimum": null,
+      "complete": {
+        "so": "Saddex jeer, gacanta midig. Tan ugu fiican: hal sacab biyo ah oo afka iyo sanka la wadaago, saddex jeer.",
+        "en": "Three times with the right hand. Best: one handful shared between mouth and nose, three times.",
+        "ar": "ثلاثًا باليمنى، والأفضل الجمع بين المضمضة والاستنشاق بثلاث غرفات."
+      },
+      "classification": "sunnah",
+      "madhhabPosition": "mutamad",
+      "validity": null,
+      "movement": {
+        "so": "Gacanta midig oo biyo afka u qaadaysa; fallaadh afka gudihiisa wareegaysa.",
+        "en": "Right hand bringing water to the mouth; arrow circling inside the mouth.",
+        "ar": "اليد اليمنى تحمل الماء إلى الفم وسهم دائري داخله."
+      },
+      "recitationIds": [],
+      "illustrationId": null,
+      "illustrationSpecId": "ill.wudu.rinse_mouth.main",
+      "audioId": null,
+      "citationIds": [
+        "cit.bukhari.abdullah_zayd_wudu",
+        "cit.abu_shuja.wudu",
+        "cit.minhaj.wudu"
+      ],
+      "verification": {
+        "status": "source_verification_pending",
+        "preparedBy": "AI-assisted draft (Claude). Not a scholar. Not approved.",
+        "preparedAt": "2026-12-07",
+        "sourceCheckedBy": null,
+        "sourceCheckedAt": null,
+        "reviewer": null,
+        "reviewerQualification": null,
+        "approvedBy": [],
+        "approvalDate": null,
+        "translationReview": {
+          "so": "pending",
+          "en": "pending",
+          "ar": "pending"
+        },
+        "notes": null
+      }
+    },
+    {
+      "id": "wudu.step.rinse_nose",
+      "type": "step",
+      "moduleId": "wudu.module",
+      "stepNumber": 5,
+      "title": {
+        "so": "Biyo sanka la geliyo laguna soo saaro",
+        "en": "Rinsing the nose",
+        "ar": "الاستنشاق والاستنثار"
+      },
+      "description": {
+        "so": "Gacanta midig ku soo qaad biyo sanka; neefta ku jiid, kadibna gacanta bidix ku soo saar (istinthaar). Saddex jeer. Waa sunno.",
+        "en": "Draw water into the nose with the right hand, then blow it out using the left hand. Three times. It is sunnah.",
+        "ar": "اجذب الماء بنفَسك إلى الأنف باليمنى ثم انثره باليسرى، ثلاثًا، وهو سنة."
+      },
+      "minimum": null,
+      "complete": {
+        "so": "Saddex jeer, si fiican u jiid haddii aanad soonnayn.",
+        "en": "Three times, drawing in well if not fasting.",
+        "ar": "ثلاثًا مع المبالغة لغير الصائم."
+      },
+      "classification": "sunnah",
+      "madhhabPosition": "mutamad",
+      "validity": null,
+      "movement": {
+        "so": "Fallaadh kor u socota (biyaha oo sanka gelaya), fallaadh hoos u socota (soo saarid) gacanta bidix.",
+        "en": "Up arrow (water drawn in), down arrow (blown out) with the left hand.",
+        "ar": "سهم إلى أعلى للاستنشاق وسهم إلى أسفل للاستنثار باليسرى."
+      },
+      "recitationIds": [],
+      "illustrationId": null,
+      "illustrationSpecId": "ill.wudu.rinse_nose.main",
+      "audioId": null,
+      "citationIds": [
+        "cit.bukhari.abdullah_zayd_wudu",
+        "cit.abu_shuja.wudu"
+      ],
+      "verification": {
+        "status": "source_verification_pending",
+        "preparedBy": "AI-assisted draft (Claude). Not a scholar. Not approved.",
+        "preparedAt": "2026-12-07",
+        "sourceCheckedBy": null,
+        "sourceCheckedAt": null,
+        "reviewer": null,
+        "reviewerQualification": null,
+        "approvedBy": [],
+        "approvalDate": null,
+        "translationReview": {
+          "so": "pending",
+          "en": "pending",
+          "ar": "pending"
+        },
+        "notes": null
+      }
+    },
+    {
+      "id": "wudu.step.wash_face",
+      "type": "step",
+      "moduleId": "wudu.module",
+      "stepNumber": 6,
+      "title": {
+        "so": "Dhaqidda wejiga",
+        "en": "Washing the face",
+        "ar": "غسل الوجه"
+      },
+      "description": {
+        "so": "Dhaq wejiga oo dhan: dhererka waa meesha timaha caadi ahaan ka bilaabmaan ilaa gadhka hoostiisa (garka), ballaca waa dheg ilaa dheg. Niyaddu waa inay halkan joogto. Gadh khafiif ah: maqaarka hoose waa la gaarsiinayaa biyaha. Gadh cufan: dushiisa waa la dhaqayaa, dhexdiisana waa sunno in faraha la geliyo.",
+        "en": "Wash the whole face: lengthwise from the usual hairline to under the chin, widthwise from ear to ear. The intention must be present here. Light beard: water must reach the skin beneath. Thick beard: wash its outer surface; passing fingers through it is sunnah.",
+        "ar": "اغسل الوجه كله: طولًا من منابت شعر الرأس غالبًا إلى أسفل الذقن، وعرضًا من الأذن إلى الأذن، مع اقتران النية. اللحية الخفيفة يجب إيصال الماء إلى بشرتها، والكثة يغسل ظاهرها ويسن تخليلها."
+      },
+      "minimum": {
+        "so": "Mar keliya oo wejiga oo dhan gaarta, iyadoo niyad la socoto.",
+        "en": "Once, covering the whole face, with the intention.",
+        "ar": "مرة مستوعبة مع النية."
+      },
+      "complete": {
+        "so": "Saddex jeer, iyo gadhka cufan dhexdiisa.",
+        "en": "Three times, and through a thick beard.",
+        "ar": "ثلاثًا مع تخليل اللحية الكثة."
+      },
+      "classification": "fard",
+      "madhhabPosition": "mutamad",
+      "validity": {
+        "so": "Haddii meel yar oo wejiga ah (sida xuduudda timaha, garka hoostiisa ama dhegaha agtooda) qallalan tahay, weysadu ma ansaxdo ilaa la dhaqo iyo inta ka dambeysa.",
+        "en": "If a small part of the face (hairline, under the chin, near the ears) stays dry, wudu is not valid until it and what follows are washed.",
+        "ar": "إن بقيت لمعة من الوجه لم يصح حتى تغسل ويُعاد ما بعدها."
+      },
+      "movement": {
+        "so": "Labada gacmood oo biyo wejiga ku shubaya; fallaadho kor-hoos ah (timaha ilaa garka) iyo dhinac-dhinac ah (dheg ilaa dheg). Xariiq dhibcood ah oo xuduudda wejiga muujinaysa.",
+        "en": "Both hands pouring water on the face; arrows top-to-bottom (hairline to chin) and side-to-side (ear to ear). Dotted outline showing the face boundary.",
+        "ar": "اليدان تصبان الماء على الوجه مع أسهم من أعلى إلى أسفل ومن الأذن إلى الأذن وخط منقط يحدد الوجه."
+      },
+      "recitationIds": [],
+      "illustrationId": null,
+      "illustrationSpecId": "ill.wudu.wash_face.main",
+      "audioId": null,
+      "citationIds": [
+        "cit.quran.5_6",
+        "cit.minhaj.wudu",
+        "cit.safina.wudu_fard"
+      ],
+      "relatedIds": [
+        "wudu.mistake.face_incomplete"
+      ],
+      "verification": {
+        "status": "source_verification_pending",
+        "preparedBy": "AI-assisted draft (Claude). Not a scholar. Not approved.",
+        "preparedAt": "2026-12-07",
+        "sourceCheckedBy": null,
+        "sourceCheckedAt": null,
+        "reviewer": null,
+        "reviewerQualification": null,
+        "approvedBy": [],
+        "approvalDate": null,
+        "translationReview": {
+          "so": "pending",
+          "en": "pending",
+          "ar": "pending"
+        },
+        "notes": null
+      }
+    },
+    {
+      "id": "wudu.step.wash_arms",
+      "type": "step",
+      "moduleId": "wudu.module",
+      "stepNumber": 7,
+      "title": {
+        "so": "Dhaqidda gacmaha iyo xusulladooda",
+        "en": "Washing the arms including the elbows",
+        "ar": "غسل اليدين مع المرفقين"
+      },
+      "description": {
+        "so": "Dhaq gacanta midig laga bilaabo faraha ilaa xusulka, xusulkana ku dar. Kadib gacanta bidix sidoo kale. Xusulku waa qayb ka mid ah waxa la dhaqayo.",
+        "en": "Wash the right arm from the fingertips up to and including the elbow, then the left arm the same way. The elbow is part of what must be washed.",
+        "ar": "اغسل اليد اليمنى من أطراف الأصابع إلى المرفق مع إدخاله، ثم اليسرى كذلك."
+      },
+      "minimum": {
+        "so": "Mar keliya, labada gacmood xusulladooda ku jiraan.",
+        "en": "Once, both arms including the elbows.",
+        "ar": "مرة مع إدخال المرفقين."
+      },
+      "complete": {
+        "so": "Saddex jeer, midigta oo la hormariyo, faraha dhexdooda, xoogaana xusulka ka sarreeya.",
+        "en": "Three times, right first, between the fingers, and a little above the elbow.",
+        "ar": "ثلاثًا مع التيامن والتخليل وإطالة الغرة قليلًا فوق المرفق."
+      },
+      "classification": "fard",
+      "madhhabPosition": "mutamad",
+      "validity": {
+        "so": "Haddii xusulka ama meel gacanta ka mid ah (ama hoosta ciddiyaha, ama hoosta faraantiga adag) biyo gaari waayaan, weysadu ma ansaxdo.",
+        "en": "If the elbow or any part of the arm (or under a tight ring) is not reached by water, the wudu is not valid.",
+        "ar": "إن لم يصل الماء إلى المرفق أو جزء من اليد لم يصح."
+      },
+      "movement": {
+        "so": "Fallaadh faraha ka bilaabanta oo xusulka dhaafaysa; xusulka oo si cad loo calaamadeeyay. Midig marka hore, kadib bidix.",
+        "en": "Arrow from fingertips past the elbow; the elbow clearly highlighted. Right first, then left.",
+        "ar": "سهم من أطراف الأصابع متجاوز المرفق مع إبراز المرفق، اليمنى ثم اليسرى."
+      },
+      "recitationIds": [],
+      "illustrationId": null,
+      "illustrationSpecId": "ill.wudu.wash_arms.main",
+      "audioId": null,
+      "citationIds": [
+        "cit.quran.5_6",
+        "cit.minhaj.wudu"
+      ],
+      "relatedIds": [
+        "wudu.mistake.elbows_missed"
+      ],
+      "verification": {
+        "status": "source_verification_pending",
+        "preparedBy": "AI-assisted draft (Claude). Not a scholar. Not approved.",
+        "preparedAt": "2026-12-07",
+        "sourceCheckedBy": null,
+        "sourceCheckedAt": null,
+        "reviewer": null,
+        "reviewerQualification": null,
+        "approvedBy": [],
+        "approvalDate": null,
+        "translationReview": {
+          "so": "pending",
+          "en": "pending",
+          "ar": "pending"
+        },
+        "notes": null
+      }
+    },
+    {
+      "id": "wudu.step.wipe_head",
+      "type": "step",
+      "moduleId": "wudu.module",
+      "stepNumber": 8,
+      "title": {
+        "so": "Marsashada madaxa",
+        "en": "Wiping the head",
+        "ar": "مسح الرأس"
+      },
+      "description": {
+        "so": "Gacmaha qoyan madaxa mari. Faralka waa qayb ka mid ah madaxa (xitaa timo yar oo madaxa xuduuddiisa ku jira). Sunnadu waa madaxa oo dhan: hore ilaa dabada, kadibna dib ugu soo celi meeshii laga bilaabay.",
+        "en": "Wipe the head with wet hands. The obligation is part of the head (even a few hairs within its boundary). The sunnah is the whole head: front to back, then back to where you started.",
+        "ar": "امسح رأسك بيدين مبتلتين؛ والفرض مسح بعضه ولو بعض شعرة في حده، والسنة استيعابه بالذهاب من المقدم إلى القفا ثم الرجوع."
+      },
+      "minimum": {
+        "so": "Marsasho qayb ka mid ah madaxa.",
+        "en": "Wiping part of the head.",
+        "ar": "مسح بعض الرأس."
+      },
+      "complete": {
+        "so": "Madaxa oo dhan, hore iyo gadaal, saddex jeer.",
+        "en": "The whole head, forward and back, three times.",
+        "ar": "استيعاب الرأس ذهابًا وإيابًا ثلاثًا."
+      },
+      "classification": "fard",
+      "madhhabPosition": "mutamad",
+      "validity": {
+        "so": "Haddii madaxa aan waxba laga marsan (tusaale cimaamad oo keliya la marsaday), weysadu ma ansaxdo.",
+        "en": "If nothing of the head itself is wiped (e.g. only a turban), the wudu is not valid.",
+        "ar": "إن لم يمسح شيئًا من الرأس نفسه كالاقتصار على العمامة لم يصح."
+      },
+      "movement": {
+        "so": "Labada gacmood oo madaxa hore saaran; fallaadh gadaal u socota ilaa qoorta-sare, kadib fallaadh dib u soo laabanaysa.",
+        "en": "Both hands at the front of the head; arrow moving back to the nape, then an arrow returning forward.",
+        "ar": "اليدان على مقدم الرأس مع سهم إلى القفا ثم سهم راجع."
+      },
+      "recitationIds": [],
+      "illustrationId": null,
+      "illustrationSpecId": "ill.wudu.wipe_head.main",
+      "audioId": null,
+      "citationIds": [
+        "cit.quran.5_6",
+        "cit.bukhari.abdullah_zayd_wudu",
+        "cit.minhaj.wudu"
+      ],
+      "relatedIds": [
+        "wudu.mistake.head_not_wiped"
+      ],
+      "khilaf": [
+        {
+          "id": "wudu.step.wipe_head.khilaf.1",
+          "scope": "between_madhahib",
+          "summary": {
+            "so": "Madhabyada kale waxay waajibiyaan qiyaas ka badan (tusaale rubuc ama madaxa oo dhan). App-kan wuxuu muujinayaa qowlka Shaaficiga: qayb ayaa ku filan.",
+            "en": "Other schools require more (e.g. a quarter or the whole head). This app shows the Shafi'i position: part suffices.",
+            "ar": "تشترط مذاهب أخرى قدرًا أكبر كالربع أو الكل، ويعرض التطبيق مذهب الشافعية بإجزاء البعض."
+          }
+        }
+      ],
+      "verification": {
+        "status": "source_verification_pending",
+        "preparedBy": "AI-assisted draft (Claude). Not a scholar. Not approved.",
+        "preparedAt": "2026-12-07",
+        "sourceCheckedBy": null,
+        "sourceCheckedAt": null,
+        "reviewer": null,
+        "reviewerQualification": null,
+        "approvedBy": [],
+        "approvalDate": null,
+        "translationReview": {
+          "so": "pending",
+          "en": "pending",
+          "ar": "pending"
+        },
+        "notes": null
+      }
+    },
+    {
+      "id": "wudu.step.wipe_ears",
+      "type": "step",
+      "moduleId": "wudu.module",
+      "stepNumber": 9,
+      "title": {
+        "so": "Marsashada dhegaha",
+        "en": "Wiping the ears",
+        "ar": "مسح الأذنين"
+      },
+      "description": {
+        "so": "Biyo cusub ku qoy faraha. Faraha murugsada dhegaha gudahooda mari, suulasha dhegaha gadaashooda. Waa sunno.",
+        "en": "Wet the fingers with fresh water. Wipe inside the ears with the index fingers and behind them with the thumbs. It is sunnah.",
+        "ar": "بلّ أصابعك بماء جديد، وامسح باطن الأذنين بالسبابتين وظاهرهما بالإبهامين، وهو سنة."
+      },
+      "minimum": null,
+      "complete": {
+        "so": "Biyo cusub, gudaha iyo dibadda, saddex jeer.",
+        "en": "Fresh water, inside and outside, three times.",
+        "ar": "بماء جديد ظاهرًا وباطنًا ثلاثًا."
+      },
+      "classification": "sunnah",
+      "madhhabPosition": "mutamad",
+      "validity": null,
+      "movement": {
+        "so": "Farta murugsato oo dhegta gudaha wareegaysa; suulka oo gadaasha dhegta kor u socda.",
+        "en": "Index finger circling inside the ear; thumb moving up behind the ear.",
+        "ar": "السبابة تدور داخل الأذن والإبهام خلفها."
+      },
+      "recitationIds": [],
+      "illustrationId": null,
+      "illustrationSpecId": "ill.wudu.wipe_ears.main",
+      "audioId": null,
+      "citationIds": [
+        "cit.abu_shuja.wudu",
+        "cit.minhaj.wudu"
+      ],
+      "verification": {
+        "status": "source_verification_pending",
+        "preparedBy": "AI-assisted draft (Claude). Not a scholar. Not approved.",
+        "preparedAt": "2026-12-07",
+        "sourceCheckedBy": null,
+        "sourceCheckedAt": null,
+        "reviewer": null,
+        "reviewerQualification": null,
+        "approvedBy": [],
+        "approvalDate": null,
+        "translationReview": {
+          "so": "pending",
+          "en": "pending",
+          "ar": "pending"
+        },
+        "notes": null
+      }
+    },
+    {
+      "id": "wudu.step.wash_feet",
+      "type": "step",
+      "moduleId": "wudu.module",
+      "stepNumber": 10,
+      "title": {
+        "so": "Dhaqidda lugaha iyo canqowyada",
+        "en": "Washing the feet including the ankles",
+        "ar": "غسل الرجلين مع الكعبين"
+      },
+      "description": {
+        "so": "Dhaq lugta midig ilaa canqowga, canqowgana ku dar; si gaar ah u fiiri cidhibta iyo faraha dhexdooda. Kadib lugta bidix sidoo kale.",
+        "en": "Wash the right foot up to and including the ankle, paying special attention to the heel and between the toes. Then the left foot the same way.",
+        "ar": "اغسل الرجل اليمنى إلى الكعبين مع إدخالهما، واعتن بالعقب وما بين الأصابع، ثم اليسرى كذلك."
+      },
+      "minimum": {
+        "so": "Mar keliya, labada lugood canqowyadooda ku jiraan.",
+        "en": "Once, both feet including the ankles.",
+        "ar": "مرة مع إدخال الكعبين."
+      },
+      "complete": {
+        "so": "Saddex jeer, midigta marka hore, faraha lugaha dhexdooda la geliyo farta yar ee gacanta bidix.",
+        "en": "Three times, right first, passing the left little finger between the toes.",
+        "ar": "ثلاثًا مع التيامن وتخليل الأصابع بخنصر اليسرى."
+      },
+      "classification": "fard",
+      "madhhabPosition": "mutamad",
+      "validity": {
+        "so": "Haddii cidhibta ama meel lugta ka mid ah qallalan tahay, weysadu ma ansaxdo.",
+        "en": "If the heel or any part of the foot stays dry, the wudu is not valid.",
+        "ar": "إن بقي العقب أو جزء من الرجل لم يصح."
+      },
+      "movement": {
+        "so": "Fallaadh faraha lugaha ka bilaabanta oo canqowga dhaafaysa; cidhibta iyo canqowga oo la calaamadeeyay.",
+        "en": "Arrow from the toes past the ankle; heel and ankle highlighted.",
+        "ar": "سهم من الأصابع متجاوز الكعب مع إبراز العقب والكعب."
+      },
+      "recitationIds": [],
+      "illustrationId": null,
+      "illustrationSpecId": "ill.wudu.wash_feet.main",
+      "audioId": null,
+      "citationIds": [
+        "cit.quran.5_6",
+        "cit.bukhari.heels",
+        "cit.muslim.heels",
+        "cit.minhaj.wudu"
+      ],
+      "relatedIds": [
+        "wudu.mistake.heels_dry"
+      ],
+      "verification": {
+        "status": "source_verification_pending",
+        "preparedBy": "AI-assisted draft (Claude). Not a scholar. Not approved.",
+        "preparedAt": "2026-12-07",
+        "sourceCheckedBy": null,
+        "sourceCheckedAt": null,
+        "reviewer": null,
+        "reviewerQualification": null,
+        "approvedBy": [],
+        "approvalDate": null,
+        "translationReview": {
+          "so": "pending",
+          "en": "pending",
+          "ar": "pending"
+        },
+        "notes": null
+      }
+    },
+    {
+      "id": "wudu.step.dua_after",
+      "type": "step",
+      "moduleId": "wudu.module",
+      "stepNumber": 11,
+      "title": {
+        "so": "Ducada kadib",
+        "en": "Supplication afterwards",
+        "ar": "الذكر بعده"
+      },
+      "description": {
+        "so": "Weysada kadib dheh shahaadada. Waa sunno.",
+        "en": "After wudu, say the shahadah. It is sunnah.",
+        "ar": "قل الشهادتين بعد الوضوء، وهو سنة."
+      },
+      "minimum": null,
+      "complete": {
+        "so": "Shahaadada sida Saxiix Muslim.",
+        "en": "The shahadah as in Sahih Muslim.",
+        "ar": "الشهادتان كما في صحيح مسلم."
+      },
+      "classification": "sunnah",
+      "madhhabPosition": "mutamad",
+      "validity": null,
+      "movement": {
+        "so": "Dhaqdhaqaaq ma leh.",
+        "en": "No movement.",
+        "ar": "لا حركة."
+      },
+      "recitationIds": [
+        "recitation.wudu_dua_shahada",
+        "recitation.wudu_dua_tawwabin"
+      ],
+      "illustrationId": null,
+      "illustrationSpecId": null,
+      "audioId": null,
+      "citationIds": [
+        "cit.muslim.dua_after_wudu"
+      ],
+      "verification": {
+        "status": "source_verification_pending",
+        "preparedBy": "AI-assisted draft (Claude). Not a scholar. Not approved.",
+        "preparedAt": "2026-12-07",
+        "sourceCheckedBy": null,
+        "sourceCheckedAt": null,
+        "reviewer": null,
+        "reviewerQualification": null,
+        "approvedBy": [],
+        "approvalDate": null,
+        "translationReview": {
+          "so": "pending",
+          "en": "pending",
+          "ar": "pending"
+        },
+        "notes": null
+      }
+    }
+  ]
+}

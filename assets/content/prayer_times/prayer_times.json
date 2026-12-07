@@ -1,0 +1,944 @@
+{
+  "schemaVersion": 1,
+  "file": "prayer_times/prayer_times",
+  "note": "Visual, sign-based explanation only. No clock times, GPS, city or calculation. arcPosition is a drawing coordinate on the schematic day arc, not a time.",
+  "records": [
+    {
+      "id": "times.module",
+      "type": "module",
+      "moduleId": "times.module",
+      "title": {
+        "so": "Waqtiyada Salaadda",
+        "en": "Prayer Times",
+        "ar": "مواقيت الصلاة"
+      },
+      "description": {
+        "so": "Calaamadaha dabiiciga ah ee waqti kasta: qorraxda, hooska iyo cirka.",
+        "en": "The natural signs of each time: the sun, shadows and the sky.",
+        "ar": "العلامات الطبيعية لكل وقت: الشمس والظل والسماء."
+      },
+      "classification": "informational",
+      "madhhabPosition": "not_applicable",
+      "windowIds": [
+        "times.window.fajr",
+        "times.window.dhuhr",
+        "times.window.asr",
+        "times.window.maghrib",
+        "times.window.isha"
+      ],
+      "citationIds": [
+        "cit.quran.4_103",
+        "cit.quran.17_78"
+      ],
+      "verification": {
+        "status": "source_verification_pending",
+        "preparedBy": "AI-assisted draft (Claude). Not a scholar. Not approved.",
+        "preparedAt": "2026-12-07",
+        "sourceCheckedBy": null,
+        "sourceCheckedAt": null,
+        "reviewer": null,
+        "reviewerQualification": null,
+        "approvedBy": [],
+        "approvalDate": null,
+        "translationReview": {
+          "so": "pending",
+          "en": "pending",
+          "ar": "pending"
+        },
+        "notes": null
+      }
+    },
+    {
+      "id": "times.phase.false_dawn",
+      "type": "time_phase",
+      "moduleId": "times.module",
+      "arcPosition": 0.02,
+      "title": {
+        "so": "Waaberiga beenta ah",
+        "en": "False dawn",
+        "ar": "الفجر الكاذب"
+      },
+      "description": {
+        "so": "Iftiin dheer oo cirka kor u taagan (sida dabada yeyda), kadibna mugdi ayaa soo noqda. Waqtiga Subax kuma bilaabmo.",
+        "en": "A vertical streak of light rising up the sky, after which darkness returns. Fajr time does not begin with it.",
+        "ar": "بياض مستطيل يصعد في السماء ثم تعقبه ظلمة، ولا يدخل به وقت الصبح."
+      },
+      "classification": "informational",
+      "madhhabPosition": "mutamad",
+      "illustrationId": null,
+      "illustrationSpecId": "ill.times.false_dawn.main",
+      "citationIds": [
+        "cit.bukhari.two_dawns",
+        "cit.minhaj.times"
+      ],
+      "verification": {
+        "status": "source_verification_pending",
+        "preparedBy": "AI-assisted draft (Claude). Not a scholar. Not approved.",
+        "preparedAt": "2026-12-07",
+        "sourceCheckedBy": null,
+        "sourceCheckedAt": null,
+        "reviewer": null,
+        "reviewerQualification": null,
+        "approvedBy": [],
+        "approvalDate": null,
+        "translationReview": {
+          "so": "pending",
+          "en": "pending",
+          "ar": "pending"
+        },
+        "notes": null
+      }
+    },
+    {
+      "id": "times.phase.true_dawn",
+      "type": "time_phase",
+      "moduleId": "times.module",
+      "arcPosition": 0.05,
+      "title": {
+        "so": "Waaberiga runta ah",
+        "en": "True dawn",
+        "ar": "الفجر الصادق"
+      },
+      "description": {
+        "so": "Iftiin cad oo si ballaaran ugu fidsan geeska bari (dhinac-dhinac), oo sii kordhaya. Waqtiga Subax halkan ayuu ka bilaabmaa.",
+        "en": "White light spreading horizontally along the eastern horizon and increasing. Fajr time begins here.",
+        "ar": "بياض منتشر معترض في الأفق الشرقي يزداد، وبه يدخل وقت الصبح."
+      },
+      "classification": "informational",
+      "madhhabPosition": "ittifaq",
+      "illustrationId": null,
+      "illustrationSpecId": "ill.times.true_dawn.main",
+      "citationIds": [
+        "cit.quran.2_187",
+        "cit.bukhari.two_dawns",
+        "cit.muslim.times_ibn_amr"
+      ],
+      "verification": {
+        "status": "source_verification_pending",
+        "preparedBy": "AI-assisted draft (Claude). Not a scholar. Not approved.",
+        "preparedAt": "2026-12-07",
+        "sourceCheckedBy": null,
+        "sourceCheckedAt": null,
+        "reviewer": null,
+        "reviewerQualification": null,
+        "approvedBy": [],
+        "approvalDate": null,
+        "translationReview": {
+          "so": "pending",
+          "en": "pending",
+          "ar": "pending"
+        },
+        "notes": null
+      }
+    },
+    {
+      "id": "times.phase.isfar",
+      "type": "time_phase",
+      "moduleId": "times.module",
+      "arcPosition": 0.1,
+      "title": {
+        "so": "Iftiinka (isfaar)",
+        "en": "Brightening (isfar)",
+        "ar": "الإسفار"
+      },
+      "description": {
+        "so": "Cirku si cad ayuu u iftiimaa, qorraxduse weli ma soo bixin.",
+        "en": "The sky becomes clearly bright, but the sun has not yet risen.",
+        "ar": "انتشار الضوء قبل طلوع الشمس."
+      },
+      "classification": "informational",
+      "madhhabPosition": "mutamad",
+      "illustrationId": null,
+      "illustrationSpecId": "ill.times.isfar.main",
+      "citationIds": [
+        "cit.abu_shuja.times"
+      ],
+      "verification": {
+        "status": "source_verification_pending",
+        "preparedBy": "AI-assisted draft (Claude). Not a scholar. Not approved.",
+        "preparedAt": "2026-12-07",
+        "sourceCheckedBy": null,
+        "sourceCheckedAt": null,
+        "reviewer": null,
+        "reviewerQualification": null,
+        "approvedBy": [],
+        "approvalDate": null,
+        "translationReview": {
+          "so": "pending",
+          "en": "pending",
+          "ar": "pending"
+        },
+        "notes": null
+      }
+    },
+    {
+      "id": "times.phase.sunrise",
+      "type": "time_phase",
+      "moduleId": "times.module",
+      "arcPosition": 0.14,
+      "title": {
+        "so": "Qorrax-soo-bax",
+        "en": "Sunrise",
+        "ar": "طلوع الشمس"
+      },
+      "description": {
+        "so": "Qorraxda oo geeska bari ka soo baxda. Waqtiga Subax halkan ayuu ku dhammaadaa.",
+        "en": "The sun appears on the eastern horizon. Fajr time ends here.",
+        "ar": "ظهور الشمس من الأفق الشرقي، وبه يخرج وقت الصبح."
+      },
+      "classification": "informational",
+      "madhhabPosition": "ittifaq",
+      "illustrationId": null,
+      "illustrationSpecId": "ill.times.sunrise.main",
+      "citationIds": [
+        "cit.muslim.times_ibn_amr"
+      ],
+      "verification": {
+        "status": "source_verification_pending",
+        "preparedBy": "AI-assisted draft (Claude). Not a scholar. Not approved.",
+        "preparedAt": "2026-12-07",
+        "sourceCheckedBy": null,
+        "sourceCheckedAt": null,
+        "reviewer": null,
+        "reviewerQualification": null,
+        "approvedBy": [],
+        "approvalDate": null,
+        "translationReview": {
+          "so": "pending",
+          "en": "pending",
+          "ar": "pending"
+        },
+        "notes": null
+      }
+    },
+    {
+      "id": "times.phase.zawal",
+      "type": "time_phase",
+      "moduleId": "times.module",
+      "arcPosition": 0.5,
+      "title": {
+        "so": "Qorraxda oo dhexda ka leexata (zawaal)",
+        "en": "Sun passing its zenith (zawal)",
+        "ar": "الزوال"
+      },
+      "description": {
+        "so": "Qorraxdu waxay gaartaa meesha ugu sarreysa, hooskuna wuxuu noqdaa kan ugu gaaban. Marka qorraxdu galbeed u leexato oo hooskii bilaabo inuu kordho, waqtiga Duhur ayaa galay. Hooska xilligaas jira (hooska zawaalka) waa la xusuusnaanayaa.",
+        "en": "The sun reaches its highest point and the shadow is at its shortest. When the sun moves west and the shadow starts to lengthen, Dhuhr has begun. The shadow present at that moment (the zawal shadow) is remembered.",
+        "ar": "تبلغ الشمس أعلى السماء ويقصر الظل، فإذا مالت إلى المغرب وبدأ الظل يزيد دخل الظهر، ويُعتبر ظل الزوال."
+      },
+      "classification": "informational",
+      "madhhabPosition": "ittifaq",
+      "illustrationId": null,
+      "illustrationSpecId": "ill.times.zawal.main",
+      "citationIds": [
+        "cit.muslim.times_ibn_amr",
+        "cit.abu_shuja.times"
+      ],
+      "verification": {
+        "status": "source_verification_pending",
+        "preparedBy": "AI-assisted draft (Claude). Not a scholar. Not approved.",
+        "preparedAt": "2026-12-07",
+        "sourceCheckedBy": null,
+        "sourceCheckedAt": null,
+        "reviewer": null,
+        "reviewerQualification": null,
+        "approvedBy": [],
+        "approvalDate": null,
+        "translationReview": {
+          "so": "pending",
+          "en": "pending",
+          "ar": "pending"
+        },
+        "notes": null
+      }
+    },
+    {
+      "id": "times.phase.shadow_equal",
+      "type": "time_phase",
+      "moduleId": "times.module",
+      "arcPosition": 0.66,
+      "title": {
+        "so": "Hooska oo la mid noqda dhererka shayga",
+        "en": "Shadow equal to the object's height",
+        "ar": "مصير ظل الشيء مثله"
+      },
+      "description": {
+        "so": "Hooska shay toosan (ul) wuxuu la mid noqdaa dhererkiisa, marka laga reebo hooska zawaalka. Duhur halkan ayuu ku dhammaadaa, Casarna wuxuu bilaabmaa marka hooska wax yar ka badnaado.",
+        "en": "The shadow of an upright stick equals its height, excluding the zawal shadow. Dhuhr ends here, and Asr begins when the shadow exceeds this slightly.",
+        "ar": "يصير ظل الشيء مثله سوى ظل الزوال، وبه يخرج الظهر، ويدخل العصر بالزيادة عليه."
+      },
+      "classification": "informational",
+      "madhhabPosition": "mutamad",
+      "illustrationId": null,
+      "illustrationSpecId": "ill.times.shadow_equal.main",
+      "citationIds": [
+        "cit.abu_dawud.jibril_times",
+        "cit.abu_shuja.times"
+      ],
+      "verification": {
+        "status": "source_verification_pending",
+        "preparedBy": "AI-assisted draft (Claude). Not a scholar. Not approved.",
+        "preparedAt": "2026-12-07",
+        "sourceCheckedBy": null,
+        "sourceCheckedAt": null,
+        "reviewer": null,
+        "reviewerQualification": null,
+        "approvedBy": [],
+        "approvalDate": null,
+        "translationReview": {
+          "so": "pending",
+          "en": "pending",
+          "ar": "pending"
+        },
+        "notes": null
+      }
+    },
+    {
+      "id": "times.phase.shadow_double",
+      "type": "time_phase",
+      "moduleId": "times.module",
+      "arcPosition": 0.76,
+      "title": {
+        "so": "Hooska oo laba jibaar noqda",
+        "en": "Shadow twice the object's height",
+        "ar": "مصير ظل الشيء مثليه"
+      },
+      "description": {
+        "so": "Hooska wuxuu noqdaa laba jeer dhererka shayga (hooska zawaalka marka laga reebo). Waqtiga Casar ee la doorbiday halkan ayuu ku dhammaadaa.",
+        "en": "The shadow becomes twice the object's height (excluding the zawal shadow). The preferred time of Asr ends here.",
+        "ar": "يصير الظل مثلي الشيء سوى ظل الزوال، وبه ينتهي وقت الاختيار للعصر."
+      },
+      "classification": "informational",
+      "madhhabPosition": "mutamad",
+      "illustrationId": null,
+      "illustrationSpecId": "ill.times.shadow_double.main",
+      "citationIds": [
+        "cit.abu_dawud.jibril_times",
+        "cit.abu_shuja.times"
+      ],
+      "verification": {
+        "status": "source_verification_pending",
+        "preparedBy": "AI-assisted draft (Claude). Not a scholar. Not approved.",
+        "preparedAt": "2026-12-07",
+        "sourceCheckedBy": null,
+        "sourceCheckedAt": null,
+        "reviewer": null,
+        "reviewerQualification": null,
+        "approvedBy": [],
+        "approvalDate": null,
+        "translationReview": {
+          "so": "pending",
+          "en": "pending",
+          "ar": "pending"
+        },
+        "notes": null
+      }
+    },
+    {
+      "id": "times.phase.yellowing",
+      "type": "time_phase",
+      "moduleId": "times.module",
+      "arcPosition": 0.83,
+      "title": {
+        "so": "Qorraxda oo jaalle noqota",
+        "en": "Sun turning yellow",
+        "ar": "اصفرار الشمس"
+      },
+      "description": {
+        "so": "Qorraxdu waxay noqotaa jaalle-daciif ah oo indhaha aan dhibin. Casarka in loo dib dhigo ilaa xilligan cudur-daar la'aan waa la nacay.",
+        "en": "The sun turns pale yellow and no longer dazzles. Delaying Asr until this point without excuse is disapproved.",
+        "ar": "تصفر الشمس ويضعف ضوؤها، ويُكره تأخير العصر إليه بلا عذر."
+      },
+      "classification": "informational",
+      "madhhabPosition": "mutamad",
+      "illustrationId": null,
+      "illustrationSpecId": "ill.times.yellowing.main",
+      "citationIds": [
+        "cit.muslim.times_ibn_amr",
+        "cit.majmu.times"
+      ],
+      "verification": {
+        "status": "source_verification_pending",
+        "preparedBy": "AI-assisted draft (Claude). Not a scholar. Not approved.",
+        "preparedAt": "2026-12-07",
+        "sourceCheckedBy": null,
+        "sourceCheckedAt": null,
+        "reviewer": null,
+        "reviewerQualification": null,
+        "approvedBy": [],
+        "approvalDate": null,
+        "translationReview": {
+          "so": "pending",
+          "en": "pending",
+          "ar": "pending"
+        },
+        "notes": null
+      }
+    },
+    {
+      "id": "times.phase.sunset",
+      "type": "time_phase",
+      "moduleId": "times.module",
+      "arcPosition": 0.88,
+      "title": {
+        "so": "Qorrax-dhac",
+        "en": "Sunset",
+        "ar": "غروب الشمس"
+      },
+      "description": {
+        "so": "Qorraxda oo dhan oo geeska galbeed ka dhacda. Casar wuu dhammaadaa, Maqribna wuu bilaabmaa.",
+        "en": "The whole disc of the sun disappears below the western horizon. Asr ends and Maghrib begins.",
+        "ar": "غياب قرص الشمس كله، وبه يخرج العصر ويدخل المغرب."
+      },
+      "classification": "informational",
+      "madhhabPosition": "ittifaq",
+      "illustrationId": null,
+      "illustrationSpecId": "ill.times.sunset.main",
+      "citationIds": [
+        "cit.bukhari.sunset",
+        "cit.muslim.times_ibn_amr"
+      ],
+      "verification": {
+        "status": "source_verification_pending",
+        "preparedBy": "AI-assisted draft (Claude). Not a scholar. Not approved.",
+        "preparedAt": "2026-12-07",
+        "sourceCheckedBy": null,
+        "sourceCheckedAt": null,
+        "reviewer": null,
+        "reviewerQualification": null,
+        "approvedBy": [],
+        "approvalDate": null,
+        "translationReview": {
+          "so": "pending",
+          "en": "pending",
+          "ar": "pending"
+        },
+        "notes": null
+      }
+    },
+    {
+      "id": "times.phase.red_twilight",
+      "type": "time_phase",
+      "moduleId": "times.module",
+      "arcPosition": 0.92,
+      "title": {
+        "so": "Shafaqa cas",
+        "en": "Red twilight",
+        "ar": "الشفق الأحمر"
+      },
+      "description": {
+        "so": "Cas-cas ku jira geeska galbeed qorrax-dhaca kadib.",
+        "en": "The red glow on the western horizon after sunset.",
+        "ar": "الحمرة في الأفق الغربي بعد الغروب."
+      },
+      "classification": "informational",
+      "madhhabPosition": "mutamad",
+      "illustrationId": null,
+      "illustrationSpecId": "ill.times.red_twilight.main",
+      "citationIds": [
+        "cit.muslim.times_ibn_amr",
+        "cit.minhaj.times"
+      ],
+      "verification": {
+        "status": "source_verification_pending",
+        "preparedBy": "AI-assisted draft (Claude). Not a scholar. Not approved.",
+        "preparedAt": "2026-12-07",
+        "sourceCheckedBy": null,
+        "sourceCheckedAt": null,
+        "reviewer": null,
+        "reviewerQualification": null,
+        "approvedBy": [],
+        "approvalDate": null,
+        "translationReview": {
+          "so": "pending",
+          "en": "pending",
+          "ar": "pending"
+        },
+        "notes": null
+      }
+    },
+    {
+      "id": "times.phase.twilight_gone",
+      "type": "time_phase",
+      "moduleId": "times.module",
+      "arcPosition": 0.95,
+      "title": {
+        "so": "Shafaqa cas oo dhammaada",
+        "en": "Red twilight disappears",
+        "ar": "مغيب الشفق الأحمر"
+      },
+      "description": {
+        "so": "Cas-casku wuu baaba'aa, cirkuna wuu madoobaadaa. Cishe halkan ayuu ka bilaabmaa.",
+        "en": "The red glow vanishes and the sky darkens. Isha begins here.",
+        "ar": "تغيب الحمرة ويُظلم الأفق، وبه يدخل العشاء."
+      },
+      "classification": "informational",
+      "madhhabPosition": "mutamad",
+      "illustrationId": null,
+      "illustrationSpecId": "ill.times.twilight_gone.main",
+      "citationIds": [
+        "cit.muslim.times_ibn_amr",
+        "cit.abu_shuja.times"
+      ],
+      "verification": {
+        "status": "source_verification_pending",
+        "preparedBy": "AI-assisted draft (Claude). Not a scholar. Not approved.",
+        "preparedAt": "2026-12-07",
+        "sourceCheckedBy": null,
+        "sourceCheckedAt": null,
+        "reviewer": null,
+        "reviewerQualification": null,
+        "approvedBy": [],
+        "approvalDate": null,
+        "translationReview": {
+          "so": "pending",
+          "en": "pending",
+          "ar": "pending"
+        },
+        "notes": null
+      }
+    },
+    {
+      "id": "times.phase.third_of_night",
+      "type": "time_phase",
+      "moduleId": "times.module",
+      "arcPosition": 0.98,
+      "title": {
+        "so": "Saddex-meelood-meel habeenka",
+        "en": "First third of the night",
+        "ar": "ثلث الليل"
+      },
+      "description": {
+        "so": "Habeenka oo saddex loo qaybiyo, qaybta koowaad dhammaadkeeda. Waqtiga Cishe ee la doorbiday halkan ayuu ku dhammaadaa (qowlka azhar).",
+        "en": "The end of the first third of the night. The preferred time of Isha ends here (azhar view).",
+        "ar": "انقضاء ثلث الليل الأول، وبه ينتهي وقت الاختيار للعشاء على الأظهر."
+      },
+      "classification": "informational",
+      "madhhabPosition": "mutamad",
+      "illustrationId": null,
+      "illustrationSpecId": null,
+      "citationIds": [
+        "cit.abu_dawud.jibril_times",
+        "cit.minhaj.times"
+      ],
+      "verification": {
+        "status": "source_verification_pending",
+        "preparedBy": "AI-assisted draft (Claude). Not a scholar. Not approved.",
+        "preparedAt": "2026-12-07",
+        "sourceCheckedBy": null,
+        "sourceCheckedAt": null,
+        "reviewer": null,
+        "reviewerQualification": null,
+        "approvedBy": [],
+        "approvalDate": null,
+        "translationReview": {
+          "so": "pending",
+          "en": "pending",
+          "ar": "pending"
+        },
+        "notes": null
+      }
+    },
+    {
+      "id": "times.window.fajr",
+      "type": "time_window",
+      "moduleId": "times.module",
+      "prayerId": "salah.prayer.fajr",
+      "title": {
+        "so": "Waqtiga Subax",
+        "en": "Fajr time",
+        "ar": "وقت الصبح"
+      },
+      "description": {
+        "so": "Wuxuu ka bilaabmaa waaberiga runta ah, wuxuuna ku dhammaadaa qorrax-soo-baxa.",
+        "en": "Begins at true dawn and ends at sunrise.",
+        "ar": "من طلوع الفجر الصادق إلى طلوع الشمس."
+      },
+      "startPhaseId": "times.phase.true_dawn",
+      "endPhaseId": "times.phase.sunrise",
+      "segments": [
+        {
+          "kind": "preferred",
+          "fromPhaseId": "times.phase.true_dawn",
+          "toPhaseId": "times.phase.isfar",
+          "label": {
+            "so": "Waqtiga la doorbiday",
+            "en": "Preferred time",
+            "ar": "وقت الاختيار"
+          },
+          "explanation": {
+            "so": "Laga bilaabo waaberiga runta ah ilaa iftiinka (isfaar). Bilowga waqtiga ayaa ugu fadli badan.",
+            "en": "From true dawn until brightening (isfar). The start of the time is most virtuous.",
+            "ar": "من الفجر الصادق إلى الإسفار، وأوله أفضل."
+          }
+        },
+        {
+          "kind": "permissible",
+          "fromPhaseId": "times.phase.isfar",
+          "toPhaseId": "times.phase.sunrise",
+          "label": {
+            "so": "Waqtiga la oggol yahay",
+            "en": "Permissible time",
+            "ar": "وقت الجواز"
+          },
+          "explanation": {
+            "so": "Iftiinka ilaa qorrax-soo-baxa: salaaddu waa waqtigeeda gudaheeda.",
+            "en": "From brightening until sunrise: the prayer is still on time.",
+            "ar": "من الإسفار إلى طلوع الشمس، والصلاة أداء."
+          }
+        }
+      ],
+      "classification": "informational",
+      "madhhabPosition": "mutamad",
+      "citationIds": [
+        "cit.muslim.times_ibn_amr",
+        "cit.abu_shuja.times",
+        "cit.minhaj.times",
+        "cit.quran.2_187"
+      ],
+      "verification": {
+        "status": "source_verification_pending",
+        "preparedBy": "AI-assisted draft (Claude). Not a scholar. Not approved.",
+        "preparedAt": "2026-12-07",
+        "sourceCheckedBy": null,
+        "sourceCheckedAt": null,
+        "reviewer": null,
+        "reviewerQualification": null,
+        "approvedBy": [],
+        "approvalDate": null,
+        "translationReview": {
+          "so": "pending",
+          "en": "pending",
+          "ar": "pending"
+        },
+        "notes": null
+      }
+    },
+    {
+      "id": "times.window.dhuhr",
+      "type": "time_window",
+      "moduleId": "times.module",
+      "prayerId": "salah.prayer.dhuhr",
+      "title": {
+        "so": "Waqtiga Duhur",
+        "en": "Dhuhr time",
+        "ar": "وقت الظهر"
+      },
+      "description": {
+        "so": "Wuxuu ka bilaabmaa marka qorraxdu dhexda ka leexato (zawaal), wuxuuna ku dhammaadaa marka hooska shaygu la mid noqdo dhererkiisa (hooska zawaalka marka laga reebo).",
+        "en": "Begins when the sun passes its zenith (zawal) and ends when an object's shadow equals its height (excluding the zawal shadow).",
+        "ar": "من الزوال إلى مصير ظل الشيء مثله سوى ظل الزوال."
+      },
+      "startPhaseId": "times.phase.zawal",
+      "endPhaseId": "times.phase.shadow_equal",
+      "segments": [
+        {
+          "kind": "preferred",
+          "fromPhaseId": "times.phase.zawal",
+          "toPhaseId": "times.phase.shadow_equal",
+          "label": {
+            "so": "Bilowga waqtiga ayaa ugu fiican",
+            "en": "Earliest is best",
+            "ar": "أول الوقت أفضل"
+          },
+          "explanation": {
+            "so": "Guud ahaan bilowga waqtiga ayaa ugu fadli badan. Kulaylka daran xaalado gaar ah ayaa leh xukun dib-u-dhig (ibraad) oo culimada la weydiinayo.",
+            "en": "Generally the start of the time is most virtuous. Intense heat has a specific delaying rule (ibrad) under conditions, to be detailed by scholars.",
+            "ar": "أول الوقت أفضل في الجملة، وللإبراد في شدة الحر شروط."
+          }
+        }
+      ],
+      "classification": "informational",
+      "madhhabPosition": "mutamad",
+      "citationIds": [
+        "cit.muslim.times_ibn_amr",
+        "cit.abu_dawud.jibril_times",
+        "cit.abu_shuja.times",
+        "cit.bukhari.best_deed_on_time"
+      ],
+      "openQuestions": [
+        "Scholar to decide whether to mention ibrad (delaying Dhuhr in intense heat) and its Shafi'i conditions."
+      ],
+      "verification": {
+        "status": "source_verification_pending",
+        "preparedBy": "AI-assisted draft (Claude). Not a scholar. Not approved.",
+        "preparedAt": "2026-12-07",
+        "sourceCheckedBy": null,
+        "sourceCheckedAt": null,
+        "reviewer": null,
+        "reviewerQualification": null,
+        "approvedBy": [],
+        "approvalDate": null,
+        "translationReview": {
+          "so": "pending",
+          "en": "pending",
+          "ar": "pending"
+        },
+        "notes": null
+      }
+    },
+    {
+      "id": "times.window.asr",
+      "type": "time_window",
+      "moduleId": "times.module",
+      "prayerId": "salah.prayer.asr",
+      "title": {
+        "so": "Waqtiga Casar",
+        "en": "Asr time",
+        "ar": "وقت العصر"
+      },
+      "description": {
+        "so": "Wuxuu ka bilaabmaa marka hooska shaygu wax yar ka badnaado dhererkiisa (hooska zawaalka marka laga reebo), wuxuuna ku dhammaadaa qorrax-dhaca.",
+        "en": "Begins when an object's shadow slightly exceeds its height (excluding the zawal shadow) and ends at sunset.",
+        "ar": "من زيادة الظل على المثل إلى غروب الشمس."
+      },
+      "startPhaseId": "times.phase.shadow_equal",
+      "endPhaseId": "times.phase.sunset",
+      "segments": [
+        {
+          "kind": "preferred",
+          "fromPhaseId": "times.phase.shadow_equal",
+          "toPhaseId": "times.phase.shadow_double",
+          "label": {
+            "so": "Waqtiga la doorbiday",
+            "en": "Preferred time",
+            "ar": "وقت الاختيار"
+          },
+          "explanation": {
+            "so": "Ilaa hooska laba jibaar noqdo.",
+            "en": "Until the shadow is twice the height.",
+            "ar": "إلى مصير الظل مثليه."
+          }
+        },
+        {
+          "kind": "permissible",
+          "fromPhaseId": "times.phase.shadow_double",
+          "toPhaseId": "times.phase.yellowing",
+          "label": {
+            "so": "Waqtiga la oggol yahay",
+            "en": "Permissible time",
+            "ar": "وقت الجواز"
+          },
+          "explanation": {
+            "so": "Salaaddu waa waqtigeeda.",
+            "en": "The prayer is still on time.",
+            "ar": "الصلاة أداء."
+          }
+        },
+        {
+          "kind": "disliked",
+          "fromPhaseId": "times.phase.yellowing",
+          "toPhaseId": "times.phase.sunset",
+          "label": {
+            "so": "Dib-u-dhig la nacay",
+            "en": "Disliked delay",
+            "ar": "وقت الكراهة"
+          },
+          "explanation": {
+            "so": "Qorraxda oo jaalle noqota ilaa qorrax-dhaca: waa waqtigeeda, laakiin in loo dib dhigo cudur-daar la'aan waa la nacay.",
+            "en": "From yellowing to sunset: still on time, but delaying to it without excuse is disapproved.",
+            "ar": "من الاصفرار إلى الغروب أداء مع كراهة التأخير بلا عذر."
+          }
+        }
+      ],
+      "classification": "informational",
+      "madhhabPosition": "mutamad",
+      "citationIds": [
+        "cit.muslim.times_ibn_amr",
+        "cit.abu_dawud.jibril_times",
+        "cit.abu_shuja.times",
+        "cit.majmu.times"
+      ],
+      "khilaf": [
+        {
+          "id": "times.window.asr.khilaf.1",
+          "scope": "between_madhahib",
+          "summary": {
+            "so": "Madhabka Xanafiga (qowlka Abuu Xaniifa) wuxuu qabaa in Casar bilaabmo marka hooska laba jibaar noqdo. Shaaficiga iyo jamhuurku: marka hooska la mid noqdo.",
+            "en": "The Hanafi school (Abu Hanifah's view) holds Asr begins when the shadow is twice the height. The Shafi'is and the majority: when it equals the height.",
+            "ar": "يرى أبو حنيفة دخول العصر بمصير الظل مثليه، والشافعية والجمهور بالمثل."
+          }
+        }
+      ],
+      "openQuestions": [
+        "Scholar to confirm whether the disliked segment is described as makruh or as prohibited delay (tahrim) in the relied-upon view."
+      ],
+      "verification": {
+        "status": "source_verification_pending",
+        "preparedBy": "AI-assisted draft (Claude). Not a scholar. Not approved.",
+        "preparedAt": "2026-12-07",
+        "sourceCheckedBy": null,
+        "sourceCheckedAt": null,
+        "reviewer": null,
+        "reviewerQualification": null,
+        "approvedBy": [],
+        "approvalDate": null,
+        "translationReview": {
+          "so": "pending",
+          "en": "pending",
+          "ar": "pending"
+        },
+        "notes": null
+      }
+    },
+    {
+      "id": "times.window.maghrib",
+      "type": "time_window",
+      "moduleId": "times.module",
+      "prayerId": "salah.prayer.maghrib",
+      "title": {
+        "so": "Waqtiga Maqrib",
+        "en": "Maghrib time",
+        "ar": "وقت المغرب"
+      },
+      "description": {
+        "so": "Wuxuu ka bilaabmaa qorrax-dhaca. Dhammaadkiisa khilaaf ayaa ku jira madhabka gudihiisa (eeg hoos).",
+        "en": "Begins at sunset. Its end is subject to a difference within the school (see below).",
+        "ar": "يدخل بالغروب، وفي آخره خلاف في المذهب."
+      },
+      "startPhaseId": "times.phase.sunset",
+      "endPhaseId": "times.phase.twilight_gone",
+      "segments": [
+        {
+          "kind": "preferred",
+          "fromPhaseId": "times.phase.sunset",
+          "toPhaseId": "times.phase.red_twilight",
+          "label": {
+            "so": "Bilowga waqtiga",
+            "en": "Start of the time",
+            "ar": "أول الوقت"
+          },
+          "explanation": {
+            "so": "Maqribka in la degdego ayaa la doorbiday.",
+            "en": "Hastening Maghrib is preferred.",
+            "ar": "يُستحب تعجيل المغرب."
+          }
+        }
+      ],
+      "classification": "informational",
+      "madhhabPosition": "mutamad",
+      "citationIds": [
+        "cit.muslim.times_ibn_amr",
+        "cit.minhaj.times",
+        "cit.abu_shuja.times"
+      ],
+      "khilaf": [
+        {
+          "id": "times.window.maghrib.khilaf.1",
+          "scope": "within_shafii",
+          "summary": {
+            "so": "Qowlka cusub: waqtigu waa intii lagu weysaysan lahaa, cawrada lagu asturi lahaa, aadaan iyo iqaamo, iyo shan rakcadood. Qowlka qadiimka: ilaa shafaqa cas dhammaado. Imaam Nawawi wuxuu doortay qowlka qadiimka (Minhaaj). App-kani wuxuu muujinayaa labadaba ilaa culimadu go'aamiyaan.",
+            "en": "New opinion: the time lasts only long enough for wudu, covering, adhan, iqamah and five rak'ahs. Old opinion: until the red twilight disappears. Al-Nawawi preferred the old opinion (Minhaj). The app shows both until scholars decide.",
+            "ar": "الجديد: ينقضي بمضي قدر وضوء وستر وأذان وإقامة وخمس ركعات، والقديم: يمتد إلى مغيب الشفق الأحمر، واختار النووي القديم في المنهاج."
+          }
+        }
+      ],
+      "openQuestions": [
+        "Scholar to decide which end of Maghrib is the displayed position (al-Nawawi's preference for the old opinion vs. the new opinion)."
+      ],
+      "verification": {
+        "status": "source_verification_pending",
+        "preparedBy": "AI-assisted draft (Claude). Not a scholar. Not approved.",
+        "preparedAt": "2026-12-07",
+        "sourceCheckedBy": null,
+        "sourceCheckedAt": null,
+        "reviewer": null,
+        "reviewerQualification": null,
+        "approvedBy": [],
+        "approvalDate": null,
+        "translationReview": {
+          "so": "pending",
+          "en": "pending",
+          "ar": "pending"
+        },
+        "notes": null
+      }
+    },
+    {
+      "id": "times.window.isha",
+      "type": "time_window",
+      "moduleId": "times.module",
+      "prayerId": "salah.prayer.isha",
+      "title": {
+        "so": "Waqtiga Cishe",
+        "en": "Isha time",
+        "ar": "وقت العشاء"
+      },
+      "description": {
+        "so": "Wuxuu ka bilaabmaa marka shafaqa cas dhammaado, wuxuuna ku dhammaadaa waaberiga runta ah.",
+        "en": "Begins when the red twilight disappears and ends at true dawn.",
+        "ar": "من مغيب الشفق الأحمر إلى طلوع الفجر الصادق."
+      },
+      "startPhaseId": "times.phase.twilight_gone",
+      "endPhaseId": "times.phase.true_dawn",
+      "segments": [
+        {
+          "kind": "preferred",
+          "fromPhaseId": "times.phase.twilight_gone",
+          "toPhaseId": "times.phase.third_of_night",
+          "label": {
+            "so": "Waqtiga la doorbiday",
+            "en": "Preferred time",
+            "ar": "وقت الاختيار"
+          },
+          "explanation": {
+            "so": "Ilaa saddex-meelood-meel habeenka (qowlka azhar).",
+            "en": "Until the first third of the night (azhar view).",
+            "ar": "إلى ثلث الليل على الأظهر."
+          }
+        },
+        {
+          "kind": "permissible",
+          "fromPhaseId": "times.phase.third_of_night",
+          "toPhaseId": "times.phase.true_dawn",
+          "label": {
+            "so": "Waqtiga la oggol yahay",
+            "en": "Permissible time",
+            "ar": "وقت الجواز"
+          },
+          "explanation": {
+            "so": "Ilaa waaberiga runta ah.",
+            "en": "Until true dawn.",
+            "ar": "إلى الفجر الصادق."
+          }
+        }
+      ],
+      "classification": "informational",
+      "madhhabPosition": "mutamad",
+      "citationIds": [
+        "cit.muslim.times_ibn_amr",
+        "cit.abu_dawud.jibril_times",
+        "cit.abu_shuja.times",
+        "cit.minhaj.times"
+      ],
+      "khilaf": [
+        {
+          "id": "times.window.isha.khilaf.1",
+          "scope": "within_shafii",
+          "summary": {
+            "so": "Qowl kale: waqtiga la doorbiday waa ilaa badhka habeenka (xadiiska Muslim).",
+            "en": "Another view: the preferred time extends to the middle of the night (hadith in Muslim).",
+            "ar": "وقيل: وقت الاختيار إلى نصف الليل (حديث مسلم)."
+          }
+        }
+      ],
+      "verification": {
+        "status": "source_verification_pending",
+        "preparedBy": "AI-assisted draft (Claude). Not a scholar. Not approved.",
+        "preparedAt": "2026-12-07",
+        "sourceCheckedBy": null,
+        "sourceCheckedAt": null,
+        "reviewer": null,
+        "reviewerQualification": null,
+        "approvedBy": [],
+        "approvalDate": null,
+        "translationReview": {
+          "so": "pending",
+          "en": "pending",
+          "ar": "pending"
+        },
+        "notes": null
+      }
+    }
+  ]
+}

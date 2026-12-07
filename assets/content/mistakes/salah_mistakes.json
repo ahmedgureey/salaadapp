@@ -1,0 +1,1181 @@
+{
+  "schemaVersion": 1,
+  "file": "mistakes/salah_mistakes",
+  "note": "sujudSahw values: recommended | if_forgetful | not_prescribed | not_applicable. 'not_prescribed' = sujud al-sahw is not made for this; 'not_applicable' = the prayer is invalid or the issue is outside sahw.",
+  "records": [
+    {
+      "id": "salah.mistake.no_tumaninah",
+      "type": "mistake",
+      "moduleId": "salah.module",
+      "title": {
+        "so": "Degdeg: degganaan la'aan",
+        "en": "Rushing without tuma'ninah",
+        "ar": "ترك الطمأنينة"
+      },
+      "description": {
+        "so": "Rukuuca, i'tidaalka, sujuudda ama fadhiga oo si degdeg ah loo sameeyo, xubnuhu aysan degin.",
+        "en": "Rushing through ruku, i'tidal, sujud or the sitting so the limbs never settle.",
+        "ar": "الإسراع في الركوع أو الاعتدال أو السجود أو الجلوس دون سكون."
+      },
+      "correctMethod": {
+        "so": "Rukun kasta ku deg ugu yaraan qiyaasta «Subxaanallaah».",
+        "en": "Settle in each pillar at least for the length of «Subhan Allah».",
+        "ar": "السكون في كل ركن بقدر «سبحان الله»."
+      },
+      "incorrectMethod": {
+        "so": "Dhaqdhaqaaq joogto ah oo aan joogsi lahayn.",
+        "en": "Continuous motion with no pause.",
+        "ar": "حركة متصلة بلا سكون."
+      },
+      "consequence": {
+        "so": "Rukunkaas ma ansaxo. Haddii aan la saxin, salaaddu ma ansaxdo.",
+        "en": "That pillar is not valid. If not corrected, the prayer is not valid.",
+        "ar": "لا يصح الركن، وإن لم يُتدارك بطلت الصلاة."
+      },
+      "correction": {
+        "so": "Haddii aad xusuusato ka hor intaadan gaarin rukunka la midka ah ee rakcada xigta, ku noqo oo si deggan u samee. Haddii kale rakcadaas waa la tirtirayaa, rakcad kale ayaa la keenayaa, sujuudda sahwiga ayaa sunno ah (illoobid). Haddii ula kac tahay oo aan la saxin, salaadda dib u tuko.",
+        "en": "If remembered before reaching the same pillar in the next rak'ah, go back and perform it with stillness. Otherwise that rak'ah is cancelled and another is added, with sujud al-sahw (forgetfulness). If intentional and uncorrected, repeat the prayer.",
+        "ar": "إن تذكر قبل بلوغ مثله من الركعة التالية عاد إليه، وإلا لغت الركعة وأتى بركعة وسجد للسهو، ومن تعمد ولم يتدارك أعاد الصلاة."
+      },
+      "remainsValid": "depends",
+      "repetitionRequired": {
+        "value": "depends",
+        "note": {
+          "so": "Rukunka ama rakcada; salaadda oo dhan haddii aan la saxin.",
+          "en": "The pillar or rak'ah; the whole prayer if uncorrected.",
+          "ar": "الركن أو الركعة، والصلاة كلها إن لم يتدارك."
+        }
+      },
+      "sujudSahw": "if_forgetful",
+      "intentionality": {
+        "so": "Jahli ama illoobid: dembi ma leh, laakiin rukunka waa in la soo gudo. Ula kac: haddii rukunka xiga loo gudbo iyadoo la ogyahay, salaaddu way burtaa.",
+        "en": "Ignorance or forgetfulness: no sin, but the pillar must be made up. Intentional: moving on knowingly invalidates the prayer.",
+        "ar": "الجاهل والناسي لا إثم عليهما ويلزم التدارك، والعامد العالم تبطل صلاته بالانتقال."
+      },
+      "verdict": "invalidating",
+      "classification": "mubtil",
+      "madhhabPosition": "mutamad",
+      "illustrationSpecIds": [
+        "ill.salah.ruku.correct",
+        "ill.salah.ruku.incorrect"
+      ],
+      "citationIds": [
+        "cit.bukhari.musi_salatahu",
+        "cit.muslim.musi_salatahu",
+        "cit.minhaj.sahw"
+      ],
+      "openQuestions": [
+        "Scholar to confirm the exact procedure (talafi) wording for beginners."
+      ],
+      "verification": {
+        "status": "source_verification_pending",
+        "preparedBy": "AI-assisted draft (Claude). Not a scholar. Not approved.",
+        "preparedAt": "2026-12-07",
+        "sourceCheckedBy": null,
+        "sourceCheckedAt": null,
+        "reviewer": null,
+        "reviewerQualification": null,
+        "approvedBy": [],
+        "approvalDate": null,
+        "translationReview": {
+          "so": "pending",
+          "en": "pending",
+          "ar": "pending"
+        },
+        "notes": null
+      }
+    },
+    {
+      "id": "salah.mistake.fatiha_errors",
+      "type": "mistake",
+      "moduleId": "salah.module",
+      "title": {
+        "so": "Khaladaadka Faatixada (xarfaha, shaddooyinka, Bismillaah)",
+        "en": "Errors in al-Fatihah (letters, shaddahs, basmalah)",
+        "ar": "أخطاء الفاتحة (الحروف والتشديدات والبسملة)"
+      },
+      "description": {
+        "so": "Shaddo laga tago (tusaale «iyyaaka» oo aan shaddo lahayn), xaraf la beddelo oo macnaha beddela (tusaale «ancamta» oo «ancamtu» laga dhigo), ama Bismillaah laga tago.",
+        "en": "Dropping a shaddah (e.g. «iyyaka» without shaddah), changing a vowel or letter that alters the meaning (e.g. «an'amtu» for «an'amta»), or omitting the basmalah.",
+        "ar": "ترك تشديدة كتخفيف «إيّاك»، أو إبدال حركة أو حرف يغير المعنى كضم تاء «أنعمتَ»، أو ترك البسملة."
+      },
+      "correctMethod": {
+        "so": "Faatixada oo dhan, Bismillaah ku jirto, shaddooyinka iyo xarfaha oo sax ah.",
+        "en": "The whole Fatihah including the basmalah with correct shaddahs and letters.",
+        "ar": "الفاتحة كاملة بالبسملة مع صحة الحروف والتشديدات."
+      },
+      "incorrectMethod": {
+        "so": "Akhris degdeg ah oo xarfaha lagu liqo.",
+        "en": "Hasty recitation swallowing letters.",
+        "ar": "قراءة مستعجلة تُسقط الحروف."
+      },
+      "consequence": {
+        "so": "Ereyga khaldan lama xisaabiyo; haddii aan dib loo akhrin, rakcadaas ma ansaxdo.",
+        "en": "The mistaken word does not count; if not re-recited, that rak'ah is not valid.",
+        "ar": "لا تُحسب الكلمة، وإن لم يُعِدها لم تصح الركعة."
+      },
+      "correction": {
+        "so": "Ereyga iyo inta ka dambeysa dib u akhri ka hor rukuuca. Haddii ula kac xaraf la beddelo oo macnaha beddela, salaaddu way burtaa. Baro akhriska macallin.",
+        "en": "Re-recite the word and what follows before ruku. Intentionally changing a letter in a way that alters meaning invalidates the prayer. Learn recitation with a teacher.",
+        "ar": "يعيد الكلمة وما بعدها قبل الركوع، والتغيير المغير للمعنى عمدًا يبطل الصلاة، ويتعلم القراءة على معلم."
+      },
+      "remainsValid": "depends",
+      "repetitionRequired": {
+        "value": "depends",
+        "note": {
+          "so": "Ereyga; rakcada haddii rukuuc loo gudbo.",
+          "en": "The word; the rak'ah if one has moved to ruku.",
+          "ar": "الكلمة، والركعة إن ركع."
+        }
+      },
+      "sujudSahw": "not_prescribed",
+      "intentionality": {
+        "so": "Qofka aan awoodin inuu si sax ah u akhriyo (tusaale ku cusub), waa inuu barto; xukunkiisa culimada ayaa faahfaahin doona.",
+        "en": "One unable to recite correctly (e.g. a new learner) must learn; scholars will detail their ruling.",
+        "ar": "العاجز عن القراءة الصحيحة يجب عليه التعلم، ولحكمه تفصيل."
+      },
+      "verdict": "invalidating",
+      "classification": "mubtil",
+      "madhhabPosition": "mutamad",
+      "illustrationSpecIds": [],
+      "citationIds": [
+        "cit.bukhari.fatiha_required",
+        "cit.minhaj.sifat_salah",
+        "cit.majmu.sifat_salah"
+      ],
+      "openQuestions": [
+        "Scholar to verify the examples and the ruling for an ummi (one unable to recite correctly)."
+      ],
+      "verification": {
+        "status": "source_verification_pending",
+        "preparedBy": "AI-assisted draft (Claude). Not a scholar. Not approved.",
+        "preparedAt": "2026-12-07",
+        "sourceCheckedBy": null,
+        "sourceCheckedAt": null,
+        "reviewer": null,
+        "reviewerQualification": null,
+        "approvedBy": [],
+        "approvalDate": null,
+        "translationReview": {
+          "so": "pending",
+          "en": "pending",
+          "ar": "pending"
+        },
+        "notes": null
+      }
+    },
+    {
+      "id": "salah.mistake.silent_without_tongue",
+      "type": "mistake",
+      "moduleId": "salah.module",
+      "title": {
+        "so": "Akhris qalbiga oo keliya (carrab la'aan)",
+        "en": "Reciting only in the mind without moving the tongue",
+        "ar": "القراءة بالقلب دون اللسان"
+      },
+      "description": {
+        "so": "Faatixada iyo takbiirta oo maskaxda lagu akhriyo, carrabka iyo bushimahana aan la dhaqaajin.",
+        "en": "Going through al-Fatihah and the takbir in the mind without moving tongue and lips.",
+        "ar": "إجراء الفاتحة والتكبير على القلب دون تحريك اللسان."
+      },
+      "correctMethod": {
+        "so": "Carrabka ku dhawaaq si aad naftaada u maqasho (haddii aan dhago-la'aan ama buuq jirin).",
+        "en": "Pronounce with the tongue so you hear yourself (absent deafness or noise).",
+        "ar": "النطق بحيث يُسمع نفسه إن لم يكن مانع."
+      },
+      "incorrectMethod": {
+        "so": "Fikir oo keliya.",
+        "en": "Thought only.",
+        "ar": "التفكر فقط."
+      },
+      "consequence": {
+        "so": "Takbiirta iyo Faatixada ma ansaxaan; salaaddu ma ansaxdo.",
+        "en": "The takbir and al-Fatihah are not valid; the prayer is not valid.",
+        "ar": "لا تصح التكبيرة ولا الفاتحة فلا تصح الصلاة."
+      },
+      "correction": {
+        "so": "Salaadda dib u tuko adigoo carrabka ku akhrinaya.",
+        "en": "Repeat the prayer, pronouncing with the tongue.",
+        "ar": "يعيد الصلاة ناطقًا."
+      },
+      "remainsValid": "no",
+      "repetitionRequired": {
+        "value": "yes",
+        "note": null
+      },
+      "sujudSahw": "not_applicable",
+      "intentionality": {
+        "so": "Jahligu dembiga ka saaraa, laakiin salaadda waa la celinayaa.",
+        "en": "Ignorance removes sin, but the prayer is repeated.",
+        "ar": "الجهل يرفع الإثم وتجب الإعادة."
+      },
+      "verdict": "invalidating",
+      "classification": "mubtil",
+      "madhhabPosition": "mutamad",
+      "illustrationSpecIds": [],
+      "citationIds": [
+        "cit.minhaj.sifat_salah",
+        "cit.mughni.sifat_salah"
+      ],
+      "verification": {
+        "status": "source_verification_pending",
+        "preparedBy": "AI-assisted draft (Claude). Not a scholar. Not approved.",
+        "preparedAt": "2026-12-07",
+        "sourceCheckedBy": null,
+        "sourceCheckedAt": null,
+        "reviewer": null,
+        "reviewerQualification": null,
+        "approvedBy": [],
+        "approvalDate": null,
+        "translationReview": {
+          "so": "pending",
+          "en": "pending",
+          "ar": "pending"
+        },
+        "notes": null
+      }
+    },
+    {
+      "id": "salah.mistake.forehead_covered",
+      "type": "mistake",
+      "moduleId": "salah.module",
+      "title": {
+        "so": "Foodda oo dhan oo daboolan sujuudda",
+        "en": "Whole forehead covered in sujud",
+        "ar": "ستر الجبهة كلها في السجود"
+      },
+      "description": {
+        "so": "Cimaamad, koofiyad ama timo foodda oo dhan dabooshay, foodduna dhulka ma taabato.",
+        "en": "A turban, cap or hair covering the entire forehead so it does not touch the ground.",
+        "ar": "عمامة أو قلنسوة تغطي الجبهة كلها فلا تباشر المصلى."
+      },
+      "correctMethod": {
+        "so": "Qayb ka mid ah foodda oo qaawan oo dhulka taabata.",
+        "en": "Part of the bare forehead touching the ground.",
+        "ar": "مباشرة بعض الجبهة للمصلى مكشوفة."
+      },
+      "incorrectMethod": {
+        "so": "Foodda oo dhan oo dabool ku jira.",
+        "en": "Entire forehead covered.",
+        "ar": "الجبهة مستورة كلها."
+      },
+      "consequence": {
+        "so": "Sujuuddu ma ansaxdo sida qowlka la isku halleeyo.",
+        "en": "The sujud is not valid on the relied-upon view.",
+        "ar": "لا يصح السجود على المعتمد."
+      },
+      "correction": {
+        "so": "Dib u sujuud adigoo qayb foodda ah qaawisay. Haddii aan la saxin, rakcadaas ma ansaxdo.",
+        "en": "Prostrate again with part of the forehead bare. If not corrected, that rak'ah is not valid.",
+        "ar": "يعيد السجود كاشفًا بعض الجبهة، وإلا لم تصح الركعة."
+      },
+      "remainsValid": "depends",
+      "repetitionRequired": {
+        "value": "depends",
+        "note": {
+          "so": "Sujuudda; rakcada ama salaadda haddii aan la saxin.",
+          "en": "The sujud; the rak'ah or prayer if uncorrected.",
+          "ar": "السجود، والركعة أو الصلاة إن لم يتدارك."
+        }
+      },
+      "sujudSahw": "if_forgetful",
+      "intentionality": {
+        "so": "Dabool dhaawac awgeed ah wuxuu leeyahay xukun gaar ah.",
+        "en": "A covering due to a wound has a special ruling.",
+        "ar": "الساتر لعذر كجرح له حكم خاص."
+      },
+      "verdict": "invalidating",
+      "classification": "mubtil",
+      "madhhabPosition": "mutamad",
+      "illustrationSpecIds": [
+        "ill.salah.forehead.correct",
+        "ill.salah.forehead.incorrect"
+      ],
+      "citationIds": [
+        "cit.minhaj.sifat_salah",
+        "cit.majmu.sifat_salah"
+      ],
+      "khilaf": [
+        {
+          "id": "salah.mistake.forehead_covered.khilaf.1",
+          "scope": "between_madhahib",
+          "summary": {
+            "so": "Madhabyo kale ayaa oggol sujuudda dabool dushiisa ah xaalado qaar. App-kan wuxuu raacayaa Shaaficiga.",
+            "en": "Other schools permit prostrating on a covering in some cases. This app follows the Shafi'i school.",
+            "ar": "تجيز مذاهب أخرى السجود على الحائل في أحوال، والتطبيق على مذهب الشافعية."
+          }
+        }
+      ],
+      "verification": {
+        "status": "source_verification_pending",
+        "preparedBy": "AI-assisted draft (Claude). Not a scholar. Not approved.",
+        "preparedAt": "2026-12-07",
+        "sourceCheckedBy": null,
+        "sourceCheckedAt": null,
+        "reviewer": null,
+        "reviewerQualification": null,
+        "approvedBy": [],
+        "approvalDate": null,
+        "translationReview": {
+          "so": "pending",
+          "en": "pending",
+          "ar": "pending"
+        },
+        "notes": null
+      }
+    },
+    {
+      "id": "salah.mistake.feet_lifted",
+      "type": "mistake",
+      "moduleId": "salah.module",
+      "title": {
+        "so": "Labada lugood oo dhulka laga qaado sujuudda",
+        "en": "Lifting both feet off the ground in sujud",
+        "ar": "رفع القدمين في السجود"
+      },
+      "description": {
+        "so": "Inta sujuudda lagu jiro labada lugood oo dhan kor u kaca, faraha lugaha midna dhulka ma taabto.",
+        "en": "Throughout the prostration both feet are raised; no toes touch the ground.",
+        "ar": "رفع القدمين طوال السجود فلا يمس شيء من أصابعهما الأرض."
+      },
+      "correctMethod": {
+        "so": "Faraha lugaha gudahooda oo dhulka saaran, qiblada u jeeda.",
+        "en": "Undersides of the toes on the ground, pointing toward the qiblah.",
+        "ar": "وضع بطون أصابع القدمين موجهة للقبلة."
+      },
+      "incorrectMethod": {
+        "so": "Lugaha oo hawada ku jira.",
+        "en": "Feet in the air.",
+        "ar": "القدمان مرفوعتان."
+      },
+      "consequence": {
+        "so": "Sujuuddu ma ansaxdo sida qowlka azhar.",
+        "en": "The sujud is not valid on the azhar view.",
+        "ar": "لا يصح السجود على الأظهر."
+      },
+      "correction": {
+        "so": "Dib u sujuud adigoo lugaha dhigaya.",
+        "en": "Prostrate again with the feet placed.",
+        "ar": "يعيد السجود واضعًا قدميه."
+      },
+      "remainsValid": "depends",
+      "repetitionRequired": {
+        "value": "depends",
+        "note": {
+          "so": "Sujuudda; rakcada haddii aan la saxin.",
+          "en": "The sujud; the rak'ah if uncorrected.",
+          "ar": "السجود، والركعة إن لم يتدارك."
+        }
+      },
+      "sujudSahw": "if_forgetful",
+      "intentionality": null,
+      "verdict": "invalidating",
+      "classification": "mubtil",
+      "madhhabPosition": "mutamad",
+      "illustrationSpecIds": [
+        "ill.salah.feet.correct",
+        "ill.salah.feet.incorrect"
+      ],
+      "citationIds": [
+        "cit.bukhari.seven_bones",
+        "cit.minhaj.sifat_salah"
+      ],
+      "openQuestions": [
+        "Scholar to confirm al-azhar and whether lifting one foot is also discussed."
+      ],
+      "verification": {
+        "status": "source_verification_pending",
+        "preparedBy": "AI-assisted draft (Claude). Not a scholar. Not approved.",
+        "preparedAt": "2026-12-07",
+        "sourceCheckedBy": null,
+        "sourceCheckedAt": null,
+        "reviewer": null,
+        "reviewerQualification": null,
+        "approvedBy": [],
+        "approvalDate": null,
+        "translationReview": {
+          "so": "pending",
+          "en": "pending",
+          "ar": "pending"
+        },
+        "notes": null
+      }
+    },
+    {
+      "id": "salah.mistake.incomplete_itidal",
+      "type": "mistake",
+      "moduleId": "salah.module",
+      "title": {
+        "so": "I'tidaal aan dhammaystirnayn",
+        "en": "Incomplete i'tidal",
+        "ar": "عدم إتمام الاعتدال"
+      },
+      "description": {
+        "so": "Rukuuca kadib qofku wax yar ayuu kor u kacaa, kadibna sujuud u dhacaa isagoo aan toosnaan.",
+        "en": "After ruku one rises only slightly and drops to sujud without standing upright.",
+        "ar": "يرفع قليلًا من الركوع ثم يهوي إلى السجود قبل الاعتدال."
+      },
+      "correctMethod": {
+        "so": "Si buuxda u toosnow oo deg.",
+        "en": "Stand fully upright and be still.",
+        "ar": "الاعتدال التام مع الطمأنينة."
+      },
+      "incorrectMethod": {
+        "so": "Badh-toosnaan.",
+        "en": "Half rising.",
+        "ar": "رفع ناقص."
+      },
+      "consequence": {
+        "so": "I'tidaalku ma ansaxo; waa rukun.",
+        "en": "The i'tidal is not valid; it is a pillar.",
+        "ar": "لا يصح الاعتدال وهو ركن."
+      },
+      "correction": {
+        "so": "Ku noqo i'tidaalka si buuxda (sida xeerka degganaanta).",
+        "en": "Return and perform i'tidal fully (as with tuma'ninah).",
+        "ar": "يعود إلى الاعتدال كما في الطمأنينة."
+      },
+      "remainsValid": "depends",
+      "repetitionRequired": {
+        "value": "depends",
+        "note": null
+      },
+      "sujudSahw": "if_forgetful",
+      "intentionality": null,
+      "verdict": "invalidating",
+      "classification": "mubtil",
+      "madhhabPosition": "mutamad",
+      "illustrationSpecIds": [
+        "ill.salah.itidal.correct",
+        "ill.salah.itidal.incorrect"
+      ],
+      "citationIds": [
+        "cit.bukhari.musi_salatahu",
+        "cit.minhaj.sifat_salah"
+      ],
+      "verification": {
+        "status": "source_verification_pending",
+        "preparedBy": "AI-assisted draft (Claude). Not a scholar. Not approved.",
+        "preparedAt": "2026-12-07",
+        "sourceCheckedBy": null,
+        "sourceCheckedAt": null,
+        "reviewer": null,
+        "reviewerQualification": null,
+        "approvedBy": [],
+        "approvalDate": null,
+        "translationReview": {
+          "so": "pending",
+          "en": "pending",
+          "ar": "pending"
+        },
+        "notes": null
+      }
+    },
+    {
+      "id": "salah.mistake.first_tashahhud_left",
+      "type": "mistake",
+      "moduleId": "salah.module",
+      "title": {
+        "so": "Tashahhudka koowaad oo la illoobo",
+        "en": "Forgetting the first tashahhud",
+        "ar": "ترك التشهد الأول"
+      },
+      "description": {
+        "so": "Rakcada labaad kadib qofku wuu istaagaa isagoo aan fadhiisan tashahhudka koowaad.",
+        "en": "After the second rak'ah one stands up without sitting for the first tashahhud.",
+        "ar": "يقوم بعد الثانية دون جلوس التشهد الأول."
+      },
+      "correctMethod": {
+        "so": "Fadhiiso oo akhri tashahhudka koowaad.",
+        "en": "Sit and recite the first tashahhud.",
+        "ar": "الجلوس وقراءة التشهد الأول."
+      },
+      "incorrectMethod": {
+        "so": "Toos u istaag rakcada saddexaad.",
+        "en": "Standing straight up for the third rak'ah.",
+        "ar": "القيام مباشرة للثالثة."
+      },
+      "consequence": {
+        "so": "Salaaddu way ansaxdaa; waa sunno bacd.",
+        "en": "The prayer is valid; it is a sunnah ba'd.",
+        "ar": "الصلاة صحيحة وهو سنة بعض."
+      },
+      "correction": {
+        "so": "Haddii aad si buuxda u istaagtay, ha ku noqon; sii wad, kadibna salaanta ka hor u sujuud sahwiga. Haddii aadan weli istaagin, fadhiiso.",
+        "en": "If fully standing, do not return; continue and make sujud al-sahw before taslim. If not yet standing, sit back down.",
+        "ar": "إن انتصب قائمًا لم يعد وسجد للسهو قبل السلام، وإن لم ينتصب عاد."
+      },
+      "remainsValid": "yes",
+      "repetitionRequired": {
+        "value": "no",
+        "note": null
+      },
+      "sujudSahw": "recommended",
+      "intentionality": {
+        "so": "Ula kac iyo illoobid labaduba: salaaddu way ansaxdaa, sahwiguna waa sunno.",
+        "en": "Intentional or forgetful: the prayer is valid and sahw is recommended.",
+        "ar": "عمدًا أو سهوًا تصح ويسن السجود."
+      },
+      "verdict": "correctable",
+      "classification": "sunnah_abad",
+      "madhhabPosition": "mutamad",
+      "illustrationSpecIds": [],
+      "citationIds": [
+        "cit.bukhari.sahw_ibn_buhaynah",
+        "cit.muslim.sahw_ibn_buhaynah",
+        "cit.minhaj.sahw"
+      ],
+      "openQuestions": [
+        "Scholar to confirm the boundary for returning (being closer to standing vs sitting) as relied upon."
+      ],
+      "verification": {
+        "status": "source_verification_pending",
+        "preparedBy": "AI-assisted draft (Claude). Not a scholar. Not approved.",
+        "preparedAt": "2026-12-07",
+        "sourceCheckedBy": null,
+        "sourceCheckedAt": null,
+        "reviewer": null,
+        "reviewerQualification": null,
+        "approvedBy": [],
+        "approvalDate": null,
+        "translationReview": {
+          "so": "pending",
+          "en": "pending",
+          "ar": "pending"
+        },
+        "notes": null
+      }
+    },
+    {
+      "id": "salah.mistake.returned_for_tashahhud",
+      "type": "mistake",
+      "moduleId": "salah.module",
+      "title": {
+        "so": "Ku noqoshada tashahhudka kadib istaagga buuxa",
+        "en": "Returning to the tashahhud after fully standing",
+        "ar": "العود إلى التشهد بعد الانتصاب"
+      },
+      "description": {
+        "so": "Qofkii si buuxda u istaagay, kadib xusuustay tashahhudka, oo dib ugu noqday isagoo og in aan la oggolayn.",
+        "en": "Having fully stood, one remembers the tashahhud and sits back down knowing it is not allowed.",
+        "ar": "انتصب ثم تذكر التشهد فعاد عالمًا بالتحريم."
+      },
+      "correctMethod": {
+        "so": "Sii wad salaadda, sahwi samee.",
+        "en": "Continue the prayer and make sujud al-sahw.",
+        "ar": "يمضي ويسجد للسهو."
+      },
+      "incorrectMethod": {
+        "so": "Fadhi dib loogu laabto ula kac.",
+        "en": "Deliberately sitting back.",
+        "ar": "العود عمدًا."
+      },
+      "consequence": {
+        "so": "Ula kac iyo aqoon: salaaddu way burtaa. Illoobid ama jahli: ma burto; marka la xusuusto isla markiiba istaag, sahwi samee.",
+        "en": "Intentional and knowing: the prayer is invalid. Forgetful or ignorant: not invalid; stand once aware and make sahw.",
+        "ar": "عمدًا عالمًا تبطل، وناسيًا أو جاهلًا لا تبطل ويقوم إذا تذكر ويسجد للسهو."
+      },
+      "correction": {
+        "so": "Haddii salaaddu burtay, dib u tuko.",
+        "en": "If invalidated, repeat the prayer.",
+        "ar": "إن بطلت أعادها."
+      },
+      "remainsValid": "depends",
+      "repetitionRequired": {
+        "value": "depends",
+        "note": null
+      },
+      "sujudSahw": "if_forgetful",
+      "intentionality": {
+        "so": "Xukunku wuxuu ku xiran yahay ula kac, illoobid iyo jahli.",
+        "en": "The ruling depends on intent, forgetfulness and ignorance.",
+        "ar": "الحكم بحسب العمد والسهو والجهل."
+      },
+      "verdict": "invalidating",
+      "classification": "mubtil",
+      "madhhabPosition": "mutamad",
+      "illustrationSpecIds": [],
+      "citationIds": [
+        "cit.minhaj.sahw",
+        "cit.majmu.sifat_salah"
+      ],
+      "verification": {
+        "status": "source_verification_pending",
+        "preparedBy": "AI-assisted draft (Claude). Not a scholar. Not approved.",
+        "preparedAt": "2026-12-07",
+        "sourceCheckedBy": null,
+        "sourceCheckedAt": null,
+        "reviewer": null,
+        "reviewerQualification": null,
+        "approvedBy": [],
+        "approvalDate": null,
+        "translationReview": {
+          "so": "pending",
+          "en": "pending",
+          "ar": "pending"
+        },
+        "notes": null
+      }
+    },
+    {
+      "id": "salah.mistake.qunut_left",
+      "type": "mistake",
+      "moduleId": "salah.module",
+      "title": {
+        "so": "Qunuudka Subaxda oo laga tago",
+        "en": "Leaving the Fajr qunut",
+        "ar": "ترك قنوت الصبح"
+      },
+      "description": {
+        "so": "Rakcada labaad ee Subaxda, qofku wuxuu u dhacaa sujuud isagoo aan qunuud akhrin.",
+        "en": "In the second rak'ah of Fajr, going to sujud without the qunut.",
+        "ar": "يهوي للسجود في ثانية الصبح دون قنوت."
+      },
+      "correctMethod": {
+        "so": "I'tidaalka kadib akhri qunuudka.",
+        "en": "Recite the qunut after i'tidal.",
+        "ar": "القنوت بعد الاعتدال."
+      },
+      "incorrectMethod": {
+        "so": "Toos sujuud.",
+        "en": "Straight to sujud.",
+        "ar": "السجود مباشرة."
+      },
+      "consequence": {
+        "so": "Salaaddu way ansaxdaa (sunno bacd).",
+        "en": "The prayer is valid (sunnah ba'd).",
+        "ar": "تصح الصلاة (سنة بعض)."
+      },
+      "correction": {
+        "so": "Haddii foodda dhulka la dhigay, ha ku noqon; sahwi samee salaanta ka hor.",
+        "en": "Once the forehead is on the ground, do not return; make sujud al-sahw before taslim.",
+        "ar": "إن وضع جبهته لم يعد وسجد للسهو."
+      },
+      "remainsValid": "yes",
+      "repetitionRequired": {
+        "value": "no",
+        "note": null
+      },
+      "sujudSahw": "recommended",
+      "intentionality": null,
+      "verdict": "correctable",
+      "classification": "sunnah_abad",
+      "madhhabPosition": "mutamad",
+      "illustrationSpecIds": [],
+      "citationIds": [
+        "cit.safina.sahw",
+        "cit.minhaj.sahw"
+      ],
+      "openQuestions": [
+        "Scholar to confirm the point after which one does not return for the qunut."
+      ],
+      "verification": {
+        "status": "source_verification_pending",
+        "preparedBy": "AI-assisted draft (Claude). Not a scholar. Not approved.",
+        "preparedAt": "2026-12-07",
+        "sourceCheckedBy": null,
+        "sourceCheckedAt": null,
+        "reviewer": null,
+        "reviewerQualification": null,
+        "approvedBy": [],
+        "approvalDate": null,
+        "translationReview": {
+          "so": "pending",
+          "en": "pending",
+          "ar": "pending"
+        },
+        "notes": null
+      }
+    },
+    {
+      "id": "salah.mistake.extra_rakah",
+      "type": "mistake",
+      "moduleId": "salah.module",
+      "title": {
+        "so": "Rakcad dheeri ah oo illoobid ah",
+        "en": "Adding an extra rak'ah by forgetfulness",
+        "ar": "زيادة ركعة سهوًا"
+      },
+      "description": {
+        "so": "Tusaale Duhurka oo shan rakcadood loo tukado iyadoo la illoobay.",
+        "en": "E.g. praying five rak'ahs of Dhuhr forgetfully.",
+        "ar": "كأن يصلي الظهر خمسًا سهوًا."
+      },
+      "correctMethod": {
+        "so": "Marka la xusuusto, isla markiiba fadhiiso (haddii tashahhud la akhriyay, ha celin), sahwi samee, salaan.",
+        "en": "Once remembered, sit immediately, complete the tashahhud if not done, make sujud al-sahw and give taslim.",
+        "ar": "إذا تذكر جلس فورًا وتشهد إن لم يكن تشهد وسجد للسهو وسلّم."
+      },
+      "incorrectMethod": {
+        "so": "In la sii wado rakcadda dheeriga ah iyadoo la xusuustay.",
+        "en": "Continuing the extra rak'ah after remembering.",
+        "ar": "الاستمرار في الزائدة بعد التذكر."
+      },
+      "consequence": {
+        "so": "Illoobid: salaaddu way ansaxdaa. Ula kac: way burtaa.",
+        "en": "Forgetful: valid. Intentional: invalid.",
+        "ar": "سهوًا تصح، وعمدًا تبطل."
+      },
+      "correction": {
+        "so": "Sahwi salaanta ka hor.",
+        "en": "Sujud al-sahw before taslim.",
+        "ar": "سجود السهو قبل السلام."
+      },
+      "remainsValid": "depends",
+      "repetitionRequired": {
+        "value": "depends",
+        "note": {
+          "so": "Haddii ula kac ahayd oo keliya.",
+          "en": "Only if intentional.",
+          "ar": "إن كان عمدًا."
+        }
+      },
+      "sujudSahw": "recommended",
+      "intentionality": null,
+      "verdict": "correctable",
+      "classification": "informational",
+      "madhhabPosition": "mutamad",
+      "illustrationSpecIds": [],
+      "citationIds": [
+        "cit.bukhari.sahw_forget",
+        "cit.minhaj.sahw"
+      ],
+      "verification": {
+        "status": "source_verification_pending",
+        "preparedBy": "AI-assisted draft (Claude). Not a scholar. Not approved.",
+        "preparedAt": "2026-12-07",
+        "sourceCheckedBy": null,
+        "sourceCheckedAt": null,
+        "reviewer": null,
+        "reviewerQualification": null,
+        "approvedBy": [],
+        "approvalDate": null,
+        "translationReview": {
+          "so": "pending",
+          "en": "pending",
+          "ar": "pending"
+        },
+        "notes": null
+      }
+    },
+    {
+      "id": "salah.mistake.doubt_rakahs",
+      "type": "mistake",
+      "moduleId": "salah.module",
+      "title": {
+        "so": "Shaki tirada rakcadaha oo si khaldan loola dhaqmo",
+        "en": "Mishandling doubt about the number of rak'ahs",
+        "ar": "الخطأ في التعامل مع الشك في عدد الركعات"
+      },
+      "description": {
+        "so": "Shakiga oo tirada badan loo qaato, ama salaadda oo la jaro.",
+        "en": "Taking the higher number when in doubt, or cutting the prayer off.",
+        "ar": "البناء على الأكثر عند الشك أو قطع الصلاة."
+      },
+      "correctMethod": {
+        "so": "U qaado tirada yar ee la hubo, dhammee, sahwi samee.",
+        "en": "Build on the lower, certain number, complete, and make sujud al-sahw.",
+        "ar": "البناء على الأقل وإتمام الصلاة وسجود السهو."
+      },
+      "incorrectMethod": {
+        "so": "U qaadashada tirada badan.",
+        "en": "Assuming the higher number.",
+        "ar": "البناء على الأكثر."
+      },
+      "consequence": {
+        "so": "Haddii tirada badan la qaato oo rakcad dhiman, salaaddu way dhiman tahay.",
+        "en": "If the higher number is assumed and a rak'ah is actually missing, the prayer is deficient.",
+        "ar": "إن بنى على الأكثر وكانت ناقصة لم تتم صلاته."
+      },
+      "correction": {
+        "so": "Raac qaaciddada tirada yar.",
+        "en": "Follow the lower-number rule.",
+        "ar": "العمل بالأقل."
+      },
+      "remainsValid": "depends",
+      "repetitionRequired": {
+        "value": "depends",
+        "note": null
+      },
+      "sujudSahw": "recommended",
+      "intentionality": null,
+      "verdict": "correctable",
+      "classification": "informational",
+      "madhhabPosition": "mutamad",
+      "illustrationSpecIds": [],
+      "citationIds": [
+        "cit.muslim.sahw_doubt",
+        "cit.minhaj.sahw"
+      ],
+      "verification": {
+        "status": "source_verification_pending",
+        "preparedBy": "AI-assisted draft (Claude). Not a scholar. Not approved.",
+        "preparedAt": "2026-12-07",
+        "sourceCheckedBy": null,
+        "sourceCheckedAt": null,
+        "reviewer": null,
+        "reviewerQualification": null,
+        "approvedBy": [],
+        "approvalDate": null,
+        "translationReview": {
+          "so": "pending",
+          "en": "pending",
+          "ar": "pending"
+        },
+        "notes": null
+      }
+    },
+    {
+      "id": "salah.mistake.speech_forgetful",
+      "type": "mistake",
+      "moduleId": "salah.module",
+      "title": {
+        "so": "Hadal salaadda dhexdeeda",
+        "en": "Speaking during the prayer",
+        "ar": "الكلام في الصلاة"
+      },
+      "description": {
+        "so": "Qofka oo hadla (tusaale qof kale u jawaaba) inta uu tukanayo.",
+        "en": "Talking (e.g. answering someone) while praying.",
+        "ar": "التكلم كإجابة أحد أثناء الصلاة."
+      },
+      "correctMethod": {
+        "so": "Ha hadlin. Haddii loo baahdo in wax la ogeysiiyo: ragga «Subxaanallaah», dumarka sacab (gacan dhabarkeeda).",
+        "en": "Do not speak. To alert someone: men say «Subhan Allah», women clap (palm on back of hand).",
+        "ar": "لا يتكلم، وينبه الرجل بالتسبيح والمرأة بالتصفيق."
+      },
+      "incorrectMethod": {
+        "so": "Hadal caadi ah.",
+        "en": "Normal speech.",
+        "ar": "كلام الناس."
+      },
+      "consequence": {
+        "so": "Ula kac (laba xaraf ama ka badan): salaaddu way burtaa. Illoobid ama jahli la cudur-daari karo oo yar: ma burto. Hadal badan: way burtaa xitaa illoobid.",
+        "en": "Intentional (two letters or more): invalid. A little out of forgetfulness or excusable ignorance: not invalid. A lot: invalid even if forgetful.",
+        "ar": "عمدًا بحرفين تبطل، واليسير سهوًا أو جهلًا يُعذر به لا يبطل، والكثير يبطل ولو سهوًا."
+      },
+      "correction": {
+        "so": "Haddii salaaddu burtay, dib u tuko; haddii kale sahwi samee.",
+        "en": "If invalidated, repeat; otherwise make sujud al-sahw.",
+        "ar": "إن بطلت أعاد، وإلا سجد للسهو."
+      },
+      "remainsValid": "depends",
+      "repetitionRequired": {
+        "value": "depends",
+        "note": null
+      },
+      "sujudSahw": "if_forgetful",
+      "intentionality": {
+        "so": "Saxaabigii jahliga ku hadlay lama farin inuu dib u tukado.",
+        "en": "The companion who spoke out of ignorance was not told to repeat.",
+        "ar": "لم يؤمر الصحابي الجاهل بالإعادة."
+      },
+      "verdict": "invalidating",
+      "classification": "mubtil",
+      "madhhabPosition": "mutamad",
+      "illustrationSpecIds": [],
+      "citationIds": [
+        "cit.muslim.speech_in_prayer",
+        "cit.safina.salah_invalidators",
+        "cit.minhaj.shurut_salah"
+      ],
+      "openQuestions": [
+        "Scholar to confirm the alerting rule (tasbih / tasfiq) citation; hadith locator not recorded."
+      ],
+      "verification": {
+        "status": "source_verification_pending",
+        "preparedBy": "AI-assisted draft (Claude). Not a scholar. Not approved.",
+        "preparedAt": "2026-12-07",
+        "sourceCheckedBy": null,
+        "sourceCheckedAt": null,
+        "reviewer": null,
+        "reviewerQualification": null,
+        "approvedBy": [],
+        "approvalDate": null,
+        "translationReview": {
+          "so": "pending",
+          "en": "pending",
+          "ar": "pending"
+        },
+        "notes": null
+      }
+    },
+    {
+      "id": "salah.mistake.excess_movement",
+      "type": "mistake",
+      "moduleId": "salah.module",
+      "title": {
+        "so": "Dhaqdhaqaaq badan",
+        "en": "Excessive movement",
+        "ar": "الحركة الكثيرة"
+      },
+      "description": {
+        "so": "Saddex dhaqdhaqaaq oo waaweyn oo isku xiga (tusaale saddex tallaabo) oo aan salaadda ka mid ahayn.",
+        "en": "Three consecutive substantial movements (e.g. three steps) not part of the prayer.",
+        "ar": "ثلاث حركات كبيرة متوالية كثلاث خطوات."
+      },
+      "correctMethod": {
+        "so": "Deg; dhaqdhaqaaq yar oo baahi ah waa la oggol yahay.",
+        "en": "Stay still; small necessary movement is allowed.",
+        "ar": "السكون، ويُعفى عن اليسير لحاجة."
+      },
+      "incorrectMethod": {
+        "so": "Dhaqdhaqaaq badan oo isku xiga.",
+        "en": "Many consecutive movements.",
+        "ar": "حركات كثيرة متوالية."
+      },
+      "consequence": {
+        "so": "Salaaddu way burtaa (xitaa illoobid sida qowlka la isku halleeyo).",
+        "en": "The prayer is invalidated (even if forgetful on the relied-upon view).",
+        "ar": "تبطل الصلاة ولو سهوًا على المعتمد."
+      },
+      "correction": {
+        "so": "Dib u tuko.",
+        "en": "Repeat the prayer.",
+        "ar": "يعيد الصلاة."
+      },
+      "remainsValid": "no",
+      "repetitionRequired": {
+        "value": "yes",
+        "note": null
+      },
+      "sujudSahw": "not_applicable",
+      "intentionality": null,
+      "verdict": "invalidating",
+      "classification": "mubtil",
+      "madhhabPosition": "mutamad",
+      "illustrationSpecIds": [],
+      "citationIds": [
+        "cit.safina.salah_invalidators",
+        "cit.minhaj.shurut_salah"
+      ],
+      "openQuestions": [
+        "Scholar to confirm the 'three movements' threshold and the forgetful case."
+      ],
+      "verification": {
+        "status": "source_verification_pending",
+        "preparedBy": "AI-assisted draft (Claude). Not a scholar. Not approved.",
+        "preparedAt": "2026-12-07",
+        "sourceCheckedBy": null,
+        "sourceCheckedAt": null,
+        "reviewer": null,
+        "reviewerQualification": null,
+        "approvedBy": [],
+        "approvalDate": null,
+        "translationReview": {
+          "so": "pending",
+          "en": "pending",
+          "ar": "pending"
+        },
+        "notes": null
+      }
+    },
+    {
+      "id": "salah.mistake.looking_around",
+      "type": "mistake",
+      "moduleId": "salah.module",
+      "title": {
+        "so": "Wejiga oo la leexiyo",
+        "en": "Turning the face around",
+        "ar": "الالتفات"
+      },
+      "description": {
+        "so": "Madaxa oo dhinacyada loo leexiyo baahi la'aan.",
+        "en": "Turning the head to the sides without need.",
+        "ar": "الالتفات بالوجه لغير حاجة."
+      },
+      "correctMethod": {
+        "so": "Indhaha meesha sujuudda ku hay.",
+        "en": "Keep the eyes on the place of prostration.",
+        "ar": "النظر إلى موضع السجود."
+      },
+      "incorrectMethod": {
+        "so": "Hareeraha oo la eego.",
+        "en": "Looking around.",
+        "ar": "التلفت."
+      },
+      "consequence": {
+        "so": "Makruuh. Haddii laabta qiblada laga leexiyo, salaaddu way burtaa.",
+        "en": "Disliked. If the chest turns from the qiblah, the prayer is invalid.",
+        "ar": "مكروه، فإن حوّل صدره عن القبلة بطلت."
+      },
+      "correction": {
+        "so": "Ka fogow; sahwi looma sameeyo.",
+        "en": "Avoid it; no sujud al-sahw.",
+        "ar": "يجتنبه ولا سجود له."
+      },
+      "remainsValid": "yes",
+      "repetitionRequired": {
+        "value": "no",
+        "note": null
+      },
+      "sujudSahw": "not_prescribed",
+      "intentionality": null,
+      "verdict": "disliked_only",
+      "classification": "makruh",
+      "madhhabPosition": "mutamad",
+      "illustrationSpecIds": [],
+      "citationIds": [
+        "cit.bukhari.looking_around",
+        "cit.minhaj.sifat_salah"
+      ],
+      "verification": {
+        "status": "source_verification_pending",
+        "preparedBy": "AI-assisted draft (Claude). Not a scholar. Not approved.",
+        "preparedAt": "2026-12-07",
+        "sourceCheckedBy": null,
+        "sourceCheckedAt": null,
+        "reviewer": null,
+        "reviewerQualification": null,
+        "approvedBy": [],
+        "approvalDate": null,
+        "translationReview": {
+          "so": "pending",
+          "en": "pending",
+          "ar": "pending"
+        },
+        "notes": null
+      }
+    },
+    {
+      "id": "salah.mistake.salawat_final_left",
+      "type": "mistake",
+      "moduleId": "salah.module",
+      "title": {
+        "so": "Salliga Nabiga ﷺ oo tashahhudka dambe laga tago",
+        "en": "Omitting salawat in the final tashahhud",
+        "ar": "ترك الصلاة على النبي ﷺ في التشهد الأخير"
+      },
+      "description": {
+        "so": "Tashahhudka kadib qofku toos ayuu u salaamaa.",
+        "en": "Giving taslim straight after the tashahhud.",
+        "ar": "يسلم مباشرة بعد التشهد."
+      },
+      "correctMethod": {
+        "so": "Ugu yaraan «Allaahumma salli calaa Muxammad» salaanta ka hor.",
+        "en": "At least «Allahumma salli 'ala Muhammad» before taslim.",
+        "ar": "أقلها «اللهم صل على محمد» قبل السلام."
+      },
+      "incorrectMethod": {
+        "so": "Salaan salli la'aan.",
+        "en": "Taslim without salawat.",
+        "ar": "السلام دونها."
+      },
+      "consequence": {
+        "so": "Rukun ayaa dhiman: salaaddu ma ansaxdo madhabka Shaaficiga.",
+        "en": "A pillar is missing: the prayer is not valid in the Shafi'i school.",
+        "ar": "فات ركن فلا تصح عند الشافعية."
+      },
+      "correction": {
+        "so": "Haddii waqti gaaban kadib la xusuusto, ku noqo, salli, sahwi samee, salaan (faahfaahin culimo). Haddii kale salaadda dib u tuko.",
+        "en": "If remembered shortly after, return, send salawat, make sahw and taslim (details with scholars). Otherwise repeat the prayer.",
+        "ar": "إن تذكر عن قرب عاد وأتى بها وسجد للسهو وسلم، وإلا أعاد."
+      },
+      "remainsValid": "no",
+      "repetitionRequired": {
+        "value": "depends",
+        "note": null
+      },
+      "sujudSahw": "if_forgetful",
+      "intentionality": null,
+      "verdict": "invalidating",
+      "classification": "mubtil",
+      "madhhabPosition": "mutamad",
+      "illustrationSpecIds": [],
+      "citationIds": [
+        "cit.safina.salah_pillars",
+        "cit.minhaj.sifat_salah"
+      ],
+      "openQuestions": [
+        "Scholar to confirm the 'short time' rule after taslim for making up a forgotten pillar."
+      ],
+      "verification": {
+        "status": "source_verification_pending",
+        "preparedBy": "AI-assisted draft (Claude). Not a scholar. Not approved.",
+        "preparedAt": "2026-12-07",
+        "sourceCheckedBy": null,
+        "sourceCheckedAt": null,
+        "reviewer": null,
+        "reviewerQualification": null,
+        "approvedBy": [],
+        "approvalDate": null,
+        "translationReview": {
+          "so": "pending",
+          "en": "pending",
+          "ar": "pending"
+        },
+        "notes": null
+      }
+    },
+    {
+      "id": "salah.mistake.sahw_for_hayah",
+      "type": "mistake",
+      "moduleId": "salah.module",
+      "title": {
+        "so": "Sahwi loo sameeyo sunno hay'a ah",
+        "en": "Making sujud al-sahw for a hay'ah sunnah",
+        "ar": "السجود للسهو لترك هيئة"
+      },
+      "description": {
+        "so": "Tusaale sahwi loo sameeyo maxaa yeelay suurad ama tasbiix ayaa laga tagay.",
+        "en": "E.g. making sahw because a surah or glorification was left out.",
+        "ar": "كالسجود لترك السورة أو التسبيح."
+      },
+      "correctMethod": {
+        "so": "Hay'aadka sahwi looma sameeyo.",
+        "en": "No sahw is made for hay'at.",
+        "ar": "لا يُسجد للهيئات."
+      },
+      "incorrectMethod": {
+        "so": "Sahwi aan loo baahnayn.",
+        "en": "Unwarranted sahw.",
+        "ar": "سجود غير مشروع."
+      },
+      "consequence": {
+        "so": "Haddii ula kac iyo aqoon loo sameeyo, salaaddu way burtaa sida fuqahada; illoobid ama jahli: ma burto.",
+        "en": "If done intentionally and knowingly, the prayer is invalidated per the jurists; forgetful or ignorant: not invalid.",
+        "ar": "إن تعمده عالمًا بطلت عند الفقهاء، وناسيًا أو جاهلًا لا."
+      },
+      "correction": {
+        "so": "Haddii salaaddu burtay, dib u tuko.",
+        "en": "If invalidated, repeat.",
+        "ar": "إن بطلت أعاد."
+      },
+      "remainsValid": "depends",
+      "repetitionRequired": {
+        "value": "depends",
+        "note": null
+      },
+      "sujudSahw": "not_prescribed",
+      "intentionality": null,
+      "verdict": "correctable",
+      "classification": "informational",
+      "madhhabPosition": "mutamad",
+      "illustrationSpecIds": [],
+      "citationIds": [
+        "cit.minhaj.sahw",
+        "cit.safina.sahw"
+      ],
+      "openQuestions": [
+        "Scholar to confirm this ruling before display."
+      ],
+      "verification": {
+        "status": "source_verification_pending",
+        "preparedBy": "AI-assisted draft (Claude). Not a scholar. Not approved.",
+        "preparedAt": "2026-12-07",
+        "sourceCheckedBy": null,
+        "sourceCheckedAt": null,
+        "reviewer": null,
+        "reviewerQualification": null,
+        "approvedBy": [],
+        "approvalDate": null,
+        "translationReview": {
+          "so": "pending",
+          "en": "pending",
+          "ar": "pending"
+        },
+        "notes": null
+      }
+    }
+  ]
+}

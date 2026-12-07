@@ -1,0 +1,1661 @@
+{
+  "schemaVersion": 1,
+  "file": "recitations/recitations",
+  "note": "Original Arabic wording with full diacritics, typed by hand (no automatic diacritization). Qur'anic text MUST be compared letter by letter with a licensed mushaf before review. Variants are stored as separate records and never merged. Translations are meaning-translations, not the Qur'an or hadith themselves, and all need human review.",
+  "records": [
+    {
+      "id": "recitation.takbir",
+      "type": "recitation",
+      "category": "dhikr",
+      "variantGroup": null,
+      "title": {
+        "so": "Takbiir",
+        "en": "Takbir",
+        "ar": "التكبير"
+      },
+      "arabic": {
+        "text": "اللَّهُ أَكْبَرُ",
+        "isQuran": false
+      },
+      "translation": {
+        "so": "Allaah baa ka weyn (wax kasta).",
+        "en": "Allah is the Greatest.",
+        "kind": "meaning",
+        "needsHumanReview": true
+      },
+      "usage": {
+        "so": "Takbiirta ihraamka (rukun) iyo takbiirada u gudbidda (sunno).",
+        "en": "Opening takbir (pillar) and transition takbirs (sunnah).",
+        "ar": "تكبيرة الإحرام (ركن) وتكبيرات الانتقال (سنة)."
+      },
+      "recitedAloud": {
+        "so": "Imaamku kor buu u yiraahdaa; qofka keligii tukanayaa wuxuu yiraahdaa si uu naftiisa u maqlo.",
+        "en": "The imam says it aloud; one praying alone says it so that he hears himself.",
+        "ar": "يجهر بها الإمام، ويُسمع المنفرد نفسه."
+      },
+      "citationIds": [
+        "cit.abu_dawud.tahrim_takbir",
+        "cit.minhaj.sifat_salah"
+      ],
+      "verification": {
+        "status": "source_verification_pending",
+        "preparedBy": "AI-assisted draft (Claude). Not a scholar. Not approved.",
+        "preparedAt": "2026-12-07",
+        "sourceCheckedBy": null,
+        "sourceCheckedAt": null,
+        "reviewer": null,
+        "reviewerQualification": null,
+        "approvedBy": [],
+        "approvalDate": null,
+        "translationReview": {
+          "so": "pending",
+          "en": "pending",
+          "ar": "pending"
+        },
+        "notes": null
+      }
+    },
+    {
+      "id": "recitation.istiftah_wajjahtu",
+      "type": "recitation",
+      "category": "dua",
+      "variantGroup": "istiftah",
+      "title": {
+        "so": "Ducada furitaanka (Wajjahtu)",
+        "en": "Opening supplication (Wajjahtu)",
+        "ar": "دعاء الاستفتاح (وجهت وجهي)"
+      },
+      "arabic": {
+        "text": "وَجَّهْتُ وَجْهِيَ لِلَّذِي فَطَرَ السَّمَاوَاتِ وَالْأَرْضَ حَنِيفًا وَمَا أَنَا مِنَ الْمُشْرِكِينَ، إِنَّ صَلَاتِي وَنُسُكِي وَمَحْيَايَ وَمَمَاتِي لِلَّهِ رَبِّ الْعَالَمِينَ، لَا شَرِيكَ لَهُ، وَبِذَٰلِكَ أُمِرْتُ وَأَنَا مِنَ الْمُسْلِمِينَ",
+        "isQuran": false,
+        "scope": "Opening portion only; the narration in Muslim continues further."
+      },
+      "translation": {
+        "so": "Wejigayga waxaan u jeediyay Kan abuuray samooyinka iyo dhulka, anigoo toosan, mana ihi mushrikiinta. Salaaddayda, cibaadadayda, noloshayda iyo dhimashadayduba waxay u yihiin Allaah, Rabbiga caalamka, shariig ma leh. Taas ayaa la i faray, waxaana ka mid ahay muslimiinta.",
+        "en": "I have turned my face to the One who created the heavens and the earth, inclining to truth, and I am not of the polytheists. My prayer, my sacrifice, my living and my dying are for Allah, Lord of the worlds; He has no partner. With this I have been commanded, and I am of the Muslims.",
+        "kind": "meaning",
+        "needsHumanReview": true
+      },
+      "usage": {
+        "so": "Sunno: rakcada koowaad oo keliya, takbiirta ihraamka kadib, Faatixada ka hor.",
+        "en": "Sunnah: first rak'ah only, after the opening takbir and before al-Fatihah.",
+        "ar": "سنة: في الركعة الأولى فقط بعد تكبيرة الإحرام وقبل الفاتحة."
+      },
+      "recitedAloud": {
+        "so": "Hoos (sir) ayaa loo akhriyaa.",
+        "en": "Recited silently.",
+        "ar": "يُسَرّ به."
+      },
+      "citationIds": [
+        "cit.muslim.istiftah_wajjahtu",
+        "cit.umm.salah",
+        "cit.minhaj.sifat_salah"
+      ],
+      "openQuestions": [
+        "The narration in Sahih Muslim reads «وَأَنَا أَوَّلُ الْمُسْلِمِينَ»; Shafi'i manuals teach «وَأَنَا مِنَ الْمُسْلِمِينَ» for anyone other than the Prophet ﷺ. Scholar to confirm which wording the app teaches and whether both are shown."
+      ],
+      "verification": {
+        "status": "source_verification_pending",
+        "preparedBy": "AI-assisted draft (Claude). Not a scholar. Not approved.",
+        "preparedAt": "2026-12-07",
+        "sourceCheckedBy": null,
+        "sourceCheckedAt": null,
+        "reviewer": null,
+        "reviewerQualification": null,
+        "approvedBy": [],
+        "approvalDate": null,
+        "translationReview": {
+          "so": "pending",
+          "en": "pending",
+          "ar": "pending"
+        },
+        "notes": null
+      }
+    },
+    {
+      "id": "recitation.istiftah_baid",
+      "type": "recitation",
+      "category": "dua",
+      "variantGroup": "istiftah",
+      "title": {
+        "so": "Ducada furitaanka (Allaahumma baacid)",
+        "en": "Opening supplication (Allahumma ba'id)",
+        "ar": "دعاء الاستفتاح (اللهم باعد)"
+      },
+      "arabic": {
+        "text": "اللَّهُمَّ بَاعِدْ بَيْنِي وَبَيْنَ خَطَايَايَ كَمَا بَاعَدْتَ بَيْنَ الْمَشْرِقِ وَالْمَغْرِبِ، اللَّهُمَّ نَقِّنِي مِنَ الْخَطَايَا كَمَا يُنَقَّى الثَّوْبُ الْأَبْيَضُ مِنَ الدَّنَسِ، اللَّهُمَّ اغْسِلْ خَطَايَايَ بِالْمَاءِ وَالثَّلْجِ وَالْبَرَدِ",
+        "isQuran": false
+      },
+      "translation": {
+        "so": "Allow, ii dheereey aniga iyo dembiyadayda sida aad u dheereysay bariga iyo galbeedka. Allow, iga nadiifi dembiyada sida dharka cad wasakhda looga nadiifiyo. Allow, dembiyadayda ku maydh biyo, baraf iyo roob-baraf.",
+        "en": "O Allah, distance me from my sins as You have distanced the east from the west. O Allah, cleanse me of sins as a white garment is cleansed of dirt. O Allah, wash away my sins with water, snow and hail.",
+        "kind": "meaning",
+        "needsHumanReview": true
+      },
+      "usage": {
+        "so": "Sunno: beddel ansax ah oo Wajjahtu ah, rakcada koowaad.",
+        "en": "Sunnah: an authentic alternative to Wajjahtu, first rak'ah.",
+        "ar": "سنة: بديل ثابت عن «وجهت وجهي» في الركعة الأولى."
+      },
+      "recitedAloud": {
+        "so": "Hoos ayaa loo akhriyaa.",
+        "en": "Recited silently.",
+        "ar": "يُسَرّ به."
+      },
+      "citationIds": [
+        "cit.bukhari.istiftah_baid",
+        "cit.muslim.istiftah_baid"
+      ],
+      "verification": {
+        "status": "source_verification_pending",
+        "preparedBy": "AI-assisted draft (Claude). Not a scholar. Not approved.",
+        "preparedAt": "2026-12-07",
+        "sourceCheckedBy": null,
+        "sourceCheckedAt": null,
+        "reviewer": null,
+        "reviewerQualification": null,
+        "approvedBy": [],
+        "approvalDate": null,
+        "translationReview": {
+          "so": "pending",
+          "en": "pending",
+          "ar": "pending"
+        },
+        "notes": null
+      }
+    },
+    {
+      "id": "recitation.taawwudh",
+      "type": "recitation",
+      "category": "dhikr",
+      "variantGroup": null,
+      "title": {
+        "so": "Magangelyo-doonka (Acuudu)",
+        "en": "Seeking refuge (Ta'awwudh)",
+        "ar": "الاستعاذة"
+      },
+      "arabic": {
+        "text": "أَعُوذُ بِاللَّهِ مِنَ الشَّيْطَانِ الرَّجِيمِ",
+        "isQuran": false
+      },
+      "translation": {
+        "so": "Waxaan Allaah ka magangalayaa Shaydaanka la eryay.",
+        "en": "I seek refuge in Allah from Shaytan, the accursed.",
+        "kind": "meaning",
+        "needsHumanReview": true
+      },
+      "usage": {
+        "so": "Sunno: Faatixada ka hor rakcad kasta; rakcada koowaad ayay ugu adag tahay.",
+        "en": "Sunnah: before al-Fatihah in every rak'ah; most emphasised in the first.",
+        "ar": "سنة قبل الفاتحة في كل ركعة، وهي في الأولى آكد."
+      },
+      "recitedAloud": {
+        "so": "Hoos ayaa loo akhriyaa xitaa salaadda kor loo akhriyo.",
+        "en": "Recited silently, even in audible prayers.",
+        "ar": "يُسَرّ بها ولو في الجهرية."
+      },
+      "citationIds": [
+        "cit.quran.16_98",
+        "cit.minhaj.sifat_salah"
+      ],
+      "verification": {
+        "status": "source_verification_pending",
+        "preparedBy": "AI-assisted draft (Claude). Not a scholar. Not approved.",
+        "preparedAt": "2026-12-07",
+        "sourceCheckedBy": null,
+        "sourceCheckedAt": null,
+        "reviewer": null,
+        "reviewerQualification": null,
+        "approvedBy": [],
+        "approvalDate": null,
+        "translationReview": {
+          "so": "pending",
+          "en": "pending",
+          "ar": "pending"
+        },
+        "notes": null
+      }
+    },
+    {
+      "id": "recitation.bismillah_wudu",
+      "type": "recitation",
+      "category": "dhikr",
+      "variantGroup": null,
+      "title": {
+        "so": "Bismillaahi (weysada)",
+        "en": "Bismillah (for wudu)",
+        "ar": "التسمية (للوضوء)"
+      },
+      "arabic": {
+        "text": "بِسْمِ اللَّهِ",
+        "isQuran": false
+      },
+      "translation": {
+        "so": "Magaca Allaah ayaan ku bilaabayaa.",
+        "en": "In the name of Allah.",
+        "kind": "meaning",
+        "needsHumanReview": true
+      },
+      "usage": {
+        "so": "Sunno weysada bilowgeeda. Tan ugu dhammaystiran waa «Bismillaahir Raxmaanir Raxiim».",
+        "en": "Sunnah at the start of wudu. The most complete form is the full basmalah.",
+        "ar": "سنة في أول الوضوء، وأكملها البسملة كاملة."
+      },
+      "recitedAloud": null,
+      "citationIds": [
+        "cit.abu_dawud.basmala_wudu",
+        "cit.tirmidhi.basmala_wudu",
+        "cit.abu_shuja.wudu"
+      ],
+      "verification": {
+        "status": "source_verification_pending",
+        "preparedBy": "AI-assisted draft (Claude). Not a scholar. Not approved.",
+        "preparedAt": "2026-12-07",
+        "sourceCheckedBy": null,
+        "sourceCheckedAt": null,
+        "reviewer": null,
+        "reviewerQualification": null,
+        "approvedBy": [],
+        "approvalDate": null,
+        "translationReview": {
+          "so": "pending",
+          "en": "pending",
+          "ar": "pending"
+        },
+        "notes": null
+      }
+    },
+    {
+      "id": "recitation.fatiha",
+      "type": "recitation",
+      "category": "quran",
+      "variantGroup": null,
+      "title": {
+        "so": "Suuradda Al-Faatixa",
+        "en": "Surat al-Fatihah",
+        "ar": "سورة الفاتحة"
+      },
+      "arabic": {
+        "text": "بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ ۝ الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ ۝ الرَّحْمَٰنِ الرَّحِيمِ ۝ مَالِكِ يَوْمِ الدِّينِ ۝ إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ ۝ اهْدِنَا الصِّرَاطَ الْمُسْتَقِيمَ ۝ صِرَاطَ الَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ الْمَغْضُوبِ عَلَيْهِمْ وَلَا الضَّالِّينَ",
+        "isQuran": true,
+        "quranRef": {
+          "surah": 1,
+          "ayahFrom": 1,
+          "ayahTo": 7,
+          "textSource": "src.quran"
+        },
+        "verses": [
+          "بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ",
+          "الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ",
+          "الرَّحْمَٰنِ الرَّحِيمِ",
+          "مَالِكِ يَوْمِ الدِّينِ",
+          "إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ",
+          "اهْدِنَا الصِّرَاطَ الْمُسْتَقِيمَ",
+          "صِرَاطَ الَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ الْمَغْضُوبِ عَلَيْهِمْ وَلَا الضَّالِّينَ"
+        ]
+      },
+      "translation": {
+        "so": "(1) Magaca Allaah, Naxariista Badan, Naxariista Joogtada ah. (2) Mahad oo dhan waxaa iska leh Allaah, Rabbiga caalamka. (3) Naxariista Badan, Naxariista Joogtada ah. (4) Boqorka Maalinta Abaal-marinta. (5) Adiga keliya ayaannu caabudnaa, Adiga keliya ayaannu kaalmo weydiisanaa. (6) Na hanuuni jidka toosan. (7) Jidka kuwa aad nicmaysay, ee aan ahayn kuwa la cadhooday iyo kuwa lumay.",
+        "en": "(1) In the name of Allah, the Most Merciful, the Especially Merciful. (2) All praise is for Allah, Lord of the worlds. (3) The Most Merciful, the Especially Merciful. (4) Master of the Day of Judgement. (5) You alone we worship and You alone we ask for help. (6) Guide us to the straight path. (7) The path of those You have blessed, not of those who earned anger, nor of those who went astray.",
+        "kind": "meaning",
+        "needsHumanReview": true
+      },
+      "usage": {
+        "so": "Rukun: rakcad kasta. Madhabka Shaaficiga, Bismillaah waa aayadda koowaad ee Faatixada, waana waajib in la akhriyo. Shaddooyinka (14) iyo xarfaha waa in si sax ah loogu dhawaaqo.",
+        "en": "Pillar in every rak'ah. In the Shafi'i school the basmalah is the first verse of al-Fatihah and must be recited. All letters and the shaddahs must be pronounced correctly.",
+        "ar": "ركن في كل ركعة، والبسملة آية منها عند الشافعية فتجب قراءتها، مع مراعاة الحروف والتشديدات."
+      },
+      "recitedAloud": {
+        "so": "Kor: Subax (labada rakcadood), Maqrib iyo Cishe (labada rakcadood ee hore). Hoos: Duhur, Casar iyo inta kale.",
+        "en": "Aloud: Fajr (both), Maghrib and Isha (first two). Silent: Dhuhr, Asr and the remaining rak'ahs.",
+        "ar": "جهرًا في الصبح وأوليي المغرب والعشاء، وسرًّا فيما عدا ذلك."
+      },
+      "citationIds": [
+        "cit.bukhari.fatiha_required",
+        "cit.muslim.fatiha_required",
+        "cit.minhaj.sifat_salah",
+        "cit.majmu.sifat_salah"
+      ],
+      "verification": {
+        "status": "source_verification_pending",
+        "preparedBy": "AI-assisted draft (Claude). Not a scholar. Not approved.",
+        "preparedAt": "2026-12-07",
+        "sourceCheckedBy": null,
+        "sourceCheckedAt": null,
+        "reviewer": null,
+        "reviewerQualification": null,
+        "approvedBy": [],
+        "approvalDate": null,
+        "translationReview": {
+          "so": "pending",
+          "en": "pending",
+          "ar": "pending"
+        },
+        "notes": null
+      }
+    },
+    {
+      "id": "recitation.ameen",
+      "type": "recitation",
+      "category": "dhikr",
+      "variantGroup": null,
+      "title": {
+        "so": "Aamiin",
+        "en": "Amin",
+        "ar": "التأمين"
+      },
+      "arabic": {
+        "text": "آمِينَ",
+        "isQuran": false
+      },
+      "translation": {
+        "so": "Allow, aqbal.",
+        "en": "O Allah, answer (our prayer).",
+        "kind": "meaning",
+        "needsHumanReview": true
+      },
+      "usage": {
+        "so": "Sunno Faatixada kadib. Ma aha qayb ka mid ah Faatixada.",
+        "en": "Sunnah after al-Fatihah. It is not part of al-Fatihah.",
+        "ar": "سنة بعد الفاتحة وليست منها."
+      },
+      "recitedAloud": {
+        "so": "Kor salaadda kor loo akhriyo, hoos salaadda hoos loo akhriyo.",
+        "en": "Aloud in audible prayers, silently in silent ones.",
+        "ar": "يجهر به في الجهرية ويسر في السرية."
+      },
+      "citationIds": [
+        "cit.bukhari.ameen",
+        "cit.muslim.ameen"
+      ],
+      "verification": {
+        "status": "source_verification_pending",
+        "preparedBy": "AI-assisted draft (Claude). Not a scholar. Not approved.",
+        "preparedAt": "2026-12-07",
+        "sourceCheckedBy": null,
+        "sourceCheckedAt": null,
+        "reviewer": null,
+        "reviewerQualification": null,
+        "approvedBy": [],
+        "approvalDate": null,
+        "translationReview": {
+          "so": "pending",
+          "en": "pending",
+          "ar": "pending"
+        },
+        "notes": null
+      }
+    },
+    {
+      "id": "recitation.surah_ikhlas",
+      "type": "recitation",
+      "category": "quran",
+      "variantGroup": "additional_surah",
+      "title": {
+        "so": "Suuradda Al-Ikhlaas",
+        "en": "Surat al-Ikhlas",
+        "ar": "سورة الإخلاص"
+      },
+      "arabic": {
+        "text": "قُلْ هُوَ اللَّهُ أَحَدٌ ۝ اللَّهُ الصَّمَدُ ۝ لَمْ يَلِدْ وَلَمْ يُولَدْ ۝ وَلَمْ يَكُنْ لَهُ كُفُوًا أَحَدٌ",
+        "isQuran": true,
+        "quranRef": {
+          "surah": 112,
+          "ayahFrom": 1,
+          "ayahTo": 4,
+          "textSource": "src.quran"
+        },
+        "verses": [
+          "قُلْ هُوَ اللَّهُ أَحَدٌ",
+          "اللَّهُ الصَّمَدُ",
+          "لَمْ يَلِدْ وَلَمْ يُولَدْ",
+          "وَلَمْ يَكُنْ لَهُ كُفُوًا أَحَدٌ"
+        ]
+      },
+      "translation": {
+        "so": "Dheh: Isagu waa Allaah, Kali. Allaah waa Kan wax walba loo baahdo. Ma dhalin lamana dhalin. Mana jiro cid u dhiganta.",
+        "en": "Say: He is Allah, the One. Allah, the Self-Sufficient. He neither begets nor is begotten. And there is none comparable to Him.",
+        "kind": "meaning",
+        "needsHumanReview": true
+      },
+      "usage": {
+        "so": "Tusaale suurad gaaban oo Faatixada kadib la akhriyo (sunno) labada rakcadood ee hore.",
+        "en": "Example of a short surah recited after al-Fatihah (sunnah) in the first two rak'ahs.",
+        "ar": "مثال لسورة قصيرة تقرأ بعد الفاتحة (سنة) في الركعتين الأوليين."
+      },
+      "recitedAloud": null,
+      "citationIds": [
+        "cit.bukhari.surah_first_two"
+      ],
+      "verification": {
+        "status": "source_verification_pending",
+        "preparedBy": "AI-assisted draft (Claude). Not a scholar. Not approved.",
+        "preparedAt": "2026-12-07",
+        "sourceCheckedBy": null,
+        "sourceCheckedAt": null,
+        "reviewer": null,
+        "reviewerQualification": null,
+        "approvedBy": [],
+        "approvalDate": null,
+        "translationReview": {
+          "so": "pending",
+          "en": "pending",
+          "ar": "pending"
+        },
+        "notes": null
+      }
+    },
+    {
+      "id": "recitation.surah_kawthar",
+      "type": "recitation",
+      "category": "quran",
+      "variantGroup": "additional_surah",
+      "title": {
+        "so": "Suuradda Al-Kawthar",
+        "en": "Surat al-Kawthar",
+        "ar": "سورة الكوثر"
+      },
+      "arabic": {
+        "text": "إِنَّا أَعْطَيْنَاكَ الْكَوْثَرَ ۝ فَصَلِّ لِرَبِّكَ وَانْحَرْ ۝ إِنَّ شَانِئَكَ هُوَ الْأَبْتَرُ",
+        "isQuran": true,
+        "quranRef": {
+          "surah": 108,
+          "ayahFrom": 1,
+          "ayahTo": 3,
+          "textSource": "src.quran"
+        },
+        "verses": [
+          "إِنَّا أَعْطَيْنَاكَ الْكَوْثَرَ",
+          "فَصَلِّ لِرَبِّكَ وَانْحَرْ",
+          "إِنَّ شَانِئَكَ هُوَ الْأَبْتَرُ"
+        ]
+      },
+      "translation": {
+        "so": "Hubaal Annagaa ku siinnay Al-Kawthar. Ee Rabbigaa u tuko oo u gawrac. Hubaal kan ku neceb isagaa ah kan go'an.",
+        "en": "Indeed, We have granted you al-Kawthar. So pray to your Lord and sacrifice. Indeed, your enemy is the one cut off.",
+        "kind": "meaning",
+        "needsHumanReview": true
+      },
+      "usage": {
+        "so": "Tusaale suurad gaaban (sunno).",
+        "en": "Example short surah (sunnah).",
+        "ar": "مثال لسورة قصيرة (سنة)."
+      },
+      "recitedAloud": null,
+      "citationIds": [
+        "cit.bukhari.surah_first_two"
+      ],
+      "verification": {
+        "status": "source_verification_pending",
+        "preparedBy": "AI-assisted draft (Claude). Not a scholar. Not approved.",
+        "preparedAt": "2026-12-07",
+        "sourceCheckedBy": null,
+        "sourceCheckedAt": null,
+        "reviewer": null,
+        "reviewerQualification": null,
+        "approvedBy": [],
+        "approvalDate": null,
+        "translationReview": {
+          "so": "pending",
+          "en": "pending",
+          "ar": "pending"
+        },
+        "notes": null
+      }
+    },
+    {
+      "id": "recitation.surah_asr",
+      "type": "recitation",
+      "category": "quran",
+      "variantGroup": "additional_surah",
+      "title": {
+        "so": "Suuradda Al-Casr",
+        "en": "Surat al-'Asr",
+        "ar": "سورة العصر"
+      },
+      "arabic": {
+        "text": "وَالْعَصْرِ ۝ إِنَّ الْإِنْسَانَ لَفِي خُسْرٍ ۝ إِلَّا الَّذِينَ آمَنُوا وَعَمِلُوا الصَّالِحَاتِ وَتَوَاصَوْا بِالْحَقِّ وَتَوَاصَوْا بِالصَّبْرِ",
+        "isQuran": true,
+        "quranRef": {
+          "surah": 103,
+          "ayahFrom": 1,
+          "ayahTo": 3,
+          "textSource": "src.quran"
+        },
+        "verses": [
+          "وَالْعَصْرِ",
+          "إِنَّ الْإِنْسَانَ لَفِي خُسْرٍ",
+          "إِلَّا الَّذِينَ آمَنُوا وَعَمِلُوا الصَّالِحَاتِ وَتَوَاصَوْا بِالْحَقِّ وَتَوَاصَوْا بِالصَّبْرِ"
+        ]
+      },
+      "translation": {
+        "so": "Waxaan ku dhaartay waqtiga. Hubaal dadku khasaare ayuu ku jiraa. Marka laga reebo kuwa rumeeyay, camal wanaagsan falay, isu dardaarmay xaqa, isuna dardaarmay samirka.",
+        "en": "By time. Indeed, mankind is in loss. Except those who believe, do righteous deeds, urge one another to the truth and urge one another to patience.",
+        "kind": "meaning",
+        "needsHumanReview": true
+      },
+      "usage": {
+        "so": "Tusaale suurad gaaban (sunno).",
+        "en": "Example short surah (sunnah).",
+        "ar": "مثال لسورة قصيرة (سنة)."
+      },
+      "recitedAloud": null,
+      "citationIds": [
+        "cit.bukhari.surah_first_two"
+      ],
+      "verification": {
+        "status": "source_verification_pending",
+        "preparedBy": "AI-assisted draft (Claude). Not a scholar. Not approved.",
+        "preparedAt": "2026-12-07",
+        "sourceCheckedBy": null,
+        "sourceCheckedAt": null,
+        "reviewer": null,
+        "reviewerQualification": null,
+        "approvedBy": [],
+        "approvalDate": null,
+        "translationReview": {
+          "so": "pending",
+          "en": "pending",
+          "ar": "pending"
+        },
+        "notes": null
+      }
+    },
+    {
+      "id": "recitation.ruku_tasbih",
+      "type": "recitation",
+      "category": "dhikr",
+      "variantGroup": "ruku_tasbih",
+      "title": {
+        "so": "Tasbiixda rukuuca",
+        "en": "Glorification in ruku",
+        "ar": "تسبيح الركوع"
+      },
+      "arabic": {
+        "text": "سُبْحَانَ رَبِّيَ الْعَظِيمِ",
+        "isQuran": false
+      },
+      "translation": {
+        "so": "Waxaan nasahayaa (ka fogeynayaa cayb) Rabbigayga Weyn.",
+        "en": "Glory be to my Lord, the Magnificent.",
+        "kind": "meaning",
+        "needsHumanReview": true
+      },
+      "usage": {
+        "so": "Sunno. Ugu yaraan kamaalka waa saddex jeer.",
+        "en": "Sunnah. Three times is the lowest level of perfection.",
+        "ar": "سنة، وأدنى الكمال ثلاث مرات."
+      },
+      "recitedAloud": {
+        "so": "Hoos.",
+        "en": "Silent.",
+        "ar": "سرًّا."
+      },
+      "citationIds": [
+        "cit.muslim.ruku_sujud_tasbih"
+      ],
+      "verification": {
+        "status": "source_verification_pending",
+        "preparedBy": "AI-assisted draft (Claude). Not a scholar. Not approved.",
+        "preparedAt": "2026-12-07",
+        "sourceCheckedBy": null,
+        "sourceCheckedAt": null,
+        "reviewer": null,
+        "reviewerQualification": null,
+        "approvedBy": [],
+        "approvalDate": null,
+        "translationReview": {
+          "so": "pending",
+          "en": "pending",
+          "ar": "pending"
+        },
+        "notes": null
+      }
+    },
+    {
+      "id": "recitation.ruku_tasbih_wabihamdih",
+      "type": "recitation",
+      "category": "dhikr",
+      "variantGroup": "ruku_tasbih",
+      "title": {
+        "so": "Tasbiixda rukuuca (iyo «wa bixamdih»)",
+        "en": "Glorification in ruku (with «wa bihamdih»)",
+        "ar": "تسبيح الركوع بزيادة «وبحمده»"
+      },
+      "arabic": {
+        "text": "سُبْحَانَ رَبِّيَ الْعَظِيمِ وَبِحَمْدِهِ",
+        "isQuran": false
+      },
+      "translation": {
+        "so": "Waxaan nasahayaa Rabbigayga Weyn, anigoo mahadiyaya.",
+        "en": "Glory be to my Lord, the Magnificent, and with His praise.",
+        "kind": "meaning",
+        "needsHumanReview": true
+      },
+      "usage": {
+        "so": "Beddel ay kutubta Shaaficiga ku sheegaan; caddeyntiisa waxaa hubin doona culimada.",
+        "en": "Variant mentioned in Shafi'i manuals; its evidence must be verified by scholars.",
+        "ar": "صيغة ذكرها فقهاء الشافعية، ويُتحقق من دليلها."
+      },
+      "recitedAloud": {
+        "so": "Hoos.",
+        "en": "Silent.",
+        "ar": "سرًّا."
+      },
+      "citationIds": [
+        "cit.mughni.sifat_salah"
+      ],
+      "openQuestions": [
+        "The «وبحمده» addition is reported in the Sunan with chains that some scholars criticise. Scholar to decide whether to display it and with which citation (hadith number not recorded)."
+      ],
+      "verification": {
+        "status": "source_verification_pending",
+        "preparedBy": "AI-assisted draft (Claude). Not a scholar. Not approved.",
+        "preparedAt": "2026-12-07",
+        "sourceCheckedBy": null,
+        "sourceCheckedAt": null,
+        "reviewer": null,
+        "reviewerQualification": null,
+        "approvedBy": [],
+        "approvalDate": null,
+        "translationReview": {
+          "so": "pending",
+          "en": "pending",
+          "ar": "pending"
+        },
+        "notes": null
+      }
+    },
+    {
+      "id": "recitation.itidal_tasmi",
+      "type": "recitation",
+      "category": "dhikr",
+      "variantGroup": null,
+      "title": {
+        "so": "Samicallaahu liman xamidah",
+        "en": "Sami'a Allahu liman hamidah",
+        "ar": "التسميع"
+      },
+      "arabic": {
+        "text": "سَمِعَ اللَّهُ لِمَنْ حَمِدَهُ",
+        "isQuran": false
+      },
+      "translation": {
+        "so": "Allaah wuu maqlaa (aqbalaa) kii mahadiya.",
+        "en": "Allah hears the one who praises Him.",
+        "kind": "meaning",
+        "needsHumanReview": true
+      },
+      "usage": {
+        "so": "Sunno: marka madaxa rukuuca laga soo qaado.",
+        "en": "Sunnah: said while rising from ruku.",
+        "ar": "سنة عند الرفع من الركوع."
+      },
+      "recitedAloud": {
+        "so": "Imaamku kor buu u yiraahdaa.",
+        "en": "The imam says it aloud.",
+        "ar": "يجهر به الإمام."
+      },
+      "citationIds": [
+        "cit.bukhari.raising_hands"
+      ],
+      "verification": {
+        "status": "source_verification_pending",
+        "preparedBy": "AI-assisted draft (Claude). Not a scholar. Not approved.",
+        "preparedAt": "2026-12-07",
+        "sourceCheckedBy": null,
+        "sourceCheckedAt": null,
+        "reviewer": null,
+        "reviewerQualification": null,
+        "approvedBy": [],
+        "approvalDate": null,
+        "translationReview": {
+          "so": "pending",
+          "en": "pending",
+          "ar": "pending"
+        },
+        "notes": null
+      }
+    },
+    {
+      "id": "recitation.itidal_tahmid_wa",
+      "type": "recitation",
+      "category": "dhikr",
+      "variantGroup": "itidal_tahmid",
+      "title": {
+        "so": "Rabbanaa wa lakal xamd",
+        "en": "Rabbana wa lakal-hamd",
+        "ar": "التحميد: ربنا ولك الحمد"
+      },
+      "arabic": {
+        "text": "رَبَّنَا وَلَكَ الْحَمْدُ",
+        "isQuran": false
+      },
+      "translation": {
+        "so": "Rabbigayagow, mahaddu adigaa iska leh.",
+        "en": "Our Lord, and to You belongs all praise.",
+        "kind": "meaning",
+        "needsHumanReview": true
+      },
+      "usage": {
+        "so": "Sunno: marka si buuxda loo toosnaado (i'tidaal).",
+        "en": "Sunnah: once fully upright in i'tidal.",
+        "ar": "سنة إذا استوى قائمًا."
+      },
+      "recitedAloud": {
+        "so": "Hoos.",
+        "en": "Silent.",
+        "ar": "سرًّا."
+      },
+      "citationIds": [
+        "cit.bukhari.raising_hands"
+      ],
+      "verification": {
+        "status": "source_verification_pending",
+        "preparedBy": "AI-assisted draft (Claude). Not a scholar. Not approved.",
+        "preparedAt": "2026-12-07",
+        "sourceCheckedBy": null,
+        "sourceCheckedAt": null,
+        "reviewer": null,
+        "reviewerQualification": null,
+        "approvedBy": [],
+        "approvalDate": null,
+        "translationReview": {
+          "so": "pending",
+          "en": "pending",
+          "ar": "pending"
+        },
+        "notes": null
+      }
+    },
+    {
+      "id": "recitation.itidal_tahmid",
+      "type": "recitation",
+      "category": "dhikr",
+      "variantGroup": "itidal_tahmid",
+      "title": {
+        "so": "Rabbanaa lakal xamd",
+        "en": "Rabbana lakal-hamd",
+        "ar": "التحميد: ربنا لك الحمد"
+      },
+      "arabic": {
+        "text": "رَبَّنَا لَكَ الْحَمْدُ",
+        "isQuran": false
+      },
+      "translation": {
+        "so": "Rabbigayagow, mahaddu adigaa iska leh.",
+        "en": "Our Lord, to You belongs all praise.",
+        "kind": "meaning",
+        "needsHumanReview": true
+      },
+      "usage": {
+        "so": "Beddel ansax ah oo i'tidaalka.",
+        "en": "Authentic alternative wording in i'tidal.",
+        "ar": "صيغة أخرى ثابتة في الاعتدال."
+      },
+      "recitedAloud": {
+        "so": "Hoos.",
+        "en": "Silent.",
+        "ar": "سرًّا."
+      },
+      "citationIds": [
+        "cit.minhaj.sifat_salah"
+      ],
+      "openQuestions": [
+        "Hadith locator for this exact wording not recorded; reviewer to add from Sahih al-Bukhari / Sahih Muslim."
+      ],
+      "verification": {
+        "status": "source_verification_pending",
+        "preparedBy": "AI-assisted draft (Claude). Not a scholar. Not approved.",
+        "preparedAt": "2026-12-07",
+        "sourceCheckedBy": null,
+        "sourceCheckedAt": null,
+        "reviewer": null,
+        "reviewerQualification": null,
+        "approvedBy": [],
+        "approvalDate": null,
+        "translationReview": {
+          "so": "pending",
+          "en": "pending",
+          "ar": "pending"
+        },
+        "notes": null
+      }
+    },
+    {
+      "id": "recitation.sujud_tasbih",
+      "type": "recitation",
+      "category": "dhikr",
+      "variantGroup": "sujud_tasbih",
+      "title": {
+        "so": "Tasbiixda sujuudda",
+        "en": "Glorification in sujud",
+        "ar": "تسبيح السجود"
+      },
+      "arabic": {
+        "text": "سُبْحَانَ رَبِّيَ الْأَعْلَى",
+        "isQuran": false
+      },
+      "translation": {
+        "so": "Waxaan nasahayaa Rabbigayga Sarreeya.",
+        "en": "Glory be to my Lord, the Most High.",
+        "kind": "meaning",
+        "needsHumanReview": true
+      },
+      "usage": {
+        "so": "Sunno. Ugu yaraan kamaalka waa saddex jeer.",
+        "en": "Sunnah. Three times is the lowest level of perfection.",
+        "ar": "سنة، وأدنى الكمال ثلاث مرات."
+      },
+      "recitedAloud": {
+        "so": "Hoos.",
+        "en": "Silent.",
+        "ar": "سرًّا."
+      },
+      "citationIds": [
+        "cit.muslim.ruku_sujud_tasbih"
+      ],
+      "verification": {
+        "status": "source_verification_pending",
+        "preparedBy": "AI-assisted draft (Claude). Not a scholar. Not approved.",
+        "preparedAt": "2026-12-07",
+        "sourceCheckedBy": null,
+        "sourceCheckedAt": null,
+        "reviewer": null,
+        "reviewerQualification": null,
+        "approvedBy": [],
+        "approvalDate": null,
+        "translationReview": {
+          "so": "pending",
+          "en": "pending",
+          "ar": "pending"
+        },
+        "notes": null
+      }
+    },
+    {
+      "id": "recitation.sujud_tasbih_wabihamdih",
+      "type": "recitation",
+      "category": "dhikr",
+      "variantGroup": "sujud_tasbih",
+      "title": {
+        "so": "Tasbiixda sujuudda (iyo «wa bixamdih»)",
+        "en": "Glorification in sujud (with «wa bihamdih»)",
+        "ar": "تسبيح السجود بزيادة «وبحمده»"
+      },
+      "arabic": {
+        "text": "سُبْحَانَ رَبِّيَ الْأَعْلَى وَبِحَمْدِهِ",
+        "isQuran": false
+      },
+      "translation": {
+        "so": "Waxaan nasahayaa Rabbigayga Sarreeya, anigoo mahadiyaya.",
+        "en": "Glory be to my Lord, the Most High, and with His praise.",
+        "kind": "meaning",
+        "needsHumanReview": true
+      },
+      "usage": {
+        "so": "Beddel ay kutubta Shaaficiga ku sheegaan; caddeyntiisa waa la hubin doonaa.",
+        "en": "Variant mentioned in Shafi'i manuals; evidence to be verified.",
+        "ar": "صيغة ذكرها فقهاء الشافعية، ويُتحقق من دليلها."
+      },
+      "recitedAloud": {
+        "so": "Hoos.",
+        "en": "Silent.",
+        "ar": "سرًّا."
+      },
+      "citationIds": [
+        "cit.mughni.sifat_salah"
+      ],
+      "openQuestions": [
+        "Same question as recitation.ruku_tasbih_wabihamdih."
+      ],
+      "verification": {
+        "status": "source_verification_pending",
+        "preparedBy": "AI-assisted draft (Claude). Not a scholar. Not approved.",
+        "preparedAt": "2026-12-07",
+        "sourceCheckedBy": null,
+        "sourceCheckedAt": null,
+        "reviewer": null,
+        "reviewerQualification": null,
+        "approvedBy": [],
+        "approvalDate": null,
+        "translationReview": {
+          "so": "pending",
+          "en": "pending",
+          "ar": "pending"
+        },
+        "notes": null
+      }
+    },
+    {
+      "id": "recitation.between_sujud_short",
+      "type": "recitation",
+      "category": "dua",
+      "variantGroup": "between_sujud",
+      "title": {
+        "so": "Rabbi ighfir lii",
+        "en": "Rabbi-ghfir li",
+        "ar": "رب اغفر لي"
+      },
+      "arabic": {
+        "text": "رَبِّ اغْفِرْ لِي",
+        "isQuran": false
+      },
+      "translation": {
+        "so": "Rabbigayow, i dembi dhaaf.",
+        "en": "My Lord, forgive me.",
+        "kind": "meaning",
+        "needsHumanReview": true
+      },
+      "usage": {
+        "so": "Sunno: fadhiga labada sujuud dhexdooda.",
+        "en": "Sunnah: in the sitting between the two prostrations.",
+        "ar": "سنة في الجلوس بين السجدتين."
+      },
+      "recitedAloud": {
+        "so": "Hoos.",
+        "en": "Silent.",
+        "ar": "سرًّا."
+      },
+      "citationIds": [
+        "cit.mughni.sifat_salah"
+      ],
+      "openQuestions": [
+        "Narrated from Hudhayfah in the Sunan; hadith number not recorded. Reviewer to add the citation and grading."
+      ],
+      "verification": {
+        "status": "source_verification_pending",
+        "preparedBy": "AI-assisted draft (Claude). Not a scholar. Not approved.",
+        "preparedAt": "2026-12-07",
+        "sourceCheckedBy": null,
+        "sourceCheckedAt": null,
+        "reviewer": null,
+        "reviewerQualification": null,
+        "approvedBy": [],
+        "approvalDate": null,
+        "translationReview": {
+          "so": "pending",
+          "en": "pending",
+          "ar": "pending"
+        },
+        "notes": null
+      }
+    },
+    {
+      "id": "recitation.between_sujud_long",
+      "type": "recitation",
+      "category": "dua",
+      "variantGroup": "between_sujud",
+      "title": {
+        "so": "Ducada labada sujuud dhexdooda",
+        "en": "Supplication between the two prostrations",
+        "ar": "دعاء الجلوس بين السجدتين"
+      },
+      "arabic": {
+        "text": "اللَّهُمَّ اغْفِرْ لِي، وَارْحَمْنِي، وَاجْبُرْنِي، وَاهْدِنِي، وَارْزُقْنِي",
+        "isQuran": false,
+        "scope": "Wording as attributed to Jami' al-Tirmidhi; Abu Dawud's wording differs (e.g. «وَعَافِنِي»). Stored as one variant only."
+      },
+      "translation": {
+        "so": "Allow, i dembi dhaaf, ii naxariiso, i kabo (dhimirkayga), i hanuuni, ina arzuq.",
+        "en": "O Allah, forgive me, have mercy on me, mend me, guide me and provide for me.",
+        "kind": "meaning",
+        "needsHumanReview": true
+      },
+      "usage": {
+        "so": "Sunno: fadhiga labada sujuud dhexdooda.",
+        "en": "Sunnah: in the sitting between the two prostrations.",
+        "ar": "سنة في الجلوس بين السجدتين."
+      },
+      "recitedAloud": {
+        "so": "Hoos.",
+        "en": "Silent.",
+        "ar": "سرًّا."
+      },
+      "citationIds": [
+        "cit.tirmidhi.between_sujud"
+      ],
+      "verification": {
+        "status": "source_verification_pending",
+        "preparedBy": "AI-assisted draft (Claude). Not a scholar. Not approved.",
+        "preparedAt": "2026-12-07",
+        "sourceCheckedBy": null,
+        "sourceCheckedAt": null,
+        "reviewer": null,
+        "reviewerQualification": null,
+        "approvedBy": [],
+        "approvalDate": null,
+        "translationReview": {
+          "so": "pending",
+          "en": "pending",
+          "ar": "pending"
+        },
+        "notes": null
+      }
+    },
+    {
+      "id": "recitation.tashahhud_ibn_abbas",
+      "type": "recitation",
+      "category": "tashahhud",
+      "variantGroup": "tashahhud",
+      "title": {
+        "so": "Tashahhudka (riwaayadda Ibnu Cabbaas)",
+        "en": "Tashahhud (narration of Ibn 'Abbas)",
+        "ar": "التشهد (رواية ابن عباس)"
+      },
+      "arabic": {
+        "text": "التَّحِيَّاتُ الْمُبَارَكَاتُ الصَّلَوَاتُ الطَّيِّبَاتُ لِلَّهِ، السَّلَامُ عَلَيْكَ أَيُّهَا النَّبِيُّ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ، السَّلَامُ عَلَيْنَا وَعَلَى عِبَادِ اللَّهِ الصَّالِحِينَ، أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا اللَّهُ، وَأَشْهَدُ أَنَّ مُحَمَّدًا رَسُولُ اللَّهِ",
+        "isQuran": false
+      },
+      "translation": {
+        "so": "Salaamaadka barakaysan, salaadaha iyo erayada wanaagsan waxaa iska leh Allaah. Nabadgelyo korkaaga ha ahaato Nabiyow, iyo naxariista Allaah iyo barakadiisa. Nabadgelyo ha ahaato korkeenna iyo addoomada Allaah ee suubban. Waxaan qirayaa inaan ilaah xaq lagu caabudo jirin Allaah mooyee, waxaanan qirayaa in Muxammad yahay Rasuulka Allaah.",
+        "en": "All blessed greetings, prayers and good words are for Allah. Peace be upon you, O Prophet, and the mercy of Allah and His blessings. Peace be upon us and upon the righteous servants of Allah. I bear witness that there is no god but Allah, and I bear witness that Muhammad is the Messenger of Allah.",
+        "kind": "meaning",
+        "needsHumanReview": true
+      },
+      "usage": {
+        "so": "Imaam Shaafici wuxuu doortay riwaayaddan. Tashahhudka dambe waa rukun; kan koowaad waa sunno (bacd).",
+        "en": "The narration preferred by al-Shafi'i. The final tashahhud is a pillar; the first is a sunnah (ba'd).",
+        "ar": "اختارها الإمام الشافعي. التشهد الأخير ركن والأول سنة (بعض)."
+      },
+      "recitedAloud": {
+        "so": "Hoos.",
+        "en": "Silent.",
+        "ar": "سرًّا."
+      },
+      "citationIds": [
+        "cit.muslim.tashahhud_ibn_abbas",
+        "cit.umm.salah"
+      ],
+      "verification": {
+        "status": "source_verification_pending",
+        "preparedBy": "AI-assisted draft (Claude). Not a scholar. Not approved.",
+        "preparedAt": "2026-12-07",
+        "sourceCheckedBy": null,
+        "sourceCheckedAt": null,
+        "reviewer": null,
+        "reviewerQualification": null,
+        "approvedBy": [],
+        "approvalDate": null,
+        "translationReview": {
+          "so": "pending",
+          "en": "pending",
+          "ar": "pending"
+        },
+        "notes": null
+      }
+    },
+    {
+      "id": "recitation.tashahhud_ibn_masud",
+      "type": "recitation",
+      "category": "tashahhud",
+      "variantGroup": "tashahhud",
+      "title": {
+        "so": "Tashahhudka (riwaayadda Ibnu Mascuud)",
+        "en": "Tashahhud (narration of Ibn Mas'ud)",
+        "ar": "التشهد (رواية ابن مسعود)"
+      },
+      "arabic": {
+        "text": "التَّحِيَّاتُ لِلَّهِ وَالصَّلَوَاتُ وَالطَّيِّبَاتُ، السَّلَامُ عَلَيْكَ أَيُّهَا النَّبِيُّ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ، السَّلَامُ عَلَيْنَا وَعَلَى عِبَادِ اللَّهِ الصَّالِحِينَ، أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا اللَّهُ، وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ",
+        "isQuran": false
+      },
+      "translation": {
+        "so": "Salaamaadka, salaadaha iyo erayada wanaagsan waxaa iska leh Allaah. Nabadgelyo korkaaga ha ahaato Nabiyow, iyo naxariista Allaah iyo barakadiisa. Nabadgelyo ha ahaato korkeenna iyo addoomada Allaah ee suubban. Waxaan qirayaa inaan ilaah xaq ah jirin Allaah mooyee, waxaanan qirayaa in Muxammad yahay addoonkiisa iyo rasuulkiisa.",
+        "en": "All greetings, prayers and good words are for Allah. Peace be upon you, O Prophet, and the mercy of Allah and His blessings. Peace be upon us and upon the righteous servants of Allah. I bear witness that there is no god but Allah, and I bear witness that Muhammad is His servant and Messenger.",
+        "kind": "meaning",
+        "needsHumanReview": true
+      },
+      "usage": {
+        "so": "Riwaayad kale oo ansax ah; waa la oggol yahay.",
+        "en": "Another authentic narration; it is valid to use.",
+        "ar": "رواية أخرى ثابتة تجزئ."
+      },
+      "recitedAloud": {
+        "so": "Hoos.",
+        "en": "Silent.",
+        "ar": "سرًّا."
+      },
+      "citationIds": [
+        "cit.bukhari.tashahhud_ibn_masud",
+        "cit.muslim.tashahhud_ibn_masud"
+      ],
+      "verification": {
+        "status": "source_verification_pending",
+        "preparedBy": "AI-assisted draft (Claude). Not a scholar. Not approved.",
+        "preparedAt": "2026-12-07",
+        "sourceCheckedBy": null,
+        "sourceCheckedAt": null,
+        "reviewer": null,
+        "reviewerQualification": null,
+        "approvedBy": [],
+        "approvalDate": null,
+        "translationReview": {
+          "so": "pending",
+          "en": "pending",
+          "ar": "pending"
+        },
+        "notes": null
+      }
+    },
+    {
+      "id": "recitation.tashahhud_minimum",
+      "type": "recitation",
+      "category": "fiqh_minimum",
+      "variantGroup": "tashahhud",
+      "title": {
+        "so": "Ugu yaraan tashahhudka (sida fuqahada)",
+        "en": "Minimum tashahhud (as stated by the jurists)",
+        "ar": "أقل التشهد عند الفقهاء"
+      },
+      "arabic": {
+        "text": "التَّحِيَّاتُ لِلَّهِ، سَلَامٌ عَلَيْكَ أَيُّهَا النَّبِيُّ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ، سَلَامٌ عَلَيْنَا وَعَلَى عِبَادِ اللَّهِ الصَّالِحِينَ، أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا اللَّهُ، وَأَشْهَدُ أَنَّ مُحَمَّدًا رَسُولُ اللَّهِ",
+        "isQuran": false,
+        "scope": "This is NOT a narration. It is the minimum wording stated in the fiqh texts, built from the shared words of the narrations."
+      },
+      "translation": {
+        "so": "Salaamaadka waxaa iska leh Allaah. Nabadgelyo korkaaga Nabiyow iyo naxariista Allaah iyo barakadiisa. Nabadgelyo korkeenna iyo addoomada Allaah ee suubban. Waxaan qirayaa inaan ilaah xaq ah jirin Allaah mooyee, waxaanan qirayaa in Muxammad yahay Rasuulka Allaah.",
+        "en": "Greetings are for Allah. Peace be upon you, O Prophet, and the mercy of Allah and His blessings. Peace be upon us and upon the righteous servants of Allah. I bear witness that there is no god but Allah, and I bear witness that Muhammad is the Messenger of Allah.",
+        "kind": "meaning",
+        "needsHumanReview": true
+      },
+      "usage": {
+        "so": "Wuxuu muujinayaa inta ugu yar ee tashahhudka dambe ku ansaxayo. Waxaa fiican in tashahhudka oo dhan la akhriyo.",
+        "en": "Shows the least with which the final tashahhud is valid. Reciting a full narration is better.",
+        "ar": "يبين أقل ما يجزئ في التشهد الأخير، والأكمل قراءة رواية تامة."
+      },
+      "recitedAloud": {
+        "so": "Hoos.",
+        "en": "Silent.",
+        "ar": "سرًّا."
+      },
+      "citationIds": [
+        "cit.minhaj.sifat_salah",
+        "cit.mughni.sifat_salah"
+      ],
+      "openQuestions": [
+        "Scholar to confirm the exact minimum wording as relied upon (mu'tamad), including the alternative «وأن محمدا رسوله» mentioned in the Minhaj."
+      ],
+      "verification": {
+        "status": "source_verification_pending",
+        "preparedBy": "AI-assisted draft (Claude). Not a scholar. Not approved.",
+        "preparedAt": "2026-12-07",
+        "sourceCheckedBy": null,
+        "sourceCheckedAt": null,
+        "reviewer": null,
+        "reviewerQualification": null,
+        "approvedBy": [],
+        "approvalDate": null,
+        "translationReview": {
+          "so": "pending",
+          "en": "pending",
+          "ar": "pending"
+        },
+        "notes": null
+      }
+    },
+    {
+      "id": "recitation.salawat_minimum",
+      "type": "recitation",
+      "category": "salawat",
+      "variantGroup": "salawat",
+      "title": {
+        "so": "Ugu yaraan salliga Nabiga ﷺ",
+        "en": "Minimum salawat upon the Prophet ﷺ",
+        "ar": "أقل الصلاة على النبي ﷺ"
+      },
+      "arabic": {
+        "text": "اللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ",
+        "isQuran": false,
+        "scope": "Minimum wording stated by the jurists."
+      },
+      "translation": {
+        "so": "Allow, ku salli Muxammad.",
+        "en": "O Allah, send prayers upon Muhammad.",
+        "kind": "meaning",
+        "needsHumanReview": true
+      },
+      "usage": {
+        "so": "Tashahhudka dambe: rukun. Tashahhudka koowaad: sunno (bacd) sida qowlka ugu saxsan.",
+        "en": "Final tashahhud: pillar. First tashahhud: sunnah (ba'd) on the soundest view.",
+        "ar": "في التشهد الأخير ركن، وفي الأول سنة (بعض) على الأصح."
+      },
+      "recitedAloud": {
+        "so": "Hoos.",
+        "en": "Silent.",
+        "ar": "سرًّا."
+      },
+      "citationIds": [
+        "cit.minhaj.sifat_salah",
+        "cit.safina.salah_pillars"
+      ],
+      "verification": {
+        "status": "source_verification_pending",
+        "preparedBy": "AI-assisted draft (Claude). Not a scholar. Not approved.",
+        "preparedAt": "2026-12-07",
+        "sourceCheckedBy": null,
+        "sourceCheckedAt": null,
+        "reviewer": null,
+        "reviewerQualification": null,
+        "approvedBy": [],
+        "approvalDate": null,
+        "translationReview": {
+          "so": "pending",
+          "en": "pending",
+          "ar": "pending"
+        },
+        "notes": null
+      }
+    },
+    {
+      "id": "recitation.salawat_ibrahimiyyah",
+      "type": "recitation",
+      "category": "salawat",
+      "variantGroup": "salawat",
+      "title": {
+        "so": "Salawaadka Ibraahiimiyada",
+        "en": "The Ibrahimi salawat",
+        "ar": "الصلاة الإبراهيمية"
+      },
+      "arabic": {
+        "text": "اللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ، كَمَا صَلَّيْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ، إِنَّكَ حَمِيدٌ مَجِيدٌ، اللَّهُمَّ بَارِكْ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ، كَمَا بَارَكْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ، إِنَّكَ حَمِيدٌ مَجِيدٌ",
+        "isQuran": false
+      },
+      "translation": {
+        "so": "Allow, ku salli Muxammad iyo ehelka Muxammad sidaad ugu sallisay Ibraahiim iyo ehelka Ibraahiim; hubaal waxaad tahay Mahadsane, Sharaf Badan. Allow, barakee Muxammad iyo ehelka Muxammad sidaad u barakaysay Ibraahiim iyo ehelka Ibraahiim; hubaal waxaad tahay Mahadsane, Sharaf Badan.",
+        "en": "O Allah, send prayers upon Muhammad and the family of Muhammad as You sent prayers upon Ibrahim and the family of Ibrahim; You are Praiseworthy, Glorious. O Allah, bless Muhammad and the family of Muhammad as You blessed Ibrahim and the family of Ibrahim; You are Praiseworthy, Glorious.",
+        "kind": "meaning",
+        "needsHumanReview": true
+      },
+      "usage": {
+        "so": "Tashahhudka dambe: tan ugu dhammaystiran. Salliga ehelka (aalka) waa sunno (bacd) tashahhudka dambe.",
+        "en": "Final tashahhud: the most complete form. Salawat on the family is a sunnah (ba'd) in the final tashahhud.",
+        "ar": "الأكمل في التشهد الأخير، والصلاة على الآل فيه سنة (بعض)."
+      },
+      "recitedAloud": {
+        "so": "Hoos.",
+        "en": "Silent.",
+        "ar": "سرًّا."
+      },
+      "citationIds": [
+        "cit.bukhari.salat_ibrahimiyyah",
+        "cit.muslim.salat_ibrahimiyyah"
+      ],
+      "openQuestions": [
+        "Several authentic wordings exist (Bukhari, Muslim and others). Scholar to confirm this exact wording against the cited edition and decide whether additional variants are stored."
+      ],
+      "verification": {
+        "status": "source_verification_pending",
+        "preparedBy": "AI-assisted draft (Claude). Not a scholar. Not approved.",
+        "preparedAt": "2026-12-07",
+        "sourceCheckedBy": null,
+        "sourceCheckedAt": null,
+        "reviewer": null,
+        "reviewerQualification": null,
+        "approvedBy": [],
+        "approvalDate": null,
+        "translationReview": {
+          "so": "pending",
+          "en": "pending",
+          "ar": "pending"
+        },
+        "notes": null
+      }
+    },
+    {
+      "id": "recitation.final_dua_four",
+      "type": "recitation",
+      "category": "dua",
+      "variantGroup": null,
+      "title": {
+        "so": "Ducada salaanta ka hor",
+        "en": "Supplication before taslim",
+        "ar": "الدعاء قبل السلام"
+      },
+      "arabic": {
+        "text": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ عَذَابِ جَهَنَّمَ، وَمِنْ عَذَابِ الْقَبْرِ، وَمِنْ فِتْنَةِ الْمَحْيَا وَالْمَمَاتِ، وَمِنْ شَرِّ فِتْنَةِ الْمَسِيحِ الدَّجَّالِ",
+        "isQuran": false
+      },
+      "translation": {
+        "so": "Allow, waxaan kaa magangalayaa cadaabka Jahannamo, cadaabka qabriga, fitnada nolosha iyo dhimashada, iyo sharka fitnada Masiixa Dajjaalka.",
+        "en": "O Allah, I seek refuge in You from the punishment of Hell, from the punishment of the grave, from the trials of life and death, and from the evil of the trial of the False Messiah.",
+        "kind": "meaning",
+        "needsHumanReview": true
+      },
+      "usage": {
+        "so": "Sunno: tashahhudka dambe iyo salliga kadib, salaanta ka hor.",
+        "en": "Sunnah: after the final tashahhud and salawat, before taslim.",
+        "ar": "سنة بعد التشهد الأخير والصلاة على النبي ﷺ وقبل السلام."
+      },
+      "recitedAloud": {
+        "so": "Hoos.",
+        "en": "Silent.",
+        "ar": "سرًّا."
+      },
+      "citationIds": [
+        "cit.muslim.final_dua"
+      ],
+      "verification": {
+        "status": "source_verification_pending",
+        "preparedBy": "AI-assisted draft (Claude). Not a scholar. Not approved.",
+        "preparedAt": "2026-12-07",
+        "sourceCheckedBy": null,
+        "sourceCheckedAt": null,
+        "reviewer": null,
+        "reviewerQualification": null,
+        "approvedBy": [],
+        "approvalDate": null,
+        "translationReview": {
+          "so": "pending",
+          "en": "pending",
+          "ar": "pending"
+        },
+        "notes": null
+      }
+    },
+    {
+      "id": "recitation.qunut",
+      "type": "recitation",
+      "category": "dua",
+      "variantGroup": null,
+      "title": {
+        "so": "Ducada qunuudka",
+        "en": "Qunut supplication",
+        "ar": "دعاء القنوت"
+      },
+      "arabic": {
+        "text": "اللَّهُمَّ اهْدِنِي فِيمَنْ هَدَيْتَ، وَعَافِنِي فِيمَنْ عَافَيْتَ، وَتَوَلَّنِي فِيمَنْ تَوَلَّيْتَ، وَبَارِكْ لِي فِيمَا أَعْطَيْتَ، وَقِنِي شَرَّ مَا قَضَيْتَ، فَإِنَّكَ تَقْضِي وَلَا يُقْضَى عَلَيْكَ، وَإِنَّهُ لَا يَذِلُّ مَنْ وَالَيْتَ، تَبَارَكْتَ رَبَّنَا وَتَعَالَيْتَ",
+        "isQuran": false,
+        "scope": "Singular form for one praying alone. An imam uses the plural form (اهدنا ...)."
+      },
+      "translation": {
+        "so": "Allow, i hanuuni kuwa aad hanuunisay dhexdooda, i caafi kuwa aad caafisay dhexdooda, i gacan-qabo kuwa aad gacan-qabatay dhexdooda, iigu barakee waxaad i siisay, iga dhowr sharka waxaad qaddartay; adigaa xukuma laguumana xukumo. Ma dullowdo qofkaad wali u noqoto. Waad barakowday Rabbigayagow, waadna sarraysay.",
+        "en": "O Allah, guide me among those You have guided, grant me well-being among those You have granted well-being, take me into Your care among those You have taken into Your care, bless me in what You have given, and protect me from the evil of what You have decreed. You decree and none decrees over You. Whoever You befriend is never humiliated. Blessed are You, our Lord, and Exalted.",
+        "kind": "meaning",
+        "needsHumanReview": true
+      },
+      "usage": {
+        "so": "Sunno (bacd): Subaxda rakcadda labaad, i'tidaalka kadib marka rukuuca laga soo kaco.",
+        "en": "Sunnah (ba'd): Fajr, second rak'ah, in i'tidal after rising from ruku.",
+        "ar": "سنة (بعض) في اعتدال الركعة الثانية من الصبح."
+      },
+      "recitedAloud": {
+        "so": "Imaamku kor buu u akhriyaa; kuwa ka dambeeya «aamiin» bay dhahaan.",
+        "en": "The imam recites it aloud; those behind him say «amin».",
+        "ar": "يجهر به الإمام ويؤمّن المأموم."
+      },
+      "citationIds": [
+        "cit.abu_dawud.qunut_text",
+        "cit.tirmidhi.qunut_text",
+        "cit.majmu.sifat_salah",
+        "cit.umm.salah"
+      ],
+      "openQuestions": [
+        "The addition «وَلَا يَعِزُّ مَنْ عَادَيْتَ» is reported in other collections (e.g. al-Bayhaqi) and is not included here. Scholar to decide.",
+        "The narration is about witr; the Shafi'i use in Fajr rests on other narrations (e.g. Anas). Scholar to document the evidence and its grading."
+      ],
+      "verification": {
+        "status": "source_verification_pending",
+        "preparedBy": "AI-assisted draft (Claude). Not a scholar. Not approved.",
+        "preparedAt": "2026-12-07",
+        "sourceCheckedBy": null,
+        "sourceCheckedAt": null,
+        "reviewer": null,
+        "reviewerQualification": null,
+        "approvedBy": [],
+        "approvalDate": null,
+        "translationReview": {
+          "so": "pending",
+          "en": "pending",
+          "ar": "pending"
+        },
+        "notes": null
+      }
+    },
+    {
+      "id": "recitation.qunut_salawat",
+      "type": "recitation",
+      "category": "salawat",
+      "variantGroup": null,
+      "title": {
+        "so": "Salliga dhammaadka qunuudka",
+        "en": "Salawat at the end of qunut",
+        "ar": "الصلاة على النبي ﷺ آخر القنوت"
+      },
+      "arabic": {
+        "text": "وَصَلَّى اللَّهُ عَلَى سَيِّدِنَا مُحَمَّدٍ وَعَلَى آلِهِ وَصَحْبِهِ وَسَلَّمَ",
+        "isQuran": false,
+        "scope": "Practice stated by Shafi'i jurists, not part of the narrated qunut text."
+      },
+      "translation": {
+        "so": "Allaah ha ku salliyo sayidkeenna Muxammad, ehelkiisa iyo asxaabtiisa, nabadgelyona ha siiyo.",
+        "en": "May Allah send prayers and peace upon our master Muhammad, his family and his companions.",
+        "kind": "meaning",
+        "needsHumanReview": true
+      },
+      "usage": {
+        "so": "Sunno (bacd) sida fuqahada Shaaficiga.",
+        "en": "Sunnah (ba'd) according to Shafi'i jurists.",
+        "ar": "سنة (بعض) عند الشافعية."
+      },
+      "recitedAloud": null,
+      "citationIds": [
+        "cit.safina.sahw",
+        "cit.mughni.sifat_salah"
+      ],
+      "openQuestions": [
+        "Scholar to confirm the wording taught and its status as a ba'd."
+      ],
+      "verification": {
+        "status": "source_verification_pending",
+        "preparedBy": "AI-assisted draft (Claude). Not a scholar. Not approved.",
+        "preparedAt": "2026-12-07",
+        "sourceCheckedBy": null,
+        "sourceCheckedAt": null,
+        "reviewer": null,
+        "reviewerQualification": null,
+        "approvedBy": [],
+        "approvalDate": null,
+        "translationReview": {
+          "so": "pending",
+          "en": "pending",
+          "ar": "pending"
+        },
+        "notes": null
+      }
+    },
+    {
+      "id": "recitation.taslim_minimum",
+      "type": "recitation",
+      "category": "dhikr",
+      "variantGroup": "taslim",
+      "title": {
+        "so": "Ugu yaraan salaanta",
+        "en": "Minimum taslim",
+        "ar": "أقل السلام"
+      },
+      "arabic": {
+        "text": "السَّلَامُ عَلَيْكُمْ",
+        "isQuran": false
+      },
+      "translation": {
+        "so": "Nabadgelyo korkiinna ha ahaato.",
+        "en": "Peace be upon you.",
+        "kind": "meaning",
+        "needsHumanReview": true
+      },
+      "usage": {
+        "so": "Salaanta koowaad waa rukun; tani waa inta ugu yar ee ku filan.",
+        "en": "The first taslim is a pillar; this is the least that suffices.",
+        "ar": "التسليمة الأولى ركن، وهذا أقل ما يجزئ."
+      },
+      "recitedAloud": null,
+      "citationIds": [
+        "cit.minhaj.sifat_salah"
+      ],
+      "verification": {
+        "status": "source_verification_pending",
+        "preparedBy": "AI-assisted draft (Claude). Not a scholar. Not approved.",
+        "preparedAt": "2026-12-07",
+        "sourceCheckedBy": null,
+        "sourceCheckedAt": null,
+        "reviewer": null,
+        "reviewerQualification": null,
+        "approvedBy": [],
+        "approvalDate": null,
+        "translationReview": {
+          "so": "pending",
+          "en": "pending",
+          "ar": "pending"
+        },
+        "notes": null
+      }
+    },
+    {
+      "id": "recitation.taslim",
+      "type": "recitation",
+      "category": "dhikr",
+      "variantGroup": "taslim",
+      "title": {
+        "so": "Salaanta dhammaystiran",
+        "en": "Complete taslim",
+        "ar": "السلام الأكمل"
+      },
+      "arabic": {
+        "text": "السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ",
+        "isQuran": false
+      },
+      "translation": {
+        "so": "Nabadgelyo iyo naxariista Allaah korkiinna ha ahaato.",
+        "en": "Peace and the mercy of Allah be upon you.",
+        "kind": "meaning",
+        "needsHumanReview": true
+      },
+      "usage": {
+        "so": "Midig ka dibna bidix. Salaanta labaad waa sunno.",
+        "en": "To the right, then to the left. The second taslim is sunnah.",
+        "ar": "يمينًا ثم شمالًا، والثانية سنة."
+      },
+      "recitedAloud": {
+        "so": "Imaamku kor buu u yiraahdaa.",
+        "en": "The imam says it aloud.",
+        "ar": "يجهر به الإمام."
+      },
+      "citationIds": [
+        "cit.muslim.taslim_two_sides",
+        "cit.minhaj.sifat_salah"
+      ],
+      "verification": {
+        "status": "source_verification_pending",
+        "preparedBy": "AI-assisted draft (Claude). Not a scholar. Not approved.",
+        "preparedAt": "2026-12-07",
+        "sourceCheckedBy": null,
+        "sourceCheckedAt": null,
+        "reviewer": null,
+        "reviewerQualification": null,
+        "approvedBy": [],
+        "approvalDate": null,
+        "translationReview": {
+          "so": "pending",
+          "en": "pending",
+          "ar": "pending"
+        },
+        "notes": null
+      }
+    },
+    {
+      "id": "recitation.wudu_dua_shahada",
+      "type": "recitation",
+      "category": "dua",
+      "variantGroup": "wudu_dua",
+      "title": {
+        "so": "Shahaadada weysada kadib",
+        "en": "Shahadah after wudu",
+        "ar": "الشهادتان بعد الوضوء"
+      },
+      "arabic": {
+        "text": "أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ",
+        "isQuran": false
+      },
+      "translation": {
+        "so": "Waxaan qirayaa inaan ilaah xaq ah jirin Allaah mooyee, Isagoo kali ah oo aan shariig lahayn, waxaanan qirayaa in Muxammad yahay addoonkiisa iyo rasuulkiisa.",
+        "en": "I bear witness that there is no god but Allah alone, without partner, and I bear witness that Muhammad is His servant and Messenger.",
+        "kind": "meaning",
+        "needsHumanReview": true
+      },
+      "usage": {
+        "so": "Sunno weysada kadib.",
+        "en": "Sunnah after completing wudu.",
+        "ar": "سنة بعد الفراغ من الوضوء."
+      },
+      "recitedAloud": null,
+      "citationIds": [
+        "cit.muslim.dua_after_wudu"
+      ],
+      "verification": {
+        "status": "source_verification_pending",
+        "preparedBy": "AI-assisted draft (Claude). Not a scholar. Not approved.",
+        "preparedAt": "2026-12-07",
+        "sourceCheckedBy": null,
+        "sourceCheckedAt": null,
+        "reviewer": null,
+        "reviewerQualification": null,
+        "approvedBy": [],
+        "approvalDate": null,
+        "translationReview": {
+          "so": "pending",
+          "en": "pending",
+          "ar": "pending"
+        },
+        "notes": null
+      }
+    },
+    {
+      "id": "recitation.wudu_dua_tawwabin",
+      "type": "recitation",
+      "category": "dua",
+      "variantGroup": "wudu_dua",
+      "title": {
+        "so": "Kordhinta riwaayadda Tirmidi",
+        "en": "Addition in al-Tirmidhi's narration",
+        "ar": "زيادة رواية الترمذي"
+      },
+      "arabic": {
+        "text": "اللَّهُمَّ اجْعَلْنِي مِنَ التَّوَّابِينَ، وَاجْعَلْنِي مِنَ الْمُتَطَهِّرِينَ",
+        "isQuran": false,
+        "scope": "Stored separately from the Muslim narration; not merged."
+      },
+      "translation": {
+        "so": "Allow, iga dhig kuwa toobad keena, iguna dar kuwa isdaahira.",
+        "en": "O Allah, make me among those who repent and make me among those who purify themselves.",
+        "kind": "meaning",
+        "needsHumanReview": true
+      },
+      "usage": {
+        "so": "Riwaayadda Tirmidi ayay ku jirtaa; darajadeeda waxaa go'aamin doona culimada.",
+        "en": "Found in al-Tirmidhi's narration; its grading is to be decided by scholars.",
+        "ar": "وردت في رواية الترمذي، ويُحكم على درجتها بعد المراجعة."
+      },
+      "recitedAloud": null,
+      "citationIds": [
+        "cit.tirmidhi.dua_after_wudu"
+      ],
+      "verification": {
+        "status": "source_verification_pending",
+        "preparedBy": "AI-assisted draft (Claude). Not a scholar. Not approved.",
+        "preparedAt": "2026-12-07",
+        "sourceCheckedBy": null,
+        "sourceCheckedAt": null,
+        "reviewer": null,
+        "reviewerQualification": null,
+        "approvedBy": [],
+        "approvalDate": null,
+        "translationReview": {
+          "so": "pending",
+          "en": "pending",
+          "ar": "pending"
+        },
+        "notes": null
+      }
+    }
+  ]
+}

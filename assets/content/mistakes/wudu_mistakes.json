@@ -1,0 +1,838 @@
+{
+  "schemaVersion": 1,
+  "file": "mistakes/wudu_mistakes",
+  "note": "Sujud al-sahw never applies to wudu itself. Where a wudu mistake makes the wudu invalid, any prayer performed with it must be repeated.",
+  "records": [
+    {
+      "id": "wudu.mistake.elbows_missed",
+      "type": "mistake",
+      "moduleId": "wudu.module",
+      "title": {
+        "so": "Xusulka oo aan la dhaqin",
+        "en": "Not washing the elbows",
+        "ar": "عدم غسل المرفقين"
+      },
+      "description": {
+        "so": "Qofku wuxuu dhaqaa gacanta ilaa xusulka hoostiisa, xusulkana biyo ma gaaraan.",
+        "en": "Washing the arm up to just below the elbow, so water does not reach the elbow.",
+        "ar": "غسل اليد إلى ما دون المرفق فلا يصل الماء إليه."
+      },
+      "correctMethod": {
+        "so": "Dhaq faraha ilaa xusulka oo xusulka ku jiro.",
+        "en": "Wash from the fingers up to and including the elbow.",
+        "ar": "الغسل من الأصابع إلى المرفق مع إدخاله."
+      },
+      "incorrectMethod": {
+        "so": "In la joojiyo xusulka hoostiisa.",
+        "en": "Stopping below the elbow.",
+        "ar": "التوقف دون المرفق."
+      },
+      "consequence": {
+        "so": "Faral ayaa dhiman; weysadu ma ansaxdo.",
+        "en": "An obligatory part is missing; the wudu is not valid.",
+        "ar": "نقص فرض فلا يصح الوضوء."
+      },
+      "correction": {
+        "so": "Haddii aad xusuusato adigoo weli weysada ku jira ama waqti gaaban kadib: dhaq xusulka, kadibna madaxa iyo lugaha dib u samee (tartiibta awgeed). Haddii salaad lagu tukaday: weysada dib u samee, salaaddana dib u tuko.",
+        "en": "If remembered during wudu or shortly after: wash the elbow, then redo the head and feet (because of the sequence). If a prayer was performed: redo the wudu and repeat the prayer.",
+        "ar": "إن تذكر أثناء الوضوء أو بعده بقليل غسل المرفق ثم أعاد مسح الرأس وغسل الرجلين للترتيب، وإن صلى أعاد الوضوء والصلاة."
+      },
+      "remainsValid": "no",
+      "repetitionRequired": {
+        "value": "yes",
+        "note": {
+          "so": "Weysada (laga bilaabo xusulka) iyo salaad kasta oo lagu tukaday.",
+          "en": "The wudu (from the elbow onward) and any prayer performed with it.",
+          "ar": "الوضوء من المرفق فما بعده، وكل صلاة صُليت به."
+        }
+      },
+      "sujudSahw": "not_applicable",
+      "intentionality": {
+        "so": "Ula kac, illoobid ama jahli: dhammaan weysadu ma ansaxdo, sababtoo ah faral ayaa dhiman. Jahligu wuxuu ka saaraa dembiga, ma soo celiyo faralka.",
+        "en": "Intentional, forgetful or ignorant: in all cases the wudu is invalid because an obligation is missing. Ignorance removes sin, not the missing obligation.",
+        "ar": "عمدًا أو سهوًا أو جهلًا لا يصح الوضوء لفوات الفرض، والجهل يرفع الإثم لا الفرض."
+      },
+      "verdict": "invalidating",
+      "classification": "mubtil",
+      "madhhabPosition": "mutamad",
+      "illustrationSpecIds": [
+        "ill.wudu.elbows.correct",
+        "ill.wudu.elbows.incorrect"
+      ],
+      "citationIds": [
+        "cit.quran.5_6",
+        "cit.minhaj.wudu"
+      ],
+      "verification": {
+        "status": "source_verification_pending",
+        "preparedBy": "AI-assisted draft (Claude). Not a scholar. Not approved.",
+        "preparedAt": "2026-12-07",
+        "sourceCheckedBy": null,
+        "sourceCheckedAt": null,
+        "reviewer": null,
+        "reviewerQualification": null,
+        "approvedBy": [],
+        "approvalDate": null,
+        "translationReview": {
+          "so": "pending",
+          "en": "pending",
+          "ar": "pending"
+        },
+        "notes": null
+      }
+    },
+    {
+      "id": "wudu.mistake.heels_dry",
+      "type": "mistake",
+      "moduleId": "wudu.module",
+      "title": {
+        "so": "Cidhibta oo qallalan",
+        "en": "Leaving the heels dry",
+        "ar": "ترك العقب جافًا"
+      },
+      "description": {
+        "so": "Lugaha oo si degdeg ah loo dhaqo, cidhibta ama faraha dhexdooda biyo ma gaaraan.",
+        "en": "Washing the feet hastily so water does not reach the heels or between the toes.",
+        "ar": "غسل الرجلين على عجل فلا يصل الماء إلى العقب أو ما بين الأصابع."
+      },
+      "correctMethod": {
+        "so": "Gacanta ku mari cidhibta iyo canqowga, faraha dhexdooda gali.",
+        "en": "Pass the hand over the heel and ankle and between the toes.",
+        "ar": "إمرار اليد على العقب والكعب وتخليل الأصابع."
+      },
+      "incorrectMethod": {
+        "so": "Biyo lugta dusheeda laga shubo oo keliya.",
+        "en": "Only pouring water over the top of the foot.",
+        "ar": "صب الماء على ظهر القدم فقط."
+      },
+      "consequence": {
+        "so": "Haddii meel lugta ka mid ah qallalan tahay, weysadu ma ansaxdo. Nabiga ﷺ wuxuu ka digay cidhibaha aan la dhaqin.",
+        "en": "If any part of the foot stays dry, wudu is invalid. The Prophet ﷺ warned about unwashed heels.",
+        "ar": "إن بقي جزء من الرجل لم يصح الوضوء، وقد حذّر النبي ﷺ من الأعقاب."
+      },
+      "correction": {
+        "so": "Dhaq meesha qallalan. Haddii salaad lagu tukaday, weysada iyo salaadda dib u samee.",
+        "en": "Wash the dry spot. If a prayer was performed, redo the wudu and the prayer.",
+        "ar": "يغسل الموضع الجاف، وإن صلى أعاد الوضوء والصلاة."
+      },
+      "remainsValid": "no",
+      "repetitionRequired": {
+        "value": "yes",
+        "note": {
+          "so": "Salaad kasta oo lagu tukaday weysadaas.",
+          "en": "Any prayer performed with that wudu.",
+          "ar": "كل صلاة صُليت بذلك الوضوء."
+        }
+      },
+      "sujudSahw": "not_applicable",
+      "intentionality": {
+        "so": "Xaalad kasta: weysadu ma ansaxdo.",
+        "en": "In every case: the wudu is not valid.",
+        "ar": "في كل الأحوال لا يصح الوضوء."
+      },
+      "verdict": "invalidating",
+      "classification": "mubtil",
+      "madhhabPosition": "mutamad",
+      "illustrationSpecIds": [
+        "ill.wudu.heels.correct",
+        "ill.wudu.heels.incorrect"
+      ],
+      "citationIds": [
+        "cit.bukhari.heels",
+        "cit.muslim.heels",
+        "cit.minhaj.wudu"
+      ],
+      "verification": {
+        "status": "source_verification_pending",
+        "preparedBy": "AI-assisted draft (Claude). Not a scholar. Not approved.",
+        "preparedAt": "2026-12-07",
+        "sourceCheckedBy": null,
+        "sourceCheckedAt": null,
+        "reviewer": null,
+        "reviewerQualification": null,
+        "approvedBy": [],
+        "approvalDate": null,
+        "translationReview": {
+          "so": "pending",
+          "en": "pending",
+          "ar": "pending"
+        },
+        "notes": null
+      }
+    },
+    {
+      "id": "wudu.mistake.barrier",
+      "type": "mistake",
+      "moduleId": "wudu.module",
+      "title": {
+        "so": "Wax biyaha celiya oo xubinta saaran",
+        "en": "A barrier on the limb",
+        "ar": "وجود حائل على العضو"
+      },
+      "description": {
+        "so": "Rinji, xabag, ciddiyo-rinji ama wax adag oo maqaarka ku dhegan, biyahana ka celiya inay maqaarka gaaraan. Xinnada midabkeeda oo keliya (aan jir lahayn) ma aha celiye.",
+        "en": "Paint, glue, nail polish or anything stuck to the skin that stops water reaching it. The mere colour of henna (without a layer) is not a barrier.",
+        "ar": "طلاء أو صمغ أو طلاء أظفار يمنع وصول الماء، أما لون الحناء بلا جرم فليس حائلًا."
+      },
+      "correctMethod": {
+        "so": "Ka saar celiyaha ka hor weysada.",
+        "en": "Remove the barrier before wudu.",
+        "ar": "إزالة الحائل قبل الوضوء."
+      },
+      "incorrectMethod": {
+        "so": "Weyso lagu sameeyo iyadoo celiyuhu saaran yahay.",
+        "en": "Making wudu with the barrier still on.",
+        "ar": "الوضوء مع بقاء الحائل."
+      },
+      "consequence": {
+        "so": "Haddii celiyuhu ku jiro xubin waajib ah, weysadu ma ansaxdo.",
+        "en": "If the barrier is on an obligatory limb, wudu is invalid.",
+        "ar": "إن كان على عضو مفروض لم يصح الوضوء."
+      },
+      "correction": {
+        "so": "Ka saar, dhaq meesha iyo xubnaha ka dambeeya, salaaddii lagu tukadayna dib u tuko.",
+        "en": "Remove it, wash the spot and the following limbs, and repeat any prayer performed.",
+        "ar": "يزيله ويغسل الموضع وما بعده ويعيد الصلاة."
+      },
+      "remainsValid": "no",
+      "repetitionRequired": {
+        "value": "yes",
+        "note": {
+          "so": "Weysada iyo salaadda.",
+          "en": "The wudu and the prayer.",
+          "ar": "الوضوء والصلاة."
+        }
+      },
+      "sujudSahw": "not_applicable",
+      "intentionality": {
+        "so": "Haddii qofku aanu ogeyn in celiye jiro, salaaddu weli dib ayaa loo tukanayaa marka la ogaado. Dhaawac ama jabiir (faashad) wuxuu leeyahay xukun gaar ah oo culimada la weydiinayo.",
+        "en": "If the person did not know there was a barrier, the prayer is still repeated once discovered. Wounds and splints (jabirah) have special rulings to ask scholars about.",
+        "ar": "إن لم يعلم بالحائل أعاد إذا علم، وللجبيرة والجرح أحكام خاصة."
+      },
+      "verdict": "invalidating",
+      "classification": "mubtil",
+      "madhhabPosition": "mutamad",
+      "illustrationSpecIds": [
+        "ill.wudu.barrier.incorrect"
+      ],
+      "citationIds": [
+        "cit.safina.wudu_conditions",
+        "cit.minhaj.wudu"
+      ],
+      "openQuestions": [
+        "Scholar to confirm the henna example and whether to add a short note on jabirah (splints/bandages) or leave it to a separate topic."
+      ],
+      "verification": {
+        "status": "source_verification_pending",
+        "preparedBy": "AI-assisted draft (Claude). Not a scholar. Not approved.",
+        "preparedAt": "2026-12-07",
+        "sourceCheckedBy": null,
+        "sourceCheckedAt": null,
+        "reviewer": null,
+        "reviewerQualification": null,
+        "approvedBy": [],
+        "approvalDate": null,
+        "translationReview": {
+          "so": "pending",
+          "en": "pending",
+          "ar": "pending"
+        },
+        "notes": null
+      }
+    },
+    {
+      "id": "wudu.mistake.order_changed",
+      "type": "mistake",
+      "moduleId": "wudu.module",
+      "title": {
+        "so": "Tartiibka oo la jebiyo",
+        "en": "Breaking the required sequence",
+        "ar": "الإخلال بالترتيب"
+      },
+      "description": {
+        "so": "Tusaale: madaxa la marsado ka hor gacmaha, ama lugaha la dhaqo ka hor madaxa.",
+        "en": "E.g. wiping the head before the arms, or washing the feet before wiping the head.",
+        "ar": "كمسح الرأس قبل غسل اليدين أو غسل الرجلين قبل مسح الرأس."
+      },
+      "correctMethod": {
+        "so": "Wejiga, gacmaha, madaxa, lugaha.",
+        "en": "Face, arms, head, feet.",
+        "ar": "الوجه ثم اليدان ثم الرأس ثم الرجلان."
+      },
+      "incorrectMethod": {
+        "so": "Faraa'idka oo aan isu xigxigin.",
+        "en": "Obligatory acts out of order.",
+        "ar": "الفروض غير مرتبة."
+      },
+      "consequence": {
+        "so": "Xubinta meesheeda laga hormariyay lama xisaabiyo.",
+        "en": "The limb done out of place does not count.",
+        "ar": "لا يُحسب العضو المقدَّم في غير موضعه."
+      },
+      "correction": {
+        "so": "Ku noqo xubintii la dhaafay, kadibna inta ka dambeysa si sax ah u samee. Salaad lagu tukaday weysadaas (iyadoo tartiibtu jaban tahay) dib ayaa loo tukanayaa.",
+        "en": "Return to the skipped limb and redo what follows correctly. A prayer performed with that wudu is repeated.",
+        "ar": "يعود إلى المتروك ثم يأتي بما بعده مرتبًا، ويعيد ما صلى بذلك الوضوء."
+      },
+      "remainsValid": "no",
+      "repetitionRequired": {
+        "value": "yes",
+        "note": {
+          "so": "Qaybta laga bilaabo meesha tartiibtu ka jabtay, iyo salaadda.",
+          "en": "From the point where the order broke, and the prayer.",
+          "ar": "من موضع الخلل، والصلاة."
+        }
+      },
+      "sujudSahw": "not_applicable",
+      "intentionality": {
+        "so": "Ula kac iyo illoobid labaduba: tartiibtu waa faral, xisaab kuma jiro xubinta la hormariyay.",
+        "en": "Intentional or forgetful: sequence is obligatory, so the misplaced limb does not count.",
+        "ar": "عمدًا أو سهوًا: الترتيب فرض فلا يعتد بالمقدَّم."
+      },
+      "verdict": "invalidating",
+      "classification": "mubtil",
+      "madhhabPosition": "mutamad",
+      "illustrationSpecIds": [],
+      "citationIds": [
+        "cit.safina.wudu_fard",
+        "cit.minhaj.wudu"
+      ],
+      "verification": {
+        "status": "source_verification_pending",
+        "preparedBy": "AI-assisted draft (Claude). Not a scholar. Not approved.",
+        "preparedAt": "2026-12-07",
+        "sourceCheckedBy": null,
+        "sourceCheckedAt": null,
+        "reviewer": null,
+        "reviewerQualification": null,
+        "approvedBy": [],
+        "approvalDate": null,
+        "translationReview": {
+          "so": "pending",
+          "en": "pending",
+          "ar": "pending"
+        },
+        "notes": null
+      }
+    },
+    {
+      "id": "wudu.mistake.head_not_wiped",
+      "type": "mistake",
+      "moduleId": "wudu.module",
+      "title": {
+        "so": "Madaxa oo aan la marsan (cimaamad/koofiyad oo keliya)",
+        "en": "Not wiping the head itself (only a cap or turban)",
+        "ar": "عدم مسح شيء من الرأس (الاقتصار على العمامة)"
+      },
+      "description": {
+        "so": "Qofku wuxuu marsadaa koofiyadda ama cimaamadda oo keliya, madaxa iyo timaha midna biyo ma gaaraan.",
+        "en": "Wiping only the cap or turban so neither the scalp nor the hair is wiped.",
+        "ar": "مسح العمامة أو القلنسوة وحدها دون شيء من الرأس."
+      },
+      "correctMethod": {
+        "so": "Marso ugu yaraan qayb madaxa ah (timo ama maqaar). Haddii cimaamad jirto, qayb madaxa ah marso, kadibna cimaamadda ku dhammaystir (sunno).",
+        "en": "Wipe at least part of the head (hair or skin). With a turban, wipe part of the head and then complete over the turban (sunnah).",
+        "ar": "مسح بعض الرأس، ومع العمامة يمسح بعض الرأس ثم يكمل عليها (سنة)."
+      },
+      "incorrectMethod": {
+        "so": "Cimaamadda oo keliya.",
+        "en": "The turban alone.",
+        "ar": "العمامة وحدها."
+      },
+      "consequence": {
+        "so": "Faral ayaa dhiman; weysadu ma ansaxdo.",
+        "en": "An obligation is missing; wudu is invalid.",
+        "ar": "فات فرض فلا يصح."
+      },
+      "correction": {
+        "so": "Marso qayb madaxa ah, kadib lugaha dib u dhaq; salaaddii dib u tuko.",
+        "en": "Wipe part of the head, then rewash the feet; repeat any prayer performed.",
+        "ar": "يمسح بعض الرأس ثم يعيد غسل الرجلين ويعيد الصلاة."
+      },
+      "remainsValid": "no",
+      "repetitionRequired": {
+        "value": "yes",
+        "note": {
+          "so": "Madaxa, lugaha iyo salaadda.",
+          "en": "Head, feet and the prayer.",
+          "ar": "الرأس والرجلان والصلاة."
+        }
+      },
+      "sujudSahw": "not_applicable",
+      "intentionality": {
+        "so": "Xaalad kasta: ma ansaxdo.",
+        "en": "In every case: invalid.",
+        "ar": "في كل الأحوال لا يصح."
+      },
+      "verdict": "invalidating",
+      "classification": "mubtil",
+      "madhhabPosition": "mutamad",
+      "illustrationSpecIds": [
+        "ill.wudu.head.correct",
+        "ill.wudu.head.incorrect"
+      ],
+      "citationIds": [
+        "cit.quran.5_6",
+        "cit.minhaj.wudu"
+      ],
+      "khilaf": [
+        {
+          "id": "wudu.mistake.head_not_wiped.khilaf.1",
+          "scope": "between_madhahib",
+          "summary": {
+            "so": "Madhabka Xanbaliga wuxuu oggol yahay marsashada cimaamadda shuruud gaar ah. App-kan wuxuu raacayaa madhabka Shaaficiga.",
+            "en": "The Hanbali school permits wiping over the turban under conditions. This app follows the Shafi'i school.",
+            "ar": "يجيز الحنابلة المسح على العمامة بشروط، والتطبيق على مذهب الشافعية."
+          }
+        }
+      ],
+      "verification": {
+        "status": "source_verification_pending",
+        "preparedBy": "AI-assisted draft (Claude). Not a scholar. Not approved.",
+        "preparedAt": "2026-12-07",
+        "sourceCheckedBy": null,
+        "sourceCheckedAt": null,
+        "reviewer": null,
+        "reviewerQualification": null,
+        "approvedBy": [],
+        "approvalDate": null,
+        "translationReview": {
+          "so": "pending",
+          "en": "pending",
+          "ar": "pending"
+        },
+        "notes": null
+      }
+    },
+    {
+      "id": "wudu.mistake.face_incomplete",
+      "type": "mistake",
+      "moduleId": "wudu.module",
+      "title": {
+        "so": "Wejiga oo aan si buuxda loo dhaqin",
+        "en": "Not washing the whole face",
+        "ar": "عدم استيعاب الوجه"
+      },
+      "description": {
+        "so": "Biyo laga tago xuduudda timaha, garka hoostiisa, ama dhegaha agtooda.",
+        "en": "Missing the hairline, under the chin or the area near the ears.",
+        "ar": "ترك منابت الشعر أو ما تحت الذقن أو ما يلي الأذنين."
+      },
+      "correctMethod": {
+        "so": "Timaha meesha ay caadi ka bilaabmaan ilaa garka hoostiisa, dheg ilaa dheg.",
+        "en": "From the usual hairline to under the chin, ear to ear.",
+        "ar": "من منابت الشعر إلى أسفل الذقن ومن الأذن إلى الأذن."
+      },
+      "incorrectMethod": {
+        "so": "Biyo badhtamaha wejiga oo keliya.",
+        "en": "Water only on the middle of the face.",
+        "ar": "الماء على وسط الوجه فقط."
+      },
+      "consequence": {
+        "so": "Weysadu ma ansaxdo ilaa meesha qallalan la dhaqo.",
+        "en": "Wudu is invalid until the dry area is washed.",
+        "ar": "لا يصح حتى يغسل الموضع."
+      },
+      "correction": {
+        "so": "Dhaq meesha, kadibna gacmaha, madaxa iyo lugaha dib u samee; salaaddii dib u tuko.",
+        "en": "Wash the spot, then redo the arms, head and feet; repeat any prayer performed.",
+        "ar": "يغسل الموضع ثم يعيد ما بعده ويعيد الصلاة."
+      },
+      "remainsValid": "no",
+      "repetitionRequired": {
+        "value": "yes",
+        "note": {
+          "so": "Wejiga iyo inta ka dambeysa, iyo salaadda.",
+          "en": "The face and what follows, and the prayer.",
+          "ar": "الوجه وما بعده والصلاة."
+        }
+      },
+      "sujudSahw": "not_applicable",
+      "intentionality": {
+        "so": "Xaalad kasta: ma ansaxdo.",
+        "en": "In every case: invalid.",
+        "ar": "في كل الأحوال لا يصح."
+      },
+      "verdict": "invalidating",
+      "classification": "mubtil",
+      "madhhabPosition": "mutamad",
+      "illustrationSpecIds": [
+        "ill.wudu.face.correct",
+        "ill.wudu.face.incorrect"
+      ],
+      "citationIds": [
+        "cit.quran.5_6",
+        "cit.minhaj.wudu"
+      ],
+      "verification": {
+        "status": "source_verification_pending",
+        "preparedBy": "AI-assisted draft (Claude). Not a scholar. Not approved.",
+        "preparedAt": "2026-12-07",
+        "sourceCheckedBy": null,
+        "sourceCheckedAt": null,
+        "reviewer": null,
+        "reviewerQualification": null,
+        "approvedBy": [],
+        "approvalDate": null,
+        "translationReview": {
+          "so": "pending",
+          "en": "pending",
+          "ar": "pending"
+        },
+        "notes": null
+      }
+    },
+    {
+      "id": "wudu.mistake.spoken_niyyah_required",
+      "type": "mistake",
+      "moduleId": "wudu.module",
+      "title": {
+        "so": "In la rumaysto in niyadda carrabka lagu dhawaaqo waajib tahay",
+        "en": "Believing the spoken intention is obligatory",
+        "ar": "اعتقاد وجوب التلفظ بالنية"
+      },
+      "description": {
+        "so": "Qaar waxay u malaynayaan in weysadu aysan ansaxayn haddii aan eray gaar ah la odhan.",
+        "en": "Some think wudu is invalid unless a specific phrase is spoken.",
+        "ar": "يظن بعضهم أن الوضوء لا يصح إلا بلفظ معين."
+      },
+      "correctMethod": {
+        "so": "Niyaddu waa qalbiga. Ku dhawaaqiddu waa sunno sida fuqahada Shaaficiga, ma aha waajib.",
+        "en": "Intention is in the heart. Saying it is recommended per Shafi'i jurists, not obligatory.",
+        "ar": "النية بالقلب، والتلفظ سنة عند الشافعية لا واجب."
+      },
+      "incorrectMethod": {
+        "so": "In niyad qalbiga ah la iska indhatiro, oo erayga oo keliya lagu tiirsado; ama in weysada dib loo celiyo sababtoo ah erayga lama odhan.",
+        "en": "Ignoring the heart and relying only on words, or repeating wudu because the words were not said.",
+        "ar": "الاعتماد على اللفظ دون القلب، أو إعادة الوضوء لترك اللفظ."
+      },
+      "consequence": {
+        "so": "Haddii qalbigu niyad leeyahay, weysadu way ansaxdaa xitaa eray la'aan. Haddii erayga la yiraahdo laakiin qalbigu aanu niyad lahayn, niyaddu ma jirto.",
+        "en": "If the heart intends, wudu is valid even without words. If words are said but the heart does not intend, there is no intention.",
+        "ar": "إن نوى بقلبه صح ولو لم يتلفظ، وإن تلفظ بلا قصد قلبي فلا نية."
+      },
+      "correction": {
+        "so": "Ku baro in niyaddu qalbiga tahay; ha ku celin weysada eray la'aan awgeed.",
+        "en": "Learn that intention is in the heart; do not repeat wudu merely for lack of words.",
+        "ar": "يُعلَّم أن النية بالقلب ولا يعيد الوضوء لترك اللفظ."
+      },
+      "remainsValid": "yes",
+      "repetitionRequired": {
+        "value": "no",
+        "note": null
+      },
+      "sujudSahw": "not_applicable",
+      "intentionality": null,
+      "verdict": "correctable",
+      "classification": "informational",
+      "madhhabPosition": "mutamad",
+      "illustrationSpecIds": [],
+      "citationIds": [
+        "cit.bukhari.niyyah",
+        "cit.mughni.wudu"
+      ],
+      "verification": {
+        "status": "source_verification_pending",
+        "preparedBy": "AI-assisted draft (Claude). Not a scholar. Not approved.",
+        "preparedAt": "2026-12-07",
+        "sourceCheckedBy": null,
+        "sourceCheckedAt": null,
+        "reviewer": null,
+        "reviewerQualification": null,
+        "approvedBy": [],
+        "approvalDate": null,
+        "translationReview": {
+          "so": "pending",
+          "en": "pending",
+          "ar": "pending"
+        },
+        "notes": null
+      }
+    },
+    {
+      "id": "wudu.mistake.more_than_three",
+      "type": "mistake",
+      "moduleId": "wudu.module",
+      "title": {
+        "so": "Ka badinta saddex jeer",
+        "en": "Washing more than three times",
+        "ar": "الزيادة على الثلاث"
+      },
+      "description": {
+        "so": "Xubin la dhaqo afar jeer ama ka badan, iyadoo hubaal la ogyahay in saddex la dhammeeyay.",
+        "en": "Washing a part four or more times when three are known to be complete.",
+        "ar": "غسل العضو أربعًا فأكثر مع تيقن تمام الثلاث."
+      },
+      "correctMethod": {
+        "so": "Saddex jeer ugu badnaan.",
+        "en": "Three times at most.",
+        "ar": "ثلاثًا فقط."
+      },
+      "incorrectMethod": {
+        "so": "Afar ama ka badan.",
+        "en": "Four or more.",
+        "ar": "أربعًا فأكثر."
+      },
+      "consequence": {
+        "so": "Makruuh; weysadu way ansaxdaa.",
+        "en": "Disliked; the wudu remains valid.",
+        "ar": "مكروه ويصح الوضوء."
+      },
+      "correction": {
+        "so": "Ku ekaw saddex. Haddii aad shaki ka qabto tirada, u qaado tirada yar.",
+        "en": "Keep to three. If unsure of the count, take the lower number.",
+        "ar": "يقتصر على الثلاث، وإن شك بنى على الأقل."
+      },
+      "remainsValid": "yes",
+      "repetitionRequired": {
+        "value": "no",
+        "note": null
+      },
+      "sujudSahw": "not_applicable",
+      "intentionality": null,
+      "verdict": "disliked_only",
+      "classification": "makruh",
+      "madhhabPosition": "mutamad",
+      "illustrationSpecIds": [],
+      "citationIds": [
+        "cit.abu_dawud.more_than_three",
+        "cit.minhaj.wudu"
+      ],
+      "verification": {
+        "status": "source_verification_pending",
+        "preparedBy": "AI-assisted draft (Claude). Not a scholar. Not approved.",
+        "preparedAt": "2026-12-07",
+        "sourceCheckedBy": null,
+        "sourceCheckedAt": null,
+        "reviewer": null,
+        "reviewerQualification": null,
+        "approvedBy": [],
+        "approvalDate": null,
+        "translationReview": {
+          "so": "pending",
+          "en": "pending",
+          "ar": "pending"
+        },
+        "notes": null
+      }
+    },
+    {
+      "id": "wudu.mistake.wasting_water",
+      "type": "mistake",
+      "moduleId": "wudu.module",
+      "title": {
+        "so": "Biyo khasaarid",
+        "en": "Wasting water",
+        "ar": "الإسراف في الماء"
+      },
+      "description": {
+        "so": "Tuubada oo furan inta weysada lagu jiro, ama biyo aad u badan oo loo isticmaalo.",
+        "en": "Leaving the tap running throughout or using far more water than needed.",
+        "ar": "ترك الصنبور مفتوحًا أو استعمال ماء كثير بلا حاجة."
+      },
+      "correctMethod": {
+        "so": "Biyo ku filan oo keliya isticmaal.",
+        "en": "Use only what is sufficient.",
+        "ar": "استعمال قدر الكفاية."
+      },
+      "incorrectMethod": {
+        "so": "Biyo badan oo aan loo baahnayn.",
+        "en": "Excess water.",
+        "ar": "ماء زائد عن الحاجة."
+      },
+      "consequence": {
+        "so": "Makruuh; weysadu way ansaxdaa.",
+        "en": "Disliked; the wudu remains valid.",
+        "ar": "مكروه ويصح الوضوء."
+      },
+      "correction": {
+        "so": "Biyaha yaree, xidh tuubada marka aanad isticmaalayn.",
+        "en": "Reduce water; close the tap when not in use.",
+        "ar": "تقليل الماء وإغلاق الصنبور عند عدم الحاجة."
+      },
+      "remainsValid": "yes",
+      "repetitionRequired": {
+        "value": "no",
+        "note": null
+      },
+      "sujudSahw": "not_applicable",
+      "intentionality": null,
+      "verdict": "disliked_only",
+      "classification": "makruh",
+      "madhhabPosition": "mutamad",
+      "illustrationSpecIds": [],
+      "citationIds": [
+        "cit.minhaj.wudu",
+        "cit.majmu.wudu"
+      ],
+      "openQuestions": [
+        "Hadith evidence on moderation in water (e.g. the Prophet's wudu with a mudd) not yet cited; reviewer to add."
+      ],
+      "verification": {
+        "status": "source_verification_pending",
+        "preparedBy": "AI-assisted draft (Claude). Not a scholar. Not approved.",
+        "preparedAt": "2026-12-07",
+        "sourceCheckedBy": null,
+        "sourceCheckedAt": null,
+        "reviewer": null,
+        "reviewerQualification": null,
+        "approvedBy": [],
+        "approvalDate": null,
+        "translationReview": {
+          "so": "pending",
+          "en": "pending",
+          "ar": "pending"
+        },
+        "notes": null
+      }
+    },
+    {
+      "id": "wudu.mistake.wiping_neck",
+      "type": "mistake",
+      "moduleId": "wudu.module",
+      "title": {
+        "so": "Marsashada qoorta oo loo haysto sunno adag",
+        "en": "Treating wiping the neck as an established sunnah",
+        "ar": "اعتقاد سنية مسح الرقبة"
+      },
+      "description": {
+        "so": "Qaar waxay marsadaan qoorta iyagoo u haysta qayb ka mid ah weysada.",
+        "en": "Some wipe the neck believing it is part of wudu.",
+        "ar": "يمسح بعضهم الرقبة معتقدًا أنه من الوضوء."
+      },
+      "correctMethod": {
+        "so": "Imaam Nawawi wuxuu sheegay inaan marsashada qoorta sunno ahayn. Weysadu way ansaxdaa labada xaaladoodba.",
+        "en": "Al-Nawawi stated that wiping the neck is not a sunnah. The wudu is valid either way.",
+        "ar": "ذكر النووي أن مسح الرقبة ليس بسنة، ويصح الوضوء على كل حال."
+      },
+      "incorrectMethod": {
+        "so": "In loo arko waajib ama sunno sugan.",
+        "en": "Considering it obligatory or an established sunnah.",
+        "ar": "اعتقاده فرضًا أو سنة ثابتة."
+      },
+      "consequence": {
+        "so": "Weysada saameyn kuma laha.",
+        "en": "No effect on the validity of wudu.",
+        "ar": "لا أثر له في صحة الوضوء."
+      },
+      "correction": {
+        "so": "Ha u arkin qayb weysada ka mid ah.",
+        "en": "Do not consider it part of wudu.",
+        "ar": "لا يُعدّ من الوضوء."
+      },
+      "remainsValid": "yes",
+      "repetitionRequired": {
+        "value": "no",
+        "note": null
+      },
+      "sujudSahw": "not_applicable",
+      "intentionality": null,
+      "verdict": "correctable",
+      "classification": "informational",
+      "madhhabPosition": "mutamad",
+      "illustrationSpecIds": [],
+      "citationIds": [
+        "cit.majmu.wudu"
+      ],
+      "khilaf": [
+        {
+          "id": "wudu.mistake.wiping_neck.khilaf.1",
+          "scope": "within_shafii",
+          "summary": {
+            "so": "Shaaficiyada qaar ayaa sunno u arkay; Nawawi wuu diiday.",
+            "en": "Some Shafi'is considered it sunnah; al-Nawawi rejected this.",
+            "ar": "استحبه بعض الشافعية، وأنكره النووي."
+          }
+        }
+      ],
+      "openQuestions": [
+        "Scholar to confirm whether to include this item at all, and al-Nawawi's exact wording in al-Majmu'."
+      ],
+      "verification": {
+        "status": "source_verification_pending",
+        "preparedBy": "AI-assisted draft (Claude). Not a scholar. Not approved.",
+        "preparedAt": "2026-12-07",
+        "sourceCheckedBy": null,
+        "sourceCheckedAt": null,
+        "reviewer": null,
+        "reviewerQualification": null,
+        "approvedBy": [],
+        "approvalDate": null,
+        "translationReview": {
+          "so": "pending",
+          "en": "pending",
+          "ar": "pending"
+        },
+        "notes": null
+      }
+    },
+    {
+      "id": "wudu.mistake.waswas",
+      "type": "mistake",
+      "moduleId": "wudu.module",
+      "title": {
+        "so": "Shaki badan (waswaas)",
+        "en": "Excessive doubt (waswasah)",
+        "ar": "الوسوسة"
+      },
+      "description": {
+        "so": "Weysada oo marar badan dib loogu celiyo shaki aan sabab lahayn awgeed.",
+        "en": "Repeating wudu many times because of baseless doubts.",
+        "ar": "تكرار الوضوء مرارًا بسبب الشكوك."
+      },
+      "correctMethod": {
+        "so": "Raac qaaciddada: hubaal shaki kuma baaba'do; shakiga weysada kadib ha raacin.",
+        "en": "Follow the rule: certainty is not removed by doubt; ignore doubts after finishing.",
+        "ar": "العمل بقاعدة اليقين لا يزول بالشك، وعدم الالتفات إلى الشك بعد الفراغ."
+      },
+      "incorrectMethod": {
+        "so": "Shaki kasta in loo jawaabo iyadoo weysada dib loo celiyo.",
+        "en": "Answering every doubt by repeating wudu.",
+        "ar": "إعادة الوضوء عند كل شك."
+      },
+      "consequence": {
+        "so": "Weysadu way ansaxdaa; waswaasku wuxuu keenaa dhib iyo biyo khasaarid.",
+        "en": "The wudu is valid; waswasah causes hardship and waste.",
+        "ar": "الوضوء صحيح، والوسوسة توقع في الحرج والإسراف."
+      },
+      "correction": {
+        "so": "Iska indho tir shakiga; haddii uu sii socdo, la tasho culimo.",
+        "en": "Ignore the doubt; if it persists, consult a scholar.",
+        "ar": "الإعراض عن الوسوسة ومراجعة أهل العلم."
+      },
+      "remainsValid": "yes",
+      "repetitionRequired": {
+        "value": "no",
+        "note": null
+      },
+      "sujudSahw": "not_applicable",
+      "intentionality": null,
+      "verdict": "correctable",
+      "classification": "informational",
+      "madhhabPosition": "mutamad",
+      "illustrationSpecIds": [],
+      "citationIds": [
+        "cit.bukhari.doubt_hadath",
+        "cit.muslim.doubt_hadath",
+        "cit.minhaj.ahdath"
+      ],
+      "verification": {
+        "status": "source_verification_pending",
+        "preparedBy": "AI-assisted draft (Claude). Not a scholar. Not approved.",
+        "preparedAt": "2026-12-07",
+        "sourceCheckedBy": null,
+        "sourceCheckedAt": null,
+        "reviewer": null,
+        "reviewerQualification": null,
+        "approvedBy": [],
+        "approvalDate": null,
+        "translationReview": {
+          "so": "pending",
+          "en": "pending",
+          "ar": "pending"
+        },
+        "notes": null
+      }
+    }
+  ]
+}
