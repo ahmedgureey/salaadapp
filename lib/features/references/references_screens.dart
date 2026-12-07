@@ -1,0 +1,141 @@
+import 'package:flutter/material.dart';
+import 'package:go_router/go_router.dart';
+
+import '../../app/not_found_screen.dart';
+import '../../app/router/routes.dart';
+import '../../core/dev/dev_content.dart';
+import '../../core/l10n/l10n_ext.dart';
+import '../../core/theme/app_tokens.dart';
+import '../../core/theme/classification.dart';
+import '../../core/widgets/app_scaffold.dart';
+import '../../core/widgets/badges.dart';
+import '../../core/widgets/cards.dart';
+import '../../core/widgets/responsive.dart';
+import '../../core/widgets/states.dart';
+import '../learning/learning_models.dart';
+
+/// R01: Islamic References (placeholder sources only in Phase 2).
+class ReferencesScreen extends StatefulWidget {
+  const ReferencesScreen({super.key});
+
+  @override
+  State<ReferencesScreen> createState() => _ReferencesScreenState();
+}
+
+class _ReferencesScreenState extends State<ReferencesScreen> {
+  String _query = '';
+
+  @override
+  Widget build(BuildContext context) {
+    final l = context.l10n;
+    final List<ReferenceData> all = DevContent.references(
+      l,
+      DevContent.referenceCount,
+    );
+    final String q = _query.trim().toLowerCase();
+    final List<ReferenceData> shown = q.isEmpty
+        ? all
+        : all
+              .where((ReferenceData r) => r.title.toLowerCase().contains(q))
+              .toList();
+    return AppScaffold(
+      title: l.referencesTitle,
+      body: PageListView(
+        children: <Widget>[
+          const DevContentBanner(),
+          TextField(
+            decoration: InputDecoration(
+              prefixIcon: const Icon(Icons.search),
+              hintText: l.referencesSearch,
+              border: const OutlineInputBorder(borderRadius: AppRadius.mdAll),
+            ),
+            onChanged: (String v) => setState(() => _query = v),
+          ),
+          const SizedBox(height: AppSpacing.md),
+          if (shown.isEmpty)
+            SizedBox(
+              height: 240,
+              child: EmptyState(
+                icon: Icons.search_off,
+                title: l.referencesEmpty,
+              ),
+            ),
+          for (int i = 0; i < shown.length; i++) ...<Widget>[
+            if (i > 0) const SizedBox(height: AppSpacing.sm),
+            NavCard(
+              icon: Icons.menu_book_outlined,
+              title: shown[i].title,
+              subtitle: l.pendingValue,
+              onTap: () => context.push(Routes.referenceDetail(shown[i].id)),
+            ),
+          ],
+        ],
+      ),
+    );
+  }
+}
+
+/// R01a / R02: reference details. Every field shows "Pending" until a
+/// reviewer enters the real citation (no fabricated references).
+class ReferenceDetailScreen extends StatelessWidget {
+  const ReferenceDetailScreen({super.key, required this.id});
+
+  final String id;
+
+  @override
+  Widget build(BuildContext context) {
+    final l = context.l10n;
+    final ReferenceData? ref = DevContent.referenceById(l, id);
+    if (ref == null) return const NotFoundScreen();
+    final TextTheme t = Theme.of(context).textTheme;
+    final ColorScheme s = Theme.of(context).colorScheme;
+    final List<(String, String)> fields = <(String, String)>[
+      (l.referenceFieldSource, l.pendingValue),
+      (l.referenceFieldAuthor, l.pendingValue),
+      (l.referenceFieldLocation, l.pendingValue),
+      (l.referenceFieldGrade, l.pendingValue),
+    ];
+    return AppScaffold(
+      title: l.referenceDetailTitle,
+      body: PageListView(
+        children: <Widget>[
+          const DevContentBanner(),
+          Text(ref.title, style: t.headlineSmall),
+          const SizedBox(height: AppSpacing.xs),
+          Text(ref.id, style: t.labelSmall),
+          const SizedBox(height: AppSpacing.lg),
+          SurfaceCard(
+            padding: EdgeInsets.zero,
+            child: Column(
+              children: <Widget>[
+                for (int i = 0; i < fields.length; i++) ...<Widget>[
+                  if (i > 0) const Divider(),
+                  ListTile(
+                    title: Text(fields[i].$1, style: t.labelLarge),
+                    subtitle: Text(fields[i].$2),
+                  ),
+                ],
+                const Divider(),
+                ListTile(
+                  title: Text(l.referenceFieldStatus, style: t.labelLarge),
+                  subtitle: const Padding(
+                    padding: EdgeInsets.only(top: AppSpacing.xs),
+                    child: Align(
+                      alignment: AlignmentDirectional.centerStart,
+                      child: ClassificationBadge(Classification.pending),
+                    ),
+                  ),
+                ),
+              ],
+            ),
+          ),
+          const SizedBox(height: AppSpacing.md),
+          Text(
+            l.devReferenceDetail,
+            style: t.bodyMedium?.copyWith(color: s.onSurfaceVariant),
+          ),
+        ],
+      ),
+    );
+  }
+}

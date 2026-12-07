@@ -1,0 +1,558 @@
+// ignore: unused_import
+import 'package:intl/intl.dart' as intl;
+
+import 'app_localizations.dart';
+
+// ignore_for_file: type=lint
+
+/// The translations for English (`en`).
+class AppLocalizationsEn extends AppLocalizations {
+  AppLocalizationsEn([String locale = 'en']) : super(locale);
+
+  @override
+  String get appTitle => 'Barosalaada';
+
+  @override
+  String get appTagline => 'Learn Wudu and Salah';
+
+  @override
+  String get madhhabLine => 'According to the Shafi\'i school';
+
+  @override
+  String get navHome => 'Home';
+
+  @override
+  String get navWudu => 'Wudu';
+
+  @override
+  String get navSalah => 'Salah';
+
+  @override
+  String get navTimes => 'Times';
+
+  @override
+  String get languageTitle => 'Choose your language';
+
+  @override
+  String get languageSubtitle => 'You can change this later in Settings.';
+
+  @override
+  String get continueButton => 'Continue';
+
+  @override
+  String get homeGreeting => 'Assalamu alaykum';
+
+  @override
+  String get homeSubtitle => 'What would you like to learn today?';
+
+  @override
+  String get homeLearnWudu => 'Learn Wudu';
+
+  @override
+  String get homeLearnWuduDesc => 'Step by step';
+
+  @override
+  String get homeLearnSalah => 'Learn Salah';
+
+  @override
+  String get homeLearnSalahDesc => 'The five prayers';
+
+  @override
+  String get homePrayerTimes => 'Prayer Times';
+
+  @override
+  String get homePrayerTimesDesc => 'The natural signs';
+
+  @override
+  String get homeMistakes => 'Common Mistakes';
+
+  @override
+  String get homeMistakesDesc => 'In Wudu and Salah';
+
+  @override
+  String get homeReferences => 'References';
+
+  @override
+  String get homeReferencesDesc => 'Sources used';
+
+  @override
+  String get homeSettings => 'Settings';
+
+  @override
+  String get homeSettingsDesc => 'Language, look, text';
+
+  @override
+  String get homeContinue => 'Continue where you left off';
+
+  @override
+  String get settingsTitle => 'Settings';
+
+  @override
+  String get settingsLanguage => 'Language';
+
+  @override
+  String get settingsAppearance => 'Appearance';
+
+  @override
+  String get settingsTextSize => 'Text size';
+
+  @override
+  String get settingsAbout => 'About the app';
+
+  @override
+  String get settingsDesignGallery => 'Design system (development)';
+
+  @override
+  String get appearanceSystem => 'Follow system';
+
+  @override
+  String get appearanceLight => 'Light';
+
+  @override
+  String get appearanceDark => 'Dark';
+
+  @override
+  String get textSizePreview => 'Preview';
+
+  @override
+  String get textSizeSample =>
+      'This is sample text showing the size you chose.';
+
+  @override
+  String textSizePercent(int percent) {
+    return '$percent%';
+  }
+
+  @override
+  String get textSizeSmaller => 'Smaller text';
+
+  @override
+  String get textSizeLarger => 'Larger text';
+
+  @override
+  String get textSizeSystemNote =>
+      'Your device\'s text size setting is also applied.';
+
+  @override
+  String get aboutPurpose =>
+      'Barosalaada helps you learn Wudu, Salah and the prayer times according to the Shafi\'i school, without needing the internet.';
+
+  @override
+  String aboutVersion(String version) {
+    return 'Version $version';
+  }
+
+  @override
+  String get aboutReviewTitle => 'Content review';
+
+  @override
+  String get aboutReviewBody =>
+      'All religious content will be written and approved by qualified scholars. This development build contains no verified religious content.';
+
+  @override
+  String get aboutPrivacyTitle => 'Privacy';
+
+  @override
+  String get aboutPrivacyBody =>
+      'No data leaves your device. The app does not use the internet.';
+
+  @override
+  String get aboutLicenses => 'Licences';
+
+  @override
+  String get devContentBanner =>
+      'Sample content — development only. Not a religious ruling.';
+
+  @override
+  String devItemTitle(int number) {
+    return 'Sample item $number';
+  }
+
+  @override
+  String get devItemBody =>
+      'The real text will be written by scholars and then reviewed.';
+
+  @override
+  String get devIntroBody =>
+      'This introduction will be written by scholars. A short explanation will appear here.';
+
+  @override
+  String devStepTitle(int number) {
+    return 'Sample step $number';
+  }
+
+  @override
+  String get devStepBody =>
+      'The explanation for this step is awaiting the scholars\' text.';
+
+  @override
+  String get devTranslation => 'Translation: awaiting review';
+
+  @override
+  String devReferenceTitle(int number) {
+    return 'Sample reference $number';
+  }
+
+  @override
+  String get devReferenceDetail =>
+      'Book title, author, chapter and page will be entered by reviewers.';
+
+  @override
+  String devComparisonTitle(int number) {
+    return 'Sample comparison $number';
+  }
+
+  @override
+  String get devRakahNote =>
+      'Rak\'ah count shown here is development data and must be reviewed.';
+
+  @override
+  String get illustrationPending => 'Illustration in preparation';
+
+  @override
+  String get illustrationPendingNote =>
+      'A scholar-approved illustration will appear here.';
+
+  @override
+  String get classPillar => 'Pillar';
+
+  @override
+  String get classObligatory => 'Obligatory';
+
+  @override
+  String get classCondition => 'Condition';
+
+  @override
+  String get classSunnahEmphasised => 'Emphasised Sunnah';
+
+  @override
+  String get classSunnahAbad => 'Sunnah (ab\'ad)';
+
+  @override
+  String get classSunnah => 'Sunnah';
+
+  @override
+  String get classRecommended => 'Recommended';
+
+  @override
+  String get classDisliked => 'Disliked';
+
+  @override
+  String get classWuduNullifier => 'Breaks Wudu';
+
+  @override
+  String get classSalahInvalidator => 'Invalidates prayer';
+
+  @override
+  String get classInvalidatingMistake => 'Invalidating mistake';
+
+  @override
+  String get classCorrectableMistake => 'Correctable mistake';
+
+  @override
+  String get classScholarlyDifference => 'Scholarly difference';
+
+  @override
+  String get classPending => 'Awaiting review';
+
+  @override
+  String get wuduTitle => 'Wudu';
+
+  @override
+  String get wuduHubIntro => 'Learn Wudu in small parts.';
+
+  @override
+  String get wuduIntro => 'Introduction to Wudu';
+
+  @override
+  String get wuduConditions => 'Conditions of Wudu';
+
+  @override
+  String get wuduObligatory => 'Obligatory acts';
+
+  @override
+  String get wuduSunnah => 'Sunnah acts';
+
+  @override
+  String get wuduGuide => 'Step-by-step Wudu';
+
+  @override
+  String get wuduMistakes => 'Common Wudu mistakes';
+
+  @override
+  String get wuduCompare => 'Correct vs. incorrect';
+
+  @override
+  String get wuduNullifiers => 'Nullifiers of Wudu';
+
+  @override
+  String get wuduDua => 'Supplication after Wudu';
+
+  @override
+  String get salahTitle => 'Salah';
+
+  @override
+  String get salahHubIntro => 'Learn Salah and the five daily prayers.';
+
+  @override
+  String get salahIntro => 'Introduction to Salah';
+
+  @override
+  String get salahConditions => 'Conditions of Salah';
+
+  @override
+  String get salahPillars => 'Pillars of Salah';
+
+  @override
+  String get salahSunnah => 'Sunnah acts';
+
+  @override
+  String get salahPrayers => 'Choose a prayer';
+
+  @override
+  String get salahPrayersDesc => 'The five daily prayers';
+
+  @override
+  String get salahRecitations => 'Recitations and supplications';
+
+  @override
+  String get salahQunut => 'Qunut';
+
+  @override
+  String get salahMistakes => 'Common prayer mistakes';
+
+  @override
+  String get salahCompare => 'Correct vs. incorrect';
+
+  @override
+  String get salahNullifiers => 'Nullifiers of Salah';
+
+  @override
+  String get salahSahw => 'Sujud al-Sahw';
+
+  @override
+  String get salahSahwGuide => 'How to perform it';
+
+  @override
+  String get prayerFajr => 'Fajr';
+
+  @override
+  String get prayerDhuhr => 'Dhuhr';
+
+  @override
+  String get prayerAsr => 'Asr';
+
+  @override
+  String get prayerMaghrib => 'Maghrib';
+
+  @override
+  String get prayerIsha => 'Isha';
+
+  @override
+  String rakahCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count rak\'ahs',
+      one: '1 rak\'ah',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String rakahLabel(int number) {
+    return 'Rak\'ah $number';
+  }
+
+  @override
+  String get prayerStart => 'Start learning';
+
+  @override
+  String get prayerChooseRakah => 'Choose a rak\'ah';
+
+  @override
+  String get prayerTimeLink => 'Time of this prayer';
+
+  @override
+  String stepProgress(int current, int total) {
+    return 'Step $current of $total';
+  }
+
+  @override
+  String get previous => 'Previous';
+
+  @override
+  String get next => 'Next';
+
+  @override
+  String get finish => 'Finish';
+
+  @override
+  String get completeTitle => 'Well done!';
+
+  @override
+  String get completeBody => 'You have completed this lesson.';
+
+  @override
+  String get reviewAgain => 'Review again';
+
+  @override
+  String get backToOverview => 'Back to overview';
+
+  @override
+  String get nextPrayer => 'Next prayer';
+
+  @override
+  String get translationLabel => 'Translation';
+
+  @override
+  String get arabicLabel => 'Arabic text';
+
+  @override
+  String get referencesTitle => 'References';
+
+  @override
+  String get referencesSearch => 'Search references';
+
+  @override
+  String get referencesEmpty => 'No results';
+
+  @override
+  String get referenceDetailTitle => 'Reference details';
+
+  @override
+  String get referenceFieldSource => 'Source';
+
+  @override
+  String get referenceFieldAuthor => 'Author';
+
+  @override
+  String get referenceFieldLocation => 'Chapter and page';
+
+  @override
+  String get referenceFieldGrade => 'Hadith grading';
+
+  @override
+  String get referenceFieldStatus => 'Review status';
+
+  @override
+  String get pendingValue => 'Pending';
+
+  @override
+  String get openReference => 'Open reference';
+
+  @override
+  String get compareCorrect => 'Correct';
+
+  @override
+  String get compareIncorrect => 'Incorrect';
+
+  @override
+  String get compareExplanation => 'Explanation';
+
+  @override
+  String get compareConsequence => 'Religious consequence';
+
+  @override
+  String get audioPlay => 'Listen';
+
+  @override
+  String get audioPause => 'Pause';
+
+  @override
+  String get audioReplay => 'Replay';
+
+  @override
+  String get audioLoading => 'Loading…';
+
+  @override
+  String get audioUnavailable => 'No verified recording yet';
+
+  @override
+  String get audioError => 'Audio could not be played';
+
+  @override
+  String get timesTitle => 'Prayer times';
+
+  @override
+  String get timesIntro =>
+      'Learn the natural signs that mark each prayer time.';
+
+  @override
+  String get timesDisclaimer =>
+      'This app teaches the signs only. Take the actual times from a trusted local timetable or your mosque.';
+
+  @override
+  String timeOf(String prayer) {
+    return '$prayer time';
+  }
+
+  @override
+  String get timeStart => 'Start of the time';
+
+  @override
+  String get timeEnd => 'End of the time';
+
+  @override
+  String get timeSegments => 'Parts of the time';
+
+  @override
+  String get timeSignsTitle => 'Signs in the sky';
+
+  @override
+  String get phaseNight => 'Night';
+
+  @override
+  String get phaseDawn => 'Dawn';
+
+  @override
+  String get phaseSunrise => 'Sunrise';
+
+  @override
+  String get phaseMidday => 'Midday';
+
+  @override
+  String get phaseAfternoon => 'Afternoon';
+
+  @override
+  String get phaseLateAfternoon => 'Late afternoon';
+
+  @override
+  String get phaseSunset => 'Sunset';
+
+  @override
+  String get phaseTwilight => 'Red twilight';
+
+  @override
+  String get phaseDarkNight => 'Full darkness';
+
+  @override
+  String get mistakesTitle => 'Common mistakes';
+
+  @override
+  String get mistakesIntro => 'Common mistakes in Wudu and Salah.';
+
+  @override
+  String get notFoundTitle => 'Page not found';
+
+  @override
+  String get notFoundBody => 'This page may have moved.';
+
+  @override
+  String get goHome => 'Go to Home';
+
+  @override
+  String get errorTitle => 'Something went wrong';
+
+  @override
+  String get retry => 'Try again';
+
+  @override
+  String get emptyTitle => 'Nothing here yet';
+
+  @override
+  String get emptyBody => 'Reviewed content will appear here.';
+
+  @override
+  String get comingSoon => 'Coming soon';
+}
