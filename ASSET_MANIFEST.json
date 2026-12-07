@@ -1,0 +1,4926 @@
+{
+  "schemaVersion": 1,
+  "generatedBy": "dart run tool/build_assets.dart",
+  "notice": "Nothing here is approved. aiVisualSelfCheck is an automated/AI inspection, NOT a human visual or scholarly review.",
+  "assets": [
+    {
+      "assetId": "img.character.master_reference",
+      "fileName": "character_master_reference.webp",
+      "filePath": "assets/images/characters/character_master_reference.webp",
+      "format": "webp",
+      "moduleId": null,
+      "contentIds": [],
+      "illustrationSpecId": null,
+      "category": "character_reference",
+      "role": "reference",
+      "pairWith": null,
+      "verdict": null,
+      "marker": "none",
+      "width": 1440,
+      "height": 1080,
+      "aspectRatio": "4:3",
+      "fileSizeBytes": null,
+      "alt": {
+        "so": "Xaashida tixraaca jilaha: nin Muslim ah oo laga eegayo hore, dhinac, gadaal iyo saddex-meelood.",
+        "en": "Character reference sheet: a Muslim man shown from the front, side, back and three-quarter view.",
+        "ar": "ورقة مرجعية للشخصية: رجل مسلم من الأمام والجانب والخلف وبزاوية ثلاثة أرباع."
+      },
+      "altReview": {
+        "so": "pending",
+        "en": "pending",
+        "ar": "pending"
+      },
+      "generationStatus": "missing",
+      "generator": null,
+      "aiVisualSelfCheck": null,
+      "visualReviewStatus": "pending",
+      "religiousReviewStatus": "not_applicable",
+      "approvalStatus": "not_approved",
+      "review": {
+        "visualReviewer": null,
+        "religiousReviewer": null,
+        "approvedBy": null,
+        "approvalDate": null,
+        "notes": null
+      },
+      "mirrorInRtl": false,
+      "shipsInApp": false,
+      "bundled": false,
+      "note": null
+    },
+    {
+      "assetId": "img.character.hands_feet_reference",
+      "fileName": "character_hands_feet_reference.webp",
+      "filePath": "assets/images/characters/character_hands_feet_reference.webp",
+      "format": "webp",
+      "moduleId": null,
+      "contentIds": [],
+      "illustrationSpecId": null,
+      "category": "character_reference",
+      "role": "reference",
+      "pairWith": null,
+      "verdict": null,
+      "marker": "none",
+      "width": 1440,
+      "height": 1080,
+      "aspectRatio": "4:3",
+      "fileSizeBytes": null,
+      "alt": {
+        "so": "Xaashida tixraaca gacmaha iyo cagaha: calaacal, dhabarka gacanta, faraha, xusulka, cag, cidhib iyo canqow.",
+        "en": "Hands and feet reference sheet: palm, back of hand, fingers, elbow, foot, heel and ankle.",
+        "ar": "ورقة مرجعية لليدين والقدمين: الكف وظهر اليد والأصابع والمرفق والقدم والعقب والكعب."
+      },
+      "altReview": {
+        "so": "pending",
+        "en": "pending",
+        "ar": "pending"
+      },
+      "generationStatus": "missing",
+      "generator": null,
+      "aiVisualSelfCheck": null,
+      "visualReviewStatus": "pending",
+      "religiousReviewStatus": "not_applicable",
+      "approvalStatus": "not_approved",
+      "review": {
+        "visualReviewer": null,
+        "religiousReviewer": null,
+        "approvedBy": null,
+        "approvalDate": null,
+        "notes": null
+      },
+      "mirrorInRtl": false,
+      "shipsInApp": false,
+      "bundled": false,
+      "note": null
+    },
+    {
+      "assetId": "img.wudu.intention",
+      "fileName": "wudu_intention.webp",
+      "filePath": "assets/images/wudu/steps/wudu_intention.webp",
+      "format": "webp",
+      "moduleId": "wudu.module",
+      "contentIds": [
+        "wudu.step.intention",
+        "wudu.item.niyyah"
+      ],
+      "illustrationSpecId": "ill.wudu.intention.main",
+      "category": "wudu_step",
+      "role": "step",
+      "pairWith": null,
+      "verdict": null,
+      "marker": "none",
+      "width": 1440,
+      "height": 1080,
+      "aspectRatio": "4:3",
+      "fileSizeBytes": null,
+      "alt": {
+        "so": "Nin si deggan u taagan oo u diyaar ah weysada, meel biyo leh hortiisa. Niyaddu waa qalbiga; ficil jireed lama muujinayo.",
+        "en": "A man standing calmly, ready for wudu, beside a water tap. The intention is in the heart; no physical action is shown.",
+        "ar": "رجل واقف بهدوء مستعدًا للوضوء بجوار صنبور ماء. النية في القلب، ولا يُعرض فعل جسدي."
+      },
+      "altReview": {
+        "so": "pending",
+        "en": "pending",
+        "ar": "pending"
+      },
+      "generationStatus": "missing",
+      "generator": null,
+      "aiVisualSelfCheck": null,
+      "visualReviewStatus": "pending",
+      "religiousReviewStatus": "pending",
+      "approvalStatus": "not_approved",
+      "review": {
+        "visualReviewer": null,
+        "religiousReviewer": null,
+        "approvedBy": null,
+        "approvalDate": null,
+        "notes": null
+      },
+      "mirrorInRtl": false,
+      "shipsInApp": true,
+      "bundled": false,
+      "note": null
+    },
+    {
+      "assetId": "img.wudu.bismillah",
+      "fileName": "wudu_bismillah.webp",
+      "filePath": "assets/images/wudu/steps/wudu_bismillah.webp",
+      "format": "webp",
+      "moduleId": "wudu.module",
+      "contentIds": [
+        "wudu.step.bismillah"
+      ],
+      "illustrationSpecId": null,
+      "category": "wudu_step",
+      "role": "step",
+      "pairWith": null,
+      "verdict": null,
+      "marker": "none",
+      "width": 1440,
+      "height": 1080,
+      "aspectRatio": "4:3",
+      "fileSizeBytes": null,
+      "alt": {
+        "so": "Ninka oo gacmaha laablaabay oo bilaabaya weysada (bismillaah ayuu odhanayaa). Fallaadh ma jirto.",
+        "en": "The man rolling up his sleeves as he begins wudu (saying bismillah). No arrows.",
+        "ar": "الرجل يشمّر كمّيه وهو يبدأ الوضوء (يقول بسم الله). لا أسهم."
+      },
+      "altReview": {
+        "so": "pending",
+        "en": "pending",
+        "ar": "pending"
+      },
+      "generationStatus": "missing",
+      "generator": null,
+      "aiVisualSelfCheck": null,
+      "visualReviewStatus": "pending",
+      "religiousReviewStatus": "pending",
+      "approvalStatus": "not_approved",
+      "review": {
+        "visualReviewer": null,
+        "religiousReviewer": null,
+        "approvedBy": null,
+        "approvalDate": null,
+        "notes": null
+      },
+      "mirrorInRtl": false,
+      "shipsInApp": true,
+      "bundled": false,
+      "note": null
+    },
+    {
+      "assetId": "img.wudu.wash_hands",
+      "fileName": "wudu_wash_hands.webp",
+      "filePath": "assets/images/wudu/steps/wudu_wash_hands.webp",
+      "format": "webp",
+      "moduleId": "wudu.module",
+      "contentIds": [
+        "wudu.step.wash_hands"
+      ],
+      "illustrationSpecId": "ill.wudu.wash_hands.main",
+      "category": "wudu_step",
+      "role": "step",
+      "pairWith": null,
+      "verdict": null,
+      "marker": "none",
+      "width": 1440,
+      "height": 1080,
+      "aspectRatio": "4:3",
+      "fileSizeBytes": null,
+      "alt": {
+        "so": "Labada calaacal oo biyo hoostooda lagu dhaqayo ilaa curcurka, faraha la isku dhex marinayo. Fallaadho wareeg ah oo gacmaha ku wareegsan.",
+        "en": "Both hands washed under the water up to the wrists, fingers interlaced. Circular arrows around the hands.",
+        "ar": "غسل الكفين تحت الماء إلى الرسغين مع تخليل الأصابع. أسهم دائرية حول اليدين."
+      },
+      "altReview": {
+        "so": "pending",
+        "en": "pending",
+        "ar": "pending"
+      },
+      "generationStatus": "missing",
+      "generator": null,
+      "aiVisualSelfCheck": null,
+      "visualReviewStatus": "pending",
+      "religiousReviewStatus": "pending",
+      "approvalStatus": "not_approved",
+      "review": {
+        "visualReviewer": null,
+        "religiousReviewer": null,
+        "approvedBy": null,
+        "approvalDate": null,
+        "notes": null
+      },
+      "mirrorInRtl": false,
+      "shipsInApp": true,
+      "bundled": false,
+      "note": null
+    },
+    {
+      "assetId": "img.wudu.rinse_mouth",
+      "fileName": "wudu_rinse_mouth.webp",
+      "filePath": "assets/images/wudu/steps/wudu_rinse_mouth.webp",
+      "format": "webp",
+      "moduleId": "wudu.module",
+      "contentIds": [
+        "wudu.step.rinse_mouth"
+      ],
+      "illustrationSpecId": "ill.wudu.rinse_mouth.main",
+      "category": "wudu_step",
+      "role": "step",
+      "pairWith": null,
+      "verdict": null,
+      "marker": "none",
+      "width": 1440,
+      "height": 1080,
+      "aspectRatio": "4:3",
+      "fileSizeBytes": null,
+      "alt": {
+        "so": "Gacanta midig oo biyo u qaadaysa afka si loo luqluqdo. Fallaadh yar oo gacanta ka socota oo afka u socota.",
+        "en": "The right hand bringing water to the mouth to rinse it. A small arrow from the hand to the mouth.",
+        "ar": "اليد اليمنى ترفع الماء إلى الفم للمضمضة. سهم صغير من اليد إلى الفم."
+      },
+      "altReview": {
+        "so": "pending",
+        "en": "pending",
+        "ar": "pending"
+      },
+      "generationStatus": "missing",
+      "generator": null,
+      "aiVisualSelfCheck": null,
+      "visualReviewStatus": "pending",
+      "religiousReviewStatus": "pending",
+      "approvalStatus": "not_approved",
+      "review": {
+        "visualReviewer": null,
+        "religiousReviewer": null,
+        "approvedBy": null,
+        "approvalDate": null,
+        "notes": null
+      },
+      "mirrorInRtl": false,
+      "shipsInApp": true,
+      "bundled": false,
+      "note": null
+    },
+    {
+      "assetId": "img.wudu.rinse_nose",
+      "fileName": "wudu_rinse_nose.webp",
+      "filePath": "assets/images/wudu/steps/wudu_rinse_nose.webp",
+      "format": "webp",
+      "moduleId": "wudu.module",
+      "contentIds": [
+        "wudu.step.rinse_nose"
+      ],
+      "illustrationSpecId": "ill.wudu.rinse_nose.main",
+      "category": "wudu_step",
+      "role": "step",
+      "pairWith": null,
+      "verdict": null,
+      "marker": "none",
+      "width": 1440,
+      "height": 1080,
+      "aspectRatio": "4:3",
+      "fileSizeBytes": null,
+      "alt": {
+        "so": "Biyo gacanta midig lagu sanka u qaadayo (istinshaaq), gacanta bidixna sanka laga nadiifinayo (istinthaar). Fallaadh kor u socota iyo mid hoos u socota.",
+        "en": "Water drawn into the nose with the right hand (istinshaq) and blown out with the left hand (istinthar). One arrow up, one arrow down.",
+        "ar": "استنشاق الماء باليد اليمنى واستنثاره باليد اليسرى. سهم إلى الأعلى وسهم إلى الأسفل."
+      },
+      "altReview": {
+        "so": "pending",
+        "en": "pending",
+        "ar": "pending"
+      },
+      "generationStatus": "missing",
+      "generator": null,
+      "aiVisualSelfCheck": null,
+      "visualReviewStatus": "pending",
+      "religiousReviewStatus": "pending",
+      "approvalStatus": "not_approved",
+      "review": {
+        "visualReviewer": null,
+        "religiousReviewer": null,
+        "approvedBy": null,
+        "approvalDate": null,
+        "notes": null
+      },
+      "mirrorInRtl": false,
+      "shipsInApp": true,
+      "bundled": false,
+      "note": null
+    },
+    {
+      "assetId": "img.wudu.wash_face",
+      "fileName": "wudu_wash_face.webp",
+      "filePath": "assets/images/wudu/steps/wudu_wash_face.webp",
+      "format": "webp",
+      "moduleId": "wudu.module",
+      "contentIds": [
+        "wudu.step.wash_face",
+        "wudu.item.fard_list"
+      ],
+      "illustrationSpecId": "ill.wudu.wash_face.main",
+      "category": "wudu_step",
+      "role": "step",
+      "pairWith": null,
+      "verdict": null,
+      "marker": "none",
+      "width": 1440,
+      "height": 1080,
+      "aspectRatio": "4:3",
+      "fileSizeBytes": null,
+      "alt": {
+        "so": "Wejiga oo la dhaqayo. Xuduudda wejiga waa la iftiimiyay: laga bilaabo meesha timuhu ka baxaan ilaa garka hoostiisa, iyo dheg ilaa dheg. Fallaadho kor ilaa hoos.",
+        "en": "Washing the face. The face boundary is highlighted: from the hairline to below the chin, and from ear to ear. Arrows from top to bottom.",
+        "ar": "غسل الوجه. حدود الوجه مظللة: من منابت الشعر إلى أسفل الذقن، ومن الأذن إلى الأذن. أسهم من الأعلى إلى الأسفل."
+      },
+      "altReview": {
+        "so": "pending",
+        "en": "pending",
+        "ar": "pending"
+      },
+      "generationStatus": "missing",
+      "generator": null,
+      "aiVisualSelfCheck": null,
+      "visualReviewStatus": "pending",
+      "religiousReviewStatus": "pending",
+      "approvalStatus": "not_approved",
+      "review": {
+        "visualReviewer": null,
+        "religiousReviewer": null,
+        "approvedBy": null,
+        "approvalDate": null,
+        "notes": null
+      },
+      "mirrorInRtl": false,
+      "shipsInApp": true,
+      "bundled": false,
+      "note": null
+    },
+    {
+      "assetId": "img.wudu.wash_right_arm",
+      "fileName": "wudu_wash_right_arm.webp",
+      "filePath": "assets/images/wudu/steps/wudu_wash_right_arm.webp",
+      "format": "webp",
+      "moduleId": "wudu.module",
+      "contentIds": [
+        "wudu.step.wash_arms",
+        "wudu.item.fard_list"
+      ],
+      "illustrationSpecId": "ill.wudu.wash_arms.main",
+      "category": "wudu_step",
+      "role": "step",
+      "pairWith": null,
+      "verdict": null,
+      "marker": "none",
+      "width": 1440,
+      "height": 1080,
+      "aspectRatio": "4:3",
+      "fileSizeBytes": null,
+      "alt": {
+        "so": "Gacanta midig oo la dhaqayo laga bilaabo faraha ilaa xusulka iyo wax ka sarreeya. Xusulka waa la iftiimiyay. Fallaadh faraha ka socota oo xusulka u socota.",
+        "en": "Washing the right arm from the fingertips up to and including the elbow. The elbow is highlighted. An arrow runs from the fingers to the elbow.",
+        "ar": "غسل اليد اليمنى من أطراف الأصابع إلى المرفق مع إدخاله. المرفق مظلل. سهم من الأصابع إلى المرفق."
+      },
+      "altReview": {
+        "so": "pending",
+        "en": "pending",
+        "ar": "pending"
+      },
+      "generationStatus": "missing",
+      "generator": null,
+      "aiVisualSelfCheck": null,
+      "visualReviewStatus": "pending",
+      "religiousReviewStatus": "pending",
+      "approvalStatus": "not_approved",
+      "review": {
+        "visualReviewer": null,
+        "religiousReviewer": null,
+        "approvedBy": null,
+        "approvalDate": null,
+        "notes": null
+      },
+      "mirrorInRtl": false,
+      "shipsInApp": true,
+      "bundled": false,
+      "note": null
+    },
+    {
+      "assetId": "img.wudu.wash_left_arm",
+      "fileName": "wudu_wash_left_arm.webp",
+      "filePath": "assets/images/wudu/steps/wudu_wash_left_arm.webp",
+      "format": "webp",
+      "moduleId": "wudu.module",
+      "contentIds": [
+        "wudu.step.wash_arms",
+        "wudu.item.fard_list"
+      ],
+      "illustrationSpecId": "ill.wudu.wash_arms.main",
+      "category": "wudu_step",
+      "role": "step",
+      "pairWith": null,
+      "verdict": null,
+      "marker": "none",
+      "width": 1440,
+      "height": 1080,
+      "aspectRatio": "4:3",
+      "fileSizeBytes": null,
+      "alt": {
+        "so": "Gacanta bidix oo la dhaqayo laga bilaabo faraha ilaa xusulka iyo wax ka sarreeya. Xusulka waa la iftiimiyay. Fallaadh faraha ka socota oo xusulka u socota.",
+        "en": "Washing the left arm from the fingertips up to and including the elbow. The elbow is highlighted. An arrow runs from the fingers to the elbow.",
+        "ar": "غسل اليد اليسرى من أطراف الأصابع إلى المرفق مع إدخاله. المرفق مظلل. سهم من الأصابع إلى المرفق."
+      },
+      "altReview": {
+        "so": "pending",
+        "en": "pending",
+        "ar": "pending"
+      },
+      "generationStatus": "missing",
+      "generator": null,
+      "aiVisualSelfCheck": null,
+      "visualReviewStatus": "pending",
+      "religiousReviewStatus": "pending",
+      "approvalStatus": "not_approved",
+      "review": {
+        "visualReviewer": null,
+        "religiousReviewer": null,
+        "approvedBy": null,
+        "approvalDate": null,
+        "notes": null
+      },
+      "mirrorInRtl": false,
+      "shipsInApp": true,
+      "bundled": false,
+      "note": null
+    },
+    {
+      "assetId": "img.wudu.wipe_head",
+      "fileName": "wudu_wipe_head.webp",
+      "filePath": "assets/images/wudu/steps/wudu_wipe_head.webp",
+      "format": "webp",
+      "moduleId": "wudu.module",
+      "contentIds": [
+        "wudu.step.wipe_head",
+        "wudu.item.fard_list"
+      ],
+      "illustrationSpecId": "ill.wudu.wipe_head.main",
+      "category": "wudu_step",
+      "role": "step",
+      "pairWith": null,
+      "verdict": null,
+      "marker": "none",
+      "width": 1440,
+      "height": 1080,
+      "aspectRatio": "4:3",
+      "fileSizeBytes": null,
+      "alt": {
+        "so": "Madaxa oo la marsanayo: gacmaha qoyan ayaa laga mariyaa foodda ilaa qoorta gadaasheeda, kadibna dib loogu celiyaa. Fallaadh go'an oo kor maraysa.",
+        "en": "Wiping the head: wet hands pass from the forehead to the nape and back. A dashed arrow arcs over the head.",
+        "ar": "مسح الرأس: تمر اليدان المبللتان من مقدم الرأس إلى القفا ثم تعودان. سهم متقطع يقوس فوق الرأس."
+      },
+      "altReview": {
+        "so": "pending",
+        "en": "pending",
+        "ar": "pending"
+      },
+      "generationStatus": "missing",
+      "generator": null,
+      "aiVisualSelfCheck": null,
+      "visualReviewStatus": "pending",
+      "religiousReviewStatus": "pending",
+      "approvalStatus": "not_approved",
+      "review": {
+        "visualReviewer": null,
+        "religiousReviewer": null,
+        "approvedBy": null,
+        "approvalDate": null,
+        "notes": null
+      },
+      "mirrorInRtl": false,
+      "shipsInApp": true,
+      "bundled": false,
+      "note": null
+    },
+    {
+      "assetId": "img.wudu.wipe_ears",
+      "fileName": "wudu_wipe_ears.webp",
+      "filePath": "assets/images/wudu/steps/wudu_wipe_ears.webp",
+      "format": "webp",
+      "moduleId": "wudu.module",
+      "contentIds": [
+        "wudu.step.wipe_ears"
+      ],
+      "illustrationSpecId": "ill.wudu.wipe_ears.main",
+      "category": "wudu_step",
+      "role": "step",
+      "pairWith": null,
+      "verdict": null,
+      "marker": "none",
+      "width": 1440,
+      "height": 1080,
+      "aspectRatio": "4:3",
+      "fileSizeBytes": null,
+      "alt": {
+        "so": "Dhegaha oo la marsanayo: farta murdisada gudaha dhegta, suulkana gadaasha dhegta. Fallaadh yar oo wareeg ah.",
+        "en": "Wiping the ears: index fingers inside the ears, thumbs behind them. A small circular arrow.",
+        "ar": "مسح الأذنين: السبابتان داخل الأذنين والإبهامان خلفهما. سهم دائري صغير."
+      },
+      "altReview": {
+        "so": "pending",
+        "en": "pending",
+        "ar": "pending"
+      },
+      "generationStatus": "missing",
+      "generator": null,
+      "aiVisualSelfCheck": null,
+      "visualReviewStatus": "pending",
+      "religiousReviewStatus": "pending",
+      "approvalStatus": "not_approved",
+      "review": {
+        "visualReviewer": null,
+        "religiousReviewer": null,
+        "approvedBy": null,
+        "approvalDate": null,
+        "notes": null
+      },
+      "mirrorInRtl": false,
+      "shipsInApp": true,
+      "bundled": false,
+      "note": null
+    },
+    {
+      "assetId": "img.wudu.wash_right_foot",
+      "fileName": "wudu_wash_right_foot.webp",
+      "filePath": "assets/images/wudu/steps/wudu_wash_right_foot.webp",
+      "format": "webp",
+      "moduleId": "wudu.module",
+      "contentIds": [
+        "wudu.step.wash_feet",
+        "wudu.item.fard_list"
+      ],
+      "illustrationSpecId": "ill.wudu.wash_feet.main",
+      "category": "wudu_step",
+      "role": "step",
+      "pairWith": null,
+      "verdict": null,
+      "marker": "none",
+      "width": 1440,
+      "height": 1080,
+      "aspectRatio": "4:3",
+      "fileSizeBytes": null,
+      "alt": {
+        "so": "Lugta midig oo la dhaqayo ilaa canqowga iyo wax ka sarreeya; cidhibta iyo canqowga waa la iftiimiyay. Fallaadh faraha ka socota oo canqowga u socota.",
+        "en": "Washing the right foot up to and including the ankle; the heel and ankle are highlighted. An arrow from the toes to the ankle.",
+        "ar": "غسل القدم اليمنى إلى الكعبين مع إدخالهما؛ العقب والكعب مظللان. سهم من الأصابع إلى الكعب."
+      },
+      "altReview": {
+        "so": "pending",
+        "en": "pending",
+        "ar": "pending"
+      },
+      "generationStatus": "missing",
+      "generator": null,
+      "aiVisualSelfCheck": null,
+      "visualReviewStatus": "pending",
+      "religiousReviewStatus": "pending",
+      "approvalStatus": "not_approved",
+      "review": {
+        "visualReviewer": null,
+        "religiousReviewer": null,
+        "approvedBy": null,
+        "approvalDate": null,
+        "notes": null
+      },
+      "mirrorInRtl": false,
+      "shipsInApp": true,
+      "bundled": false,
+      "note": null
+    },
+    {
+      "assetId": "img.wudu.wash_left_foot",
+      "fileName": "wudu_wash_left_foot.webp",
+      "filePath": "assets/images/wudu/steps/wudu_wash_left_foot.webp",
+      "format": "webp",
+      "moduleId": "wudu.module",
+      "contentIds": [
+        "wudu.step.wash_feet",
+        "wudu.item.fard_list"
+      ],
+      "illustrationSpecId": "ill.wudu.wash_feet.main",
+      "category": "wudu_step",
+      "role": "step",
+      "pairWith": null,
+      "verdict": null,
+      "marker": "none",
+      "width": 1440,
+      "height": 1080,
+      "aspectRatio": "4:3",
+      "fileSizeBytes": null,
+      "alt": {
+        "so": "Lugta bidix oo la dhaqayo ilaa canqowga iyo wax ka sarreeya; cidhibta iyo canqowga waa la iftiimiyay. Fallaadh faraha ka socota oo canqowga u socota.",
+        "en": "Washing the left foot up to and including the ankle; the heel and ankle are highlighted. An arrow from the toes to the ankle.",
+        "ar": "غسل القدم اليسرى إلى الكعبين مع إدخالهما؛ العقب والكعب مظللان. سهم من الأصابع إلى الكعب."
+      },
+      "altReview": {
+        "so": "pending",
+        "en": "pending",
+        "ar": "pending"
+      },
+      "generationStatus": "missing",
+      "generator": null,
+      "aiVisualSelfCheck": null,
+      "visualReviewStatus": "pending",
+      "religiousReviewStatus": "pending",
+      "approvalStatus": "not_approved",
+      "review": {
+        "visualReviewer": null,
+        "religiousReviewer": null,
+        "approvedBy": null,
+        "approvalDate": null,
+        "notes": null
+      },
+      "mirrorInRtl": false,
+      "shipsInApp": true,
+      "bundled": false,
+      "note": null
+    },
+    {
+      "assetId": "img.wudu.takhlil",
+      "fileName": "wudu_takhlil_fingers_toes.webp",
+      "filePath": "assets/images/wudu/steps/wudu_takhlil_fingers_toes.webp",
+      "format": "webp",
+      "moduleId": "wudu.module",
+      "contentIds": [
+        "wudu.item.sunnah_list",
+        "wudu.step.wash_feet",
+        "wudu.step.wash_hands"
+      ],
+      "illustrationSpecId": null,
+      "category": "wudu_step",
+      "role": "step",
+      "pairWith": null,
+      "verdict": null,
+      "marker": "none",
+      "width": 1440,
+      "height": 1080,
+      "aspectRatio": "4:3",
+      "fileSizeBytes": null,
+      "alt": {
+        "so": "Biyaha oo la dhex marinayo faraha gacmaha iyo faraha lugaha (takhliil, sunnah). Fallaadho yaryar oo faraha dhexdooda ah.",
+        "en": "Passing water between the fingers and between the toes (takhlil, a sunnah). Small arrows between the digits.",
+        "ar": "تخليل أصابع اليدين والرجلين بالماء (سنة). أسهم صغيرة بين الأصابع."
+      },
+      "altReview": {
+        "so": "pending",
+        "en": "pending",
+        "ar": "pending"
+      },
+      "generationStatus": "missing",
+      "generator": null,
+      "aiVisualSelfCheck": null,
+      "visualReviewStatus": "pending",
+      "religiousReviewStatus": "pending",
+      "approvalStatus": "not_approved",
+      "review": {
+        "visualReviewer": null,
+        "religiousReviewer": null,
+        "approvedBy": null,
+        "approvalDate": null,
+        "notes": null
+      },
+      "mirrorInRtl": false,
+      "shipsInApp": true,
+      "bundled": false,
+      "note": null
+    },
+    {
+      "assetId": "img.wudu.complete",
+      "fileName": "wudu_complete.webp",
+      "filePath": "assets/images/wudu/steps/wudu_complete.webp",
+      "format": "webp",
+      "moduleId": "wudu.module",
+      "contentIds": [
+        "wudu.guide.complete"
+      ],
+      "illustrationSpecId": null,
+      "category": "wudu_step",
+      "role": "step",
+      "pairWith": null,
+      "verdict": null,
+      "marker": "none",
+      "width": 1440,
+      "height": 1080,
+      "aspectRatio": "4:3",
+      "fileSizeBytes": null,
+      "alt": {
+        "so": "Ninka oo dhammeeyay weysada, si deggan u taagan, wejiga iyo gacmaha oo qoyan. Fallaadh ma jirto.",
+        "en": "The man has completed wudu and stands calmly, face and arms still damp. No arrows.",
+        "ar": "الرجل أتم الوضوء ويقف بهدوء، والوجه والذراعان ما زالا رطبين. لا أسهم."
+      },
+      "altReview": {
+        "so": "pending",
+        "en": "pending",
+        "ar": "pending"
+      },
+      "generationStatus": "missing",
+      "generator": null,
+      "aiVisualSelfCheck": null,
+      "visualReviewStatus": "pending",
+      "religiousReviewStatus": "pending",
+      "approvalStatus": "not_approved",
+      "review": {
+        "visualReviewer": null,
+        "religiousReviewer": null,
+        "approvedBy": null,
+        "approvalDate": null,
+        "notes": null
+      },
+      "mirrorInRtl": false,
+      "shipsInApp": true,
+      "bundled": false,
+      "note": null
+    },
+    {
+      "assetId": "img.wudu.dua_after",
+      "fileName": "wudu_dua_after.webp",
+      "filePath": "assets/images/wudu/steps/wudu_dua_after.webp",
+      "format": "webp",
+      "moduleId": "wudu.module",
+      "contentIds": [
+        "wudu.step.dua_after",
+        "wudu.item.dua_after"
+      ],
+      "illustrationSpecId": null,
+      "category": "wudu_step",
+      "role": "step",
+      "pairWith": null,
+      "verdict": null,
+      "marker": "none",
+      "width": 1440,
+      "height": 1080,
+      "aspectRatio": "4:3",
+      "fileSizeBytes": null,
+      "alt": {
+        "so": "Ninka oo si deggan u taagan kadib weysada, ducada akhrinaya. Fallaadh ma jirto.",
+        "en": "The man standing calmly after wudu, reciting the supplication. No arrows.",
+        "ar": "الرجل واقف بهدوء بعد الوضوء يقرأ الدعاء. لا أسهم."
+      },
+      "altReview": {
+        "so": "pending",
+        "en": "pending",
+        "ar": "pending"
+      },
+      "generationStatus": "missing",
+      "generator": null,
+      "aiVisualSelfCheck": null,
+      "visualReviewStatus": "pending",
+      "religiousReviewStatus": "pending",
+      "approvalStatus": "not_approved",
+      "review": {
+        "visualReviewer": null,
+        "religiousReviewer": null,
+        "approvedBy": null,
+        "approvalDate": null,
+        "notes": null
+      },
+      "mirrorInRtl": false,
+      "shipsInApp": true,
+      "bundled": false,
+      "note": "Any hand or gaze gesture for this supplication must be confirmed by the scholar before drawing; the default is no gesture."
+    },
+    {
+      "assetId": "img.wudu.mistake_face_correct",
+      "fileName": "mistake_wudu_face_correct.webp",
+      "filePath": "assets/images/wudu/mistakes/mistake_wudu_face_correct.webp",
+      "format": "webp",
+      "moduleId": "wudu.module",
+      "contentIds": [
+        "wudu.mistake.face_incomplete",
+        "wudu.step.wash_face"
+      ],
+      "illustrationSpecId": "ill.wudu.face.correct",
+      "category": "wudu_mistake",
+      "role": "comparison_correct",
+      "pairWith": "img.wudu.mistake_face_incorrect",
+      "verdict": "invalidating",
+      "marker": "check",
+      "width": 1440,
+      "height": 1080,
+      "aspectRatio": "4:3",
+      "fileSizeBytes": null,
+      "alt": {
+        "so": "Sax: wejiga oo dhan waa qoyan yahay, laga bilaabo timaha ilaa garka iyo dheg ilaa dheg.",
+        "en": "Correct: the whole face is wet, from the hairline to the chin and from ear to ear.",
+        "ar": "صحيح: الوجه كله مبلل من منابت الشعر إلى الذقن ومن الأذن إلى الأذن."
+      },
+      "altReview": {
+        "so": "pending",
+        "en": "pending",
+        "ar": "pending"
+      },
+      "generationStatus": "missing",
+      "generator": null,
+      "aiVisualSelfCheck": null,
+      "visualReviewStatus": "pending",
+      "religiousReviewStatus": "pending",
+      "approvalStatus": "not_approved",
+      "review": {
+        "visualReviewer": null,
+        "religiousReviewer": null,
+        "approvedBy": null,
+        "approvalDate": null,
+        "notes": null
+      },
+      "mirrorInRtl": false,
+      "shipsInApp": true,
+      "bundled": false,
+      "note": null
+    },
+    {
+      "assetId": "img.wudu.mistake_face_incorrect",
+      "fileName": "mistake_wudu_face_incomplete.webp",
+      "filePath": "assets/images/wudu/mistakes/mistake_wudu_face_incomplete.webp",
+      "format": "webp",
+      "moduleId": "wudu.module",
+      "contentIds": [
+        "wudu.mistake.face_incomplete",
+        "wudu.step.wash_face"
+      ],
+      "illustrationSpecId": "ill.wudu.face.incorrect",
+      "category": "wudu_mistake",
+      "role": "comparison_incorrect",
+      "pairWith": "img.wudu.mistake_face_correct",
+      "verdict": "invalidating",
+      "marker": "cross",
+      "width": 1440,
+      "height": 1080,
+      "aspectRatio": "4:3",
+      "fileSizeBytes": null,
+      "alt": {
+        "so": "Khalad: meel qallalan oo wejiga ah (dhinaca timaha iyo hoosta garka) ayaa la iftiimiyay.",
+        "en": "Incorrect: dry areas of the face (near the hairline and under the chin) are highlighted.",
+        "ar": "خطأ: مواضع جافة في الوجه (عند منابت الشعر وتحت الذقن) مظللة."
+      },
+      "altReview": {
+        "so": "pending",
+        "en": "pending",
+        "ar": "pending"
+      },
+      "generationStatus": "missing",
+      "generator": null,
+      "aiVisualSelfCheck": null,
+      "visualReviewStatus": "pending",
+      "religiousReviewStatus": "pending",
+      "approvalStatus": "not_approved",
+      "review": {
+        "visualReviewer": null,
+        "religiousReviewer": null,
+        "approvedBy": null,
+        "approvalDate": null,
+        "notes": null
+      },
+      "mirrorInRtl": false,
+      "shipsInApp": true,
+      "bundled": false,
+      "note": null
+    },
+    {
+      "assetId": "img.wudu.mistake_arm_correct",
+      "fileName": "mistake_wudu_arm_correct.webp",
+      "filePath": "assets/images/wudu/mistakes/mistake_wudu_arm_correct.webp",
+      "format": "webp",
+      "moduleId": "wudu.module",
+      "contentIds": [
+        "wudu.step.wash_arms",
+        "wudu.item.fard_list"
+      ],
+      "illustrationSpecId": null,
+      "category": "wudu_mistake",
+      "role": "comparison_correct",
+      "pairWith": "img.wudu.mistake_arm_incorrect",
+      "verdict": "invalidating",
+      "marker": "check",
+      "width": 1440,
+      "height": 1080,
+      "aspectRatio": "4:3",
+      "fileSizeBytes": null,
+      "alt": {
+        "so": "Sax: gacanta oo dhan waa qoyan tahay faraha ilaa xusulka.",
+        "en": "Correct: the whole arm is wet from the fingers to the elbow.",
+        "ar": "صحيح: الذراع كلها مبللة من الأصابع إلى المرفق."
+      },
+      "altReview": {
+        "so": "pending",
+        "en": "pending",
+        "ar": "pending"
+      },
+      "generationStatus": "missing",
+      "generator": null,
+      "aiVisualSelfCheck": null,
+      "visualReviewStatus": "pending",
+      "religiousReviewStatus": "pending",
+      "approvalStatus": "not_approved",
+      "review": {
+        "visualReviewer": null,
+        "religiousReviewer": null,
+        "approvedBy": null,
+        "approvalDate": null,
+        "notes": null
+      },
+      "mirrorInRtl": false,
+      "shipsInApp": true,
+      "bundled": false,
+      "note": null
+    },
+    {
+      "assetId": "img.wudu.mistake_arm_incorrect",
+      "fileName": "mistake_wudu_arm_dry_patch.webp",
+      "filePath": "assets/images/wudu/mistakes/mistake_wudu_arm_dry_patch.webp",
+      "format": "webp",
+      "moduleId": "wudu.module",
+      "contentIds": [
+        "wudu.step.wash_arms",
+        "wudu.item.fard_list"
+      ],
+      "illustrationSpecId": null,
+      "category": "wudu_mistake",
+      "role": "comparison_incorrect",
+      "pairWith": "img.wudu.mistake_arm_correct",
+      "verdict": "invalidating",
+      "marker": "cross",
+      "width": 1440,
+      "height": 1080,
+      "aspectRatio": "4:3",
+      "fileSizeBytes": null,
+      "alt": {
+        "so": "Khalad: meel qallalan oo gacanta dhexdeeda ah ayaa la iftiimiyay.",
+        "en": "Incorrect: a dry patch in the middle of the forearm is highlighted.",
+        "ar": "خطأ: بقعة جافة في وسط الساعد مظللة."
+      },
+      "altReview": {
+        "so": "pending",
+        "en": "pending",
+        "ar": "pending"
+      },
+      "generationStatus": "missing",
+      "generator": null,
+      "aiVisualSelfCheck": null,
+      "visualReviewStatus": "pending",
+      "religiousReviewStatus": "pending",
+      "approvalStatus": "not_approved",
+      "review": {
+        "visualReviewer": null,
+        "religiousReviewer": null,
+        "approvedBy": null,
+        "approvalDate": null,
+        "notes": null
+      },
+      "mirrorInRtl": false,
+      "shipsInApp": true,
+      "bundled": false,
+      "note": null
+    },
+    {
+      "assetId": "img.wudu.mistake_elbow_correct",
+      "fileName": "mistake_wudu_elbow_correct.webp",
+      "filePath": "assets/images/wudu/mistakes/mistake_wudu_elbow_correct.webp",
+      "format": "webp",
+      "moduleId": "wudu.module",
+      "contentIds": [
+        "wudu.mistake.elbows_missed",
+        "wudu.step.wash_arms"
+      ],
+      "illustrationSpecId": "ill.wudu.elbows.correct",
+      "category": "wudu_mistake",
+      "role": "comparison_correct",
+      "pairWith": "img.wudu.mistake_elbow_incorrect",
+      "verdict": "invalidating",
+      "marker": "check",
+      "width": 1440,
+      "height": 1080,
+      "aspectRatio": "4:3",
+      "fileSizeBytes": null,
+      "alt": {
+        "so": "Sax: xusulka waa la dhaqay, biyuhu way dhaafeen.",
+        "en": "Correct: the elbow is washed and the water passes beyond it.",
+        "ar": "صحيح: المرفق مغسول والماء يتجاوزه."
+      },
+      "altReview": {
+        "so": "pending",
+        "en": "pending",
+        "ar": "pending"
+      },
+      "generationStatus": "missing",
+      "generator": null,
+      "aiVisualSelfCheck": null,
+      "visualReviewStatus": "pending",
+      "religiousReviewStatus": "pending",
+      "approvalStatus": "not_approved",
+      "review": {
+        "visualReviewer": null,
+        "religiousReviewer": null,
+        "approvedBy": null,
+        "approvalDate": null,
+        "notes": null
+      },
+      "mirrorInRtl": false,
+      "shipsInApp": true,
+      "bundled": false,
+      "note": null
+    },
+    {
+      "assetId": "img.wudu.mistake_elbow_incorrect",
+      "fileName": "mistake_wudu_elbow_dry.webp",
+      "filePath": "assets/images/wudu/mistakes/mistake_wudu_elbow_dry.webp",
+      "format": "webp",
+      "moduleId": "wudu.module",
+      "contentIds": [
+        "wudu.mistake.elbows_missed",
+        "wudu.step.wash_arms"
+      ],
+      "illustrationSpecId": "ill.wudu.elbows.incorrect",
+      "category": "wudu_mistake",
+      "role": "comparison_incorrect",
+      "pairWith": "img.wudu.mistake_elbow_correct",
+      "verdict": "invalidating",
+      "marker": "cross",
+      "width": 1440,
+      "height": 1080,
+      "aspectRatio": "4:3",
+      "fileSizeBytes": null,
+      "alt": {
+        "so": "Khalad: biyuhu waxay istaageen xusulka hortiisa; xusulka oo qallalan ayaa la iftiimiyay.",
+        "en": "Incorrect: the water stops before the elbow; the dry elbow is highlighted.",
+        "ar": "خطأ: يتوقف الماء قبل المرفق؛ المرفق الجاف مظلل."
+      },
+      "altReview": {
+        "so": "pending",
+        "en": "pending",
+        "ar": "pending"
+      },
+      "generationStatus": "missing",
+      "generator": null,
+      "aiVisualSelfCheck": null,
+      "visualReviewStatus": "pending",
+      "religiousReviewStatus": "pending",
+      "approvalStatus": "not_approved",
+      "review": {
+        "visualReviewer": null,
+        "religiousReviewer": null,
+        "approvedBy": null,
+        "approvalDate": null,
+        "notes": null
+      },
+      "mirrorInRtl": false,
+      "shipsInApp": true,
+      "bundled": false,
+      "note": null
+    },
+    {
+      "assetId": "img.wudu.mistake_ankle_correct",
+      "fileName": "mistake_wudu_ankle_correct.webp",
+      "filePath": "assets/images/wudu/mistakes/mistake_wudu_ankle_correct.webp",
+      "format": "webp",
+      "moduleId": "wudu.module",
+      "contentIds": [
+        "wudu.step.wash_feet",
+        "wudu.item.fard_list"
+      ],
+      "illustrationSpecId": null,
+      "category": "wudu_mistake",
+      "role": "comparison_correct",
+      "pairWith": "img.wudu.mistake_ankle_incorrect",
+      "verdict": "invalidating",
+      "marker": "check",
+      "width": 1440,
+      "height": 1080,
+      "aspectRatio": "4:3",
+      "fileSizeBytes": null,
+      "alt": {
+        "so": "Sax: canqowga waa la dhaqay.",
+        "en": "Correct: the ankle bone is washed.",
+        "ar": "صحيح: الكعب مغسول."
+      },
+      "altReview": {
+        "so": "pending",
+        "en": "pending",
+        "ar": "pending"
+      },
+      "generationStatus": "missing",
+      "generator": null,
+      "aiVisualSelfCheck": null,
+      "visualReviewStatus": "pending",
+      "religiousReviewStatus": "pending",
+      "approvalStatus": "not_approved",
+      "review": {
+        "visualReviewer": null,
+        "religiousReviewer": null,
+        "approvedBy": null,
+        "approvalDate": null,
+        "notes": null
+      },
+      "mirrorInRtl": false,
+      "shipsInApp": true,
+      "bundled": false,
+      "note": null
+    },
+    {
+      "assetId": "img.wudu.mistake_ankle_incorrect",
+      "fileName": "mistake_wudu_ankle_dry.webp",
+      "filePath": "assets/images/wudu/mistakes/mistake_wudu_ankle_dry.webp",
+      "format": "webp",
+      "moduleId": "wudu.module",
+      "contentIds": [
+        "wudu.step.wash_feet",
+        "wudu.item.fard_list"
+      ],
+      "illustrationSpecId": null,
+      "category": "wudu_mistake",
+      "role": "comparison_incorrect",
+      "pairWith": "img.wudu.mistake_ankle_correct",
+      "verdict": "invalidating",
+      "marker": "cross",
+      "width": 1440,
+      "height": 1080,
+      "aspectRatio": "4:3",
+      "fileSizeBytes": null,
+      "alt": {
+        "so": "Khalad: biyuhu ma gaarin canqowga; canqowga qallalan ayaa la iftiimiyay.",
+        "en": "Incorrect: the water does not reach the ankle bone; the dry ankle is highlighted.",
+        "ar": "خطأ: لم يصل الماء إلى الكعب؛ الكعب الجاف مظلل."
+      },
+      "altReview": {
+        "so": "pending",
+        "en": "pending",
+        "ar": "pending"
+      },
+      "generationStatus": "missing",
+      "generator": null,
+      "aiVisualSelfCheck": null,
+      "visualReviewStatus": "pending",
+      "religiousReviewStatus": "pending",
+      "approvalStatus": "not_approved",
+      "review": {
+        "visualReviewer": null,
+        "religiousReviewer": null,
+        "approvedBy": null,
+        "approvalDate": null,
+        "notes": null
+      },
+      "mirrorInRtl": false,
+      "shipsInApp": true,
+      "bundled": false,
+      "note": null
+    },
+    {
+      "assetId": "img.wudu.mistake_heel_correct",
+      "fileName": "mistake_wudu_heel_correct.webp",
+      "filePath": "assets/images/wudu/mistakes/mistake_wudu_heel_correct.webp",
+      "format": "webp",
+      "moduleId": "wudu.module",
+      "contentIds": [
+        "wudu.mistake.heels_dry",
+        "wudu.step.wash_feet"
+      ],
+      "illustrationSpecId": "ill.wudu.heels.correct",
+      "category": "wudu_mistake",
+      "role": "comparison_correct",
+      "pairWith": "img.wudu.mistake_heel_incorrect",
+      "verdict": "invalidating",
+      "marker": "check",
+      "width": 1440,
+      "height": 1080,
+      "aspectRatio": "4:3",
+      "fileSizeBytes": null,
+      "alt": {
+        "so": "Sax: cidhibta waa qoyan tahay.",
+        "en": "Correct: the heel is wet.",
+        "ar": "صحيح: العقب مبلل."
+      },
+      "altReview": {
+        "so": "pending",
+        "en": "pending",
+        "ar": "pending"
+      },
+      "generationStatus": "missing",
+      "generator": null,
+      "aiVisualSelfCheck": null,
+      "visualReviewStatus": "pending",
+      "religiousReviewStatus": "pending",
+      "approvalStatus": "not_approved",
+      "review": {
+        "visualReviewer": null,
+        "religiousReviewer": null,
+        "approvedBy": null,
+        "approvalDate": null,
+        "notes": null
+      },
+      "mirrorInRtl": false,
+      "shipsInApp": true,
+      "bundled": false,
+      "note": null
+    },
+    {
+      "assetId": "img.wudu.mistake_heel_incorrect",
+      "fileName": "mistake_wudu_dry_heel.webp",
+      "filePath": "assets/images/wudu/mistakes/mistake_wudu_dry_heel.webp",
+      "format": "webp",
+      "moduleId": "wudu.module",
+      "contentIds": [
+        "wudu.mistake.heels_dry",
+        "wudu.step.wash_feet"
+      ],
+      "illustrationSpecId": "ill.wudu.heels.incorrect",
+      "category": "wudu_mistake",
+      "role": "comparison_incorrect",
+      "pairWith": "img.wudu.mistake_heel_correct",
+      "verdict": "invalidating",
+      "marker": "cross",
+      "width": 1440,
+      "height": 1080,
+      "aspectRatio": "4:3",
+      "fileSizeBytes": null,
+      "alt": {
+        "so": "Khalad: cidhibta oo qallalan ayaa la iftiimiyay.",
+        "en": "Incorrect: the dry heel is highlighted.",
+        "ar": "خطأ: العقب الجاف مظلل."
+      },
+      "altReview": {
+        "so": "pending",
+        "en": "pending",
+        "ar": "pending"
+      },
+      "generationStatus": "missing",
+      "generator": null,
+      "aiVisualSelfCheck": null,
+      "visualReviewStatus": "pending",
+      "religiousReviewStatus": "pending",
+      "approvalStatus": "not_approved",
+      "review": {
+        "visualReviewer": null,
+        "religiousReviewer": null,
+        "approvedBy": null,
+        "approvalDate": null,
+        "notes": null
+      },
+      "mirrorInRtl": false,
+      "shipsInApp": true,
+      "bundled": false,
+      "note": null
+    },
+    {
+      "assetId": "img.wudu.mistake_head_correct",
+      "fileName": "mistake_wudu_head_correct.webp",
+      "filePath": "assets/images/wudu/mistakes/mistake_wudu_head_correct.webp",
+      "format": "webp",
+      "moduleId": "wudu.module",
+      "contentIds": [
+        "wudu.mistake.head_not_wiped",
+        "wudu.step.wipe_head"
+      ],
+      "illustrationSpecId": "ill.wudu.head.correct",
+      "category": "wudu_mistake",
+      "role": "comparison_correct",
+      "pairWith": "img.wudu.mistake_head_incorrect",
+      "verdict": "invalidating",
+      "marker": "check",
+      "width": 1440,
+      "height": 1080,
+      "aspectRatio": "4:3",
+      "fileSizeBytes": null,
+      "alt": {
+        "so": "Sax: gacanta qoyan waxay taabanaysaa madaxa (timaha madaxa).",
+        "en": "Correct: the wet hand touches the head (the hair of the head).",
+        "ar": "صحيح: اليد المبللة تمسح الرأس (شعر الرأس)."
+      },
+      "altReview": {
+        "so": "pending",
+        "en": "pending",
+        "ar": "pending"
+      },
+      "generationStatus": "missing",
+      "generator": null,
+      "aiVisualSelfCheck": null,
+      "visualReviewStatus": "pending",
+      "religiousReviewStatus": "pending",
+      "approvalStatus": "not_approved",
+      "review": {
+        "visualReviewer": null,
+        "religiousReviewer": null,
+        "approvedBy": null,
+        "approvalDate": null,
+        "notes": null
+      },
+      "mirrorInRtl": false,
+      "shipsInApp": true,
+      "bundled": false,
+      "note": null
+    },
+    {
+      "assetId": "img.wudu.mistake_head_incorrect",
+      "fileName": "mistake_wudu_head_cap_only.webp",
+      "filePath": "assets/images/wudu/mistakes/mistake_wudu_head_cap_only.webp",
+      "format": "webp",
+      "moduleId": "wudu.module",
+      "contentIds": [
+        "wudu.mistake.head_not_wiped",
+        "wudu.step.wipe_head"
+      ],
+      "illustrationSpecId": "ill.wudu.head.incorrect",
+      "category": "wudu_mistake",
+      "role": "comparison_incorrect",
+      "pairWith": "img.wudu.mistake_head_correct",
+      "verdict": "invalidating",
+      "marker": "cross",
+      "width": 1440,
+      "height": 1080,
+      "aspectRatio": "4:3",
+      "fileSizeBytes": null,
+      "alt": {
+        "so": "Khalad: koofiyadda oo keliya ayaa la marsaday; madaxa lama taaban.",
+        "en": "Incorrect: only the cap is wiped; the head itself is not touched.",
+        "ar": "خطأ: مُسحت القلنسوة فقط ولم يُمسح الرأس نفسه."
+      },
+      "altReview": {
+        "so": "pending",
+        "en": "pending",
+        "ar": "pending"
+      },
+      "generationStatus": "missing",
+      "generator": null,
+      "aiVisualSelfCheck": null,
+      "visualReviewStatus": "pending",
+      "religiousReviewStatus": "pending",
+      "approvalStatus": "not_approved",
+      "review": {
+        "visualReviewer": null,
+        "religiousReviewer": null,
+        "approvedBy": null,
+        "approvalDate": null,
+        "notes": null
+      },
+      "mirrorInRtl": false,
+      "shipsInApp": true,
+      "bundled": false,
+      "note": null
+    },
+    {
+      "assetId": "img.wudu.mistake_barrier_correct",
+      "fileName": "mistake_wudu_nails_clean.webp",
+      "filePath": "assets/images/wudu/mistakes/mistake_wudu_nails_clean.webp",
+      "format": "webp",
+      "moduleId": "wudu.module",
+      "contentIds": [
+        "wudu.mistake.barrier"
+      ],
+      "illustrationSpecId": null,
+      "category": "wudu_mistake",
+      "role": "comparison_correct",
+      "pairWith": "img.wudu.mistake_barrier_incorrect",
+      "verdict": "invalidating",
+      "marker": "check",
+      "width": 1440,
+      "height": 1080,
+      "aspectRatio": "4:3",
+      "fileSizeBytes": null,
+      "alt": {
+        "so": "Sax: ciddiyaha way nadiif yihiin, biyuhuna maqaarka iyo ciddiyaha way gaaraan.",
+        "en": "Correct: the nails are clean and water reaches the skin and nails.",
+        "ar": "صحيح: الأظافر نظيفة والماء يصل إلى البشرة والأظافر."
+      },
+      "altReview": {
+        "so": "pending",
+        "en": "pending",
+        "ar": "pending"
+      },
+      "generationStatus": "missing",
+      "generator": null,
+      "aiVisualSelfCheck": null,
+      "visualReviewStatus": "pending",
+      "religiousReviewStatus": "pending",
+      "approvalStatus": "not_approved",
+      "review": {
+        "visualReviewer": null,
+        "religiousReviewer": null,
+        "approvedBy": null,
+        "approvalDate": null,
+        "notes": null
+      },
+      "mirrorInRtl": false,
+      "shipsInApp": true,
+      "bundled": false,
+      "note": null
+    },
+    {
+      "assetId": "img.wudu.mistake_barrier_incorrect",
+      "fileName": "mistake_wudu_nails_barrier.webp",
+      "filePath": "assets/images/wudu/mistakes/mistake_wudu_nails_barrier.webp",
+      "format": "webp",
+      "moduleId": "wudu.module",
+      "contentIds": [
+        "wudu.mistake.barrier"
+      ],
+      "illustrationSpecId": "ill.wudu.barrier.incorrect",
+      "category": "wudu_mistake",
+      "role": "comparison_incorrect",
+      "pairWith": "img.wudu.mistake_barrier_correct",
+      "verdict": "invalidating",
+      "marker": "cross",
+      "width": 1440,
+      "height": 1080,
+      "aspectRatio": "4:3",
+      "fileSizeBytes": null,
+      "alt": {
+        "so": "Khalad: rinji biyaha celiya ayaa ciddiyaha ku jira; waa la iftiimiyay.",
+        "en": "Incorrect: a water-blocking coating covers the nails and is highlighted.",
+        "ar": "خطأ: طبقة عازلة للماء تغطي الأظافر وهي مظللة."
+      },
+      "altReview": {
+        "so": "pending",
+        "en": "pending",
+        "ar": "pending"
+      },
+      "generationStatus": "missing",
+      "generator": null,
+      "aiVisualSelfCheck": null,
+      "visualReviewStatus": "pending",
+      "religiousReviewStatus": "pending",
+      "approvalStatus": "not_approved",
+      "review": {
+        "visualReviewer": null,
+        "religiousReviewer": null,
+        "approvedBy": null,
+        "approvalDate": null,
+        "notes": null
+      },
+      "mirrorInRtl": false,
+      "shipsInApp": true,
+      "bundled": false,
+      "note": null
+    },
+    {
+      "assetId": "img.wudu.mistake_water_correct",
+      "fileName": "mistake_wudu_water_moderate.webp",
+      "filePath": "assets/images/wudu/mistakes/mistake_wudu_water_moderate.webp",
+      "format": "webp",
+      "moduleId": "wudu.module",
+      "contentIds": [
+        "wudu.mistake.wasting_water"
+      ],
+      "illustrationSpecId": null,
+      "category": "wudu_mistake",
+      "role": "comparison_correct",
+      "pairWith": "img.wudu.mistake_water_incorrect",
+      "verdict": "disliked_only",
+      "marker": "check",
+      "width": 1440,
+      "height": 1080,
+      "aspectRatio": "4:3",
+      "fileSizeBytes": null,
+      "alt": {
+        "so": "Sax: biyo yar oo dhexdhexaad ah ayaa la isticmaalayaa.",
+        "en": "Correct: a modest stream of water is used.",
+        "ar": "صحيح: يُستعمل قدر معتدل من الماء."
+      },
+      "altReview": {
+        "so": "pending",
+        "en": "pending",
+        "ar": "pending"
+      },
+      "generationStatus": "missing",
+      "generator": null,
+      "aiVisualSelfCheck": null,
+      "visualReviewStatus": "pending",
+      "religiousReviewStatus": "pending",
+      "approvalStatus": "not_approved",
+      "review": {
+        "visualReviewer": null,
+        "religiousReviewer": null,
+        "approvedBy": null,
+        "approvalDate": null,
+        "notes": null
+      },
+      "mirrorInRtl": false,
+      "shipsInApp": true,
+      "bundled": false,
+      "note": null
+    },
+    {
+      "assetId": "img.wudu.mistake_water_incorrect",
+      "fileName": "mistake_wudu_water_wasted.webp",
+      "filePath": "assets/images/wudu/mistakes/mistake_wudu_water_wasted.webp",
+      "format": "webp",
+      "moduleId": "wudu.module",
+      "contentIds": [
+        "wudu.mistake.wasting_water"
+      ],
+      "illustrationSpecId": null,
+      "category": "wudu_mistake",
+      "role": "comparison_incorrect",
+      "pairWith": "img.wudu.mistake_water_correct",
+      "verdict": "disliked_only",
+      "marker": "caution",
+      "width": 1440,
+      "height": 1080,
+      "aspectRatio": "4:3",
+      "fileSizeBytes": null,
+      "alt": {
+        "so": "Makruuh (weysadu way ansaxaysaa): biyo badan oo khasaare ah ayaa qulqulaya. Calaamad digniin ah, ma aha calaamad baabi'in.",
+        "en": "Disliked (wudu remains valid): a strong stream of water is wasted. A caution marker, not an invalid marker.",
+        "ar": "مكروه (الوضوء صحيح): ماء كثير يُهدر. علامة تنبيه لا علامة بطلان."
+      },
+      "altReview": {
+        "so": "pending",
+        "en": "pending",
+        "ar": "pending"
+      },
+      "generationStatus": "missing",
+      "generator": null,
+      "aiVisualSelfCheck": null,
+      "visualReviewStatus": "pending",
+      "religiousReviewStatus": "pending",
+      "approvalStatus": "not_approved",
+      "review": {
+        "visualReviewer": null,
+        "religiousReviewer": null,
+        "approvedBy": null,
+        "approvalDate": null,
+        "notes": null
+      },
+      "mirrorInRtl": false,
+      "shipsInApp": true,
+      "bundled": false,
+      "note": null
+    },
+    {
+      "assetId": "img.salah.standing_before",
+      "fileName": "salah_standing_before.webp",
+      "filePath": "assets/images/salah/steps/salah_standing_before.webp",
+      "format": "webp",
+      "moduleId": "salah.module",
+      "contentIds": [
+        "salah.item.validity_conditions"
+      ],
+      "illustrationSpecId": null,
+      "category": "salah_step",
+      "role": "step",
+      "pairWith": null,
+      "verdict": null,
+      "marker": "none",
+      "width": 1440,
+      "height": 1080,
+      "aspectRatio": "4:3",
+      "fileSizeBytes": null,
+      "alt": {
+        "so": "Ninka oo qiblada u jeeda, si toosan u taagan, gacmaha dhinacyada, ka hor salaadda. Fallaadh ma jirto.",
+        "en": "The man facing the qibla, standing upright with arms at his sides, before the prayer. No arrows.",
+        "ar": "الرجل مستقبل القبلة، واقف منتصبًا ويداه إلى جانبيه، قبل الصلاة. لا أسهم."
+      },
+      "altReview": {
+        "so": "pending",
+        "en": "pending",
+        "ar": "pending"
+      },
+      "generationStatus": "missing",
+      "generator": null,
+      "aiVisualSelfCheck": null,
+      "visualReviewStatus": "pending",
+      "religiousReviewStatus": "pending",
+      "approvalStatus": "not_approved",
+      "review": {
+        "visualReviewer": null,
+        "religiousReviewer": null,
+        "approvedBy": null,
+        "approvalDate": null,
+        "notes": null
+      },
+      "mirrorInRtl": false,
+      "shipsInApp": true,
+      "bundled": false,
+      "note": null
+    },
+    {
+      "assetId": "img.salah.takbir",
+      "fileName": "salah_takbir.webp",
+      "filePath": "assets/images/salah/steps/salah_takbir.webp",
+      "format": "webp",
+      "moduleId": "salah.module",
+      "contentIds": [
+        "salah.action.takbiratul_ihram"
+      ],
+      "illustrationSpecId": "ill.salah.takbiratul_ihram.main",
+      "category": "salah_step",
+      "role": "step",
+      "pairWith": null,
+      "verdict": null,
+      "marker": "none",
+      "width": 1440,
+      "height": 1080,
+      "aspectRatio": "4:3",
+      "fileSizeBytes": null,
+      "alt": {
+        "so": "Takbiiratul-ihraam: labada gacmood oo garbaha la siman, suulasha u dhow jilibka dhegaha, calaacalaha qiblada u jeeda.",
+        "en": "Takbirat al-ihram: both hands raised to shoulder level, thumbs near the earlobes, palms facing the qibla.",
+        "ar": "تكبيرة الإحرام: اليدان مرفوعتان حذو المنكبين، والإبهامان قرب شحمتي الأذنين، والكفان نحو القبلة."
+      },
+      "altReview": {
+        "so": "pending",
+        "en": "pending",
+        "ar": "pending"
+      },
+      "generationStatus": "missing",
+      "generator": null,
+      "aiVisualSelfCheck": null,
+      "visualReviewStatus": "pending",
+      "religiousReviewStatus": "pending",
+      "approvalStatus": "not_approved",
+      "review": {
+        "visualReviewer": null,
+        "religiousReviewer": null,
+        "approvedBy": null,
+        "approvalDate": null,
+        "notes": null
+      },
+      "mirrorInRtl": false,
+      "shipsInApp": true,
+      "bundled": false,
+      "note": null
+    },
+    {
+      "assetId": "img.salah.raising_hands",
+      "fileName": "salah_raising_hands.webp",
+      "filePath": "assets/images/salah/steps/salah_raising_hands.webp",
+      "format": "webp",
+      "moduleId": "salah.module",
+      "contentIds": [
+        "salah.action.takbiratul_ihram",
+        "salah.item.hayat"
+      ],
+      "illustrationSpecId": null,
+      "category": "salah_step",
+      "role": "step",
+      "pairWith": null,
+      "verdict": null,
+      "marker": "none",
+      "width": 1440,
+      "height": 1080,
+      "aspectRatio": "4:3",
+      "fileSizeBytes": null,
+      "alt": {
+        "so": "Kor u qaadidda gacmaha: gacmaha oo dhinacyada ka kacaya ilaa garbaha. Fallaadho kor u socda oo gacan kasta ag yaal.",
+        "en": "Raising the hands: the hands rise from the sides to shoulder level. Upward arrows beside each hand.",
+        "ar": "رفع اليدين: ترتفع اليدان من الجانبين إلى حذو المنكبين. أسهم صاعدة بجانب كل يد."
+      },
+      "altReview": {
+        "so": "pending",
+        "en": "pending",
+        "ar": "pending"
+      },
+      "generationStatus": "missing",
+      "generator": null,
+      "aiVisualSelfCheck": null,
+      "visualReviewStatus": "pending",
+      "religiousReviewStatus": "pending",
+      "approvalStatus": "not_approved",
+      "review": {
+        "visualReviewer": null,
+        "religiousReviewer": null,
+        "approvedBy": null,
+        "approvalDate": null,
+        "notes": null
+      },
+      "mirrorInRtl": false,
+      "shipsInApp": true,
+      "bundled": false,
+      "note": null
+    },
+    {
+      "assetId": "img.salah.qiyam",
+      "fileName": "salah_qiyam.webp",
+      "filePath": "assets/images/salah/steps/salah_qiyam.webp",
+      "format": "webp",
+      "moduleId": "salah.module",
+      "contentIds": [
+        "salah.action.qiyam"
+      ],
+      "illustrationSpecId": "ill.salah.qiyam.main",
+      "category": "salah_step",
+      "role": "step",
+      "pairWith": null,
+      "verdict": null,
+      "marker": "none",
+      "width": 1440,
+      "height": 1080,
+      "aspectRatio": "4:3",
+      "fileSizeBytes": null,
+      "alt": {
+        "so": "Qiyaamka: si toosan u taagan, gacanta midig oo bidixda dul saaran laabta hoosteeda, indhuhu meesha sujuudda.",
+        "en": "Qiyam: standing upright, right hand over the left below the chest, eyes on the place of prostration.",
+        "ar": "القيام: الوقوف منتصبًا، اليد اليمنى فوق اليسرى تحت الصدر، والنظر إلى موضع السجود."
+      },
+      "altReview": {
+        "so": "pending",
+        "en": "pending",
+        "ar": "pending"
+      },
+      "generationStatus": "missing",
+      "generator": null,
+      "aiVisualSelfCheck": null,
+      "visualReviewStatus": "pending",
+      "religiousReviewStatus": "pending",
+      "approvalStatus": "not_approved",
+      "review": {
+        "visualReviewer": null,
+        "religiousReviewer": null,
+        "approvedBy": null,
+        "approvalDate": null,
+        "notes": null
+      },
+      "mirrorInRtl": false,
+      "shipsInApp": true,
+      "bundled": false,
+      "note": null
+    },
+    {
+      "assetId": "img.salah.hand_placement",
+      "fileName": "salah_hand_placement.webp",
+      "filePath": "assets/images/salah/steps/salah_hand_placement.webp",
+      "format": "webp",
+      "moduleId": "salah.module",
+      "contentIds": [
+        "salah.action.qiyam",
+        "salah.item.hayat"
+      ],
+      "illustrationSpecId": null,
+      "category": "salah_step",
+      "role": "step",
+      "pairWith": null,
+      "verdict": null,
+      "marker": "none",
+      "width": 1440,
+      "height": 1080,
+      "aspectRatio": "4:3",
+      "fileSizeBytes": null,
+      "alt": {
+        "so": "Gacmaha qiyaamka (dhow): gacanta midig oo qabsaneysa curcurka bidix, laabta hoosteeda iyo xundhurta korkeeda.",
+        "en": "Hands in qiyam (close-up): the right hand holding the left wrist, below the chest and above the navel.",
+        "ar": "اليدان في القيام (عن قرب): اليمنى قابضة على رسغ اليسرى، تحت الصدر وفوق السرة."
+      },
+      "altReview": {
+        "so": "pending",
+        "en": "pending",
+        "ar": "pending"
+      },
+      "generationStatus": "missing",
+      "generator": null,
+      "aiVisualSelfCheck": null,
+      "visualReviewStatus": "pending",
+      "religiousReviewStatus": "pending",
+      "approvalStatus": "not_approved",
+      "review": {
+        "visualReviewer": null,
+        "religiousReviewer": null,
+        "approvedBy": null,
+        "approvalDate": null,
+        "notes": null
+      },
+      "mirrorInRtl": false,
+      "shipsInApp": true,
+      "bundled": false,
+      "note": null
+    },
+    {
+      "assetId": "img.salah.ruku",
+      "fileName": "salah_ruku.webp",
+      "filePath": "assets/images/salah/steps/salah_ruku.webp",
+      "format": "webp",
+      "moduleId": "salah.module",
+      "contentIds": [
+        "salah.action.ruku"
+      ],
+      "illustrationSpecId": "ill.salah.ruku.main",
+      "category": "salah_step",
+      "role": "step",
+      "pairWith": null,
+      "verdict": null,
+      "marker": "none",
+      "width": 1440,
+      "height": 1080,
+      "aspectRatio": "4:3",
+      "fileSizeBytes": null,
+      "alt": {
+        "so": "Rukuuc: dhabarka iyo qoorta oo siman, calaacalaha jilbaha dul saaran, faraha kala furan. Fallaadh hore-hoos u socota.",
+        "en": "Ruku: back and neck level, palms on the knees, fingers spread. An arrow forward and down.",
+        "ar": "الركوع: الظهر والعنق مستويان، الكفان على الركبتين، والأصابع مفرّجة. سهم إلى الأمام والأسفل."
+      },
+      "altReview": {
+        "so": "pending",
+        "en": "pending",
+        "ar": "pending"
+      },
+      "generationStatus": "missing",
+      "generator": null,
+      "aiVisualSelfCheck": null,
+      "visualReviewStatus": "pending",
+      "religiousReviewStatus": "pending",
+      "approvalStatus": "not_approved",
+      "review": {
+        "visualReviewer": null,
+        "religiousReviewer": null,
+        "approvedBy": null,
+        "approvalDate": null,
+        "notes": null
+      },
+      "mirrorInRtl": false,
+      "shipsInApp": true,
+      "bundled": false,
+      "note": null
+    },
+    {
+      "assetId": "img.salah.rising_from_ruku",
+      "fileName": "salah_rising_from_ruku.webp",
+      "filePath": "assets/images/salah/steps/salah_rising_from_ruku.webp",
+      "format": "webp",
+      "moduleId": "salah.module",
+      "contentIds": [
+        "salah.action.itidal"
+      ],
+      "illustrationSpecId": null,
+      "category": "salah_step",
+      "role": "step",
+      "pairWith": null,
+      "verdict": null,
+      "marker": "none",
+      "width": 1440,
+      "height": 1080,
+      "aspectRatio": "4:3",
+      "fileSizeBytes": null,
+      "alt": {
+        "so": "Ka kicidda rukuuca: jirka oo toosaya, gacmaha garbaha la siman. Fallaadh kor u socota.",
+        "en": "Rising from ruku: the body straightening up, hands raised to shoulder level. An upward arrow.",
+        "ar": "الرفع من الركوع: الجسم يعتدل واليدان مرفوعتان حذو المنكبين. سهم صاعد."
+      },
+      "altReview": {
+        "so": "pending",
+        "en": "pending",
+        "ar": "pending"
+      },
+      "generationStatus": "missing",
+      "generator": null,
+      "aiVisualSelfCheck": null,
+      "visualReviewStatus": "pending",
+      "religiousReviewStatus": "pending",
+      "approvalStatus": "not_approved",
+      "review": {
+        "visualReviewer": null,
+        "religiousReviewer": null,
+        "approvedBy": null,
+        "approvalDate": null,
+        "notes": null
+      },
+      "mirrorInRtl": false,
+      "shipsInApp": true,
+      "bundled": false,
+      "note": null
+    },
+    {
+      "assetId": "img.salah.itidal",
+      "fileName": "salah_itidal.webp",
+      "filePath": "assets/images/salah/steps/salah_itidal.webp",
+      "format": "webp",
+      "moduleId": "salah.module",
+      "contentIds": [
+        "salah.action.itidal"
+      ],
+      "illustrationSpecId": "ill.salah.itidal.main",
+      "category": "salah_step",
+      "role": "step",
+      "pairWith": null,
+      "verdict": null,
+      "marker": "none",
+      "width": 1440,
+      "height": 1080,
+      "aspectRatio": "4:3",
+      "fileSizeBytes": null,
+      "alt": {
+        "so": "I'tidaal: si buuxda u toosan oo deggan, gacmaha dhinacyada.",
+        "en": "I'tidal: fully upright and still, arms at the sides.",
+        "ar": "الاعتدال: منتصب تمامًا مطمئن، واليدان إلى الجانبين."
+      },
+      "altReview": {
+        "so": "pending",
+        "en": "pending",
+        "ar": "pending"
+      },
+      "generationStatus": "missing",
+      "generator": null,
+      "aiVisualSelfCheck": null,
+      "visualReviewStatus": "pending",
+      "religiousReviewStatus": "pending",
+      "approvalStatus": "not_approved",
+      "review": {
+        "visualReviewer": null,
+        "religiousReviewer": null,
+        "approvedBy": null,
+        "approvalDate": null,
+        "notes": null
+      },
+      "mirrorInRtl": false,
+      "shipsInApp": true,
+      "bundled": false,
+      "note": null
+    },
+    {
+      "assetId": "img.salah.moving_to_sujud",
+      "fileName": "salah_moving_to_sujud.webp",
+      "filePath": "assets/images/salah/steps/salah_moving_to_sujud.webp",
+      "format": "webp",
+      "moduleId": "salah.module",
+      "contentIds": [
+        "salah.action.sujud_first"
+      ],
+      "illustrationSpecId": null,
+      "category": "salah_step",
+      "role": "step",
+      "pairWith": null,
+      "verdict": null,
+      "marker": "none",
+      "width": 1440,
+      "height": 1080,
+      "aspectRatio": "4:3",
+      "fileSizeBytes": null,
+      "alt": {
+        "so": "U degidda sujuudda: jilbaha marka hore, kadib gacmaha, kadibna wejiga. Fallaadh hoos u socota.",
+        "en": "Going down into sujud: knees first, then hands, then the face. A downward arrow.",
+        "ar": "الهوي إلى السجود: الركبتان أولًا ثم اليدان ثم الوجه. سهم نازل."
+      },
+      "altReview": {
+        "so": "pending",
+        "en": "pending",
+        "ar": "pending"
+      },
+      "generationStatus": "missing",
+      "generator": null,
+      "aiVisualSelfCheck": null,
+      "visualReviewStatus": "pending",
+      "religiousReviewStatus": "pending",
+      "approvalStatus": "not_approved",
+      "review": {
+        "visualReviewer": null,
+        "religiousReviewer": null,
+        "approvedBy": null,
+        "approvalDate": null,
+        "notes": null
+      },
+      "mirrorInRtl": false,
+      "shipsInApp": true,
+      "bundled": false,
+      "note": null
+    },
+    {
+      "assetId": "img.salah.sujud",
+      "fileName": "salah_sujud.webp",
+      "filePath": "assets/images/salah/steps/salah_sujud.webp",
+      "format": "webp",
+      "moduleId": "salah.module",
+      "contentIds": [
+        "salah.action.sujud_first",
+        "salah.action.sujud_second"
+      ],
+      "illustrationSpecId": "ill.salah.sujud.main",
+      "category": "salah_step",
+      "role": "step",
+      "pairWith": null,
+      "verdict": null,
+      "marker": "none",
+      "width": 1440,
+      "height": 1080,
+      "aspectRatio": "4:3",
+      "fileSizeBytes": null,
+      "alt": {
+        "so": "Sujuud: foodda iyo sanka dhulka, calaacalaha garbaha la siman, xusullada kor uga qaaday dhulka, jilbaha iyo faraha lugaha dhulka. Toddobada xubnood waa la calaamadeeyay.",
+        "en": "Sujud: forehead and nose on the ground, palms level with the shoulders, elbows raised off the ground, knees and toes on the ground. The seven parts are marked.",
+        "ar": "السجود: الجبهة والأنف على الأرض، الكفان حذو المنكبين، المرفقان مرفوعان عن الأرض، والركبتان وأطراف القدمين على الأرض. الأعضاء السبعة معلَّمة."
+      },
+      "altReview": {
+        "so": "pending",
+        "en": "pending",
+        "ar": "pending"
+      },
+      "generationStatus": "missing",
+      "generator": null,
+      "aiVisualSelfCheck": null,
+      "visualReviewStatus": "pending",
+      "religiousReviewStatus": "pending",
+      "approvalStatus": "not_approved",
+      "review": {
+        "visualReviewer": null,
+        "religiousReviewer": null,
+        "approvedBy": null,
+        "approvalDate": null,
+        "notes": null
+      },
+      "mirrorInRtl": false,
+      "shipsInApp": true,
+      "bundled": false,
+      "note": "Used for both the first and the second sujud (identical posture)."
+    },
+    {
+      "assetId": "img.salah.jalsa",
+      "fileName": "salah_jalsa.webp",
+      "filePath": "assets/images/salah/steps/salah_jalsa.webp",
+      "format": "webp",
+      "moduleId": "salah.module",
+      "contentIds": [
+        "salah.action.jalsa_between"
+      ],
+      "illustrationSpecId": "ill.salah.jalsa.main",
+      "category": "salah_step",
+      "role": "step",
+      "pairWith": null,
+      "verdict": null,
+      "marker": "none",
+      "width": 1440,
+      "height": 1080,
+      "aspectRatio": "4:3",
+      "fileSizeBytes": null,
+      "alt": {
+        "so": "Fadhiga labada sujuud (iftiraash): ku fadhiya cagta bidix, cagta midigna taagan, gacmaha bowdyaha dul saaran.",
+        "en": "Sitting between the two prostrations (iftirash): sitting on the left foot with the right foot upright, hands on the thighs.",
+        "ar": "الجلوس بين السجدتين (افتراش): الجلوس على القدم اليسرى ونصب اليمنى، واليدان على الفخذين."
+      },
+      "altReview": {
+        "so": "pending",
+        "en": "pending",
+        "ar": "pending"
+      },
+      "generationStatus": "missing",
+      "generator": null,
+      "aiVisualSelfCheck": null,
+      "visualReviewStatus": "pending",
+      "religiousReviewStatus": "pending",
+      "approvalStatus": "not_approved",
+      "review": {
+        "visualReviewer": null,
+        "religiousReviewer": null,
+        "approvedBy": null,
+        "approvalDate": null,
+        "notes": null
+      },
+      "mirrorInRtl": false,
+      "shipsInApp": true,
+      "bundled": false,
+      "note": null
+    },
+    {
+      "assetId": "img.salah.rising_next_rakah",
+      "fileName": "salah_rising_next_rakah.webp",
+      "filePath": "assets/images/salah/steps/salah_rising_next_rakah.webp",
+      "format": "webp",
+      "moduleId": "salah.module",
+      "contentIds": [
+        "salah.action.jalsat_istiraha"
+      ],
+      "illustrationSpecId": null,
+      "category": "salah_step",
+      "role": "step",
+      "pairWith": null,
+      "verdict": null,
+      "marker": "none",
+      "width": 1440,
+      "height": 1080,
+      "aspectRatio": "4:3",
+      "fileSizeBytes": null,
+      "alt": {
+        "so": "U kicidda rakaca xiga: fadhi gaaban (fadhiga nasashada), kadib kicid iyadoo gacmaha dhulka lagu tiirsanayo. Fallaadh kor u socota.",
+        "en": "Rising for the next rak'ah: a brief sitting of rest, then standing up supported by the hands on the ground. An upward arrow.",
+        "ar": "القيام إلى الركعة التالية: جلسة استراحة قصيرة ثم القيام معتمدًا بيديه على الأرض. سهم صاعد."
+      },
+      "altReview": {
+        "so": "pending",
+        "en": "pending",
+        "ar": "pending"
+      },
+      "generationStatus": "missing",
+      "generator": null,
+      "aiVisualSelfCheck": null,
+      "visualReviewStatus": "pending",
+      "religiousReviewStatus": "pending",
+      "approvalStatus": "not_approved",
+      "review": {
+        "visualReviewer": null,
+        "religiousReviewer": null,
+        "approvedBy": null,
+        "approvalDate": null,
+        "notes": null
+      },
+      "mirrorInRtl": false,
+      "shipsInApp": true,
+      "bundled": false,
+      "note": null
+    },
+    {
+      "assetId": "img.salah.tashahhud_first",
+      "fileName": "salah_tashahhud_first.webp",
+      "filePath": "assets/images/salah/steps/salah_tashahhud_first.webp",
+      "format": "webp",
+      "moduleId": "salah.module",
+      "contentIds": [
+        "salah.action.first_tashahhud"
+      ],
+      "illustrationSpecId": "ill.salah.tashahhud_first.main",
+      "category": "salah_step",
+      "role": "step",
+      "pairWith": null,
+      "verdict": null,
+      "marker": "none",
+      "width": 1440,
+      "height": 1080,
+      "aspectRatio": "4:3",
+      "fileSizeBytes": null,
+      "alt": {
+        "so": "Tashahhudka koowaad: fadhiga iftiraash, farta murdisada midig oo kor u taagan. Fallaadh yar oo farta ag taal.",
+        "en": "First tashahhud: iftirash sitting with the right index finger raised. A small arrow by the finger.",
+        "ar": "التشهد الأول: جلسة الافتراش مع رفع السبابة اليمنى. سهم صغير بجوار الإصبع."
+      },
+      "altReview": {
+        "so": "pending",
+        "en": "pending",
+        "ar": "pending"
+      },
+      "generationStatus": "missing",
+      "generator": null,
+      "aiVisualSelfCheck": null,
+      "visualReviewStatus": "pending",
+      "religiousReviewStatus": "pending",
+      "approvalStatus": "not_approved",
+      "review": {
+        "visualReviewer": null,
+        "religiousReviewer": null,
+        "approvedBy": null,
+        "approvalDate": null,
+        "notes": null
+      },
+      "mirrorInRtl": false,
+      "shipsInApp": true,
+      "bundled": false,
+      "note": null
+    },
+    {
+      "assetId": "img.salah.iftirash",
+      "fileName": "salah_iftirash.webp",
+      "filePath": "assets/images/salah/steps/salah_iftirash.webp",
+      "format": "webp",
+      "moduleId": "salah.module",
+      "contentIds": [
+        "salah.action.jalsa_between",
+        "salah.action.first_tashahhud"
+      ],
+      "illustrationSpecId": null,
+      "category": "salah_step",
+      "role": "step",
+      "pairWith": null,
+      "verdict": null,
+      "marker": "none",
+      "width": 1440,
+      "height": 1080,
+      "aspectRatio": "4:3",
+      "fileSizeBytes": null,
+      "alt": {
+        "so": "Fadhiga iftiraash (dhow, gadaal laga eegay): cagta bidix oo dhulka la dhigay oo lagu fadhiyo, cagta midig oo taagan, faraheeduna qiblada u jeedaan.",
+        "en": "Iftirash sitting (close-up from behind): the left foot laid flat and sat upon, the right foot upright with its toes toward the qibla.",
+        "ar": "جلسة الافتراش (عن قرب من الخلف): القدم اليسرى مفروشة يُجلس عليها، واليمنى منصوبة وأصابعها نحو القبلة."
+      },
+      "altReview": {
+        "so": "pending",
+        "en": "pending",
+        "ar": "pending"
+      },
+      "generationStatus": "missing",
+      "generator": null,
+      "aiVisualSelfCheck": null,
+      "visualReviewStatus": "pending",
+      "religiousReviewStatus": "pending",
+      "approvalStatus": "not_approved",
+      "review": {
+        "visualReviewer": null,
+        "religiousReviewer": null,
+        "approvedBy": null,
+        "approvalDate": null,
+        "notes": null
+      },
+      "mirrorInRtl": false,
+      "shipsInApp": true,
+      "bundled": false,
+      "note": null
+    },
+    {
+      "assetId": "img.salah.tawarruk",
+      "fileName": "salah_tawarruk.webp",
+      "filePath": "assets/images/salah/steps/salah_tawarruk.webp",
+      "format": "webp",
+      "moduleId": "salah.module",
+      "contentIds": [
+        "salah.action.final_sitting"
+      ],
+      "illustrationSpecId": null,
+      "category": "salah_step",
+      "role": "step",
+      "pairWith": null,
+      "verdict": null,
+      "marker": "none",
+      "width": 1440,
+      "height": 1080,
+      "aspectRatio": "4:3",
+      "fileSizeBytes": null,
+      "alt": {
+        "so": "Fadhiga tawarruk: lugta bidix oo laga soo saaray dhinaca midig hoostiisa, sintuna dhulka saaran tahay, cagta midig oo taagan. Fallaadh muujinaysa cagta bidix oo soo baxaysa.",
+        "en": "Tawarruk sitting: the left foot brought out under the right side, the seat on the ground, the right foot upright. An arrow shows the left foot coming out.",
+        "ar": "جلسة التورك: إخراج القدم اليسرى من تحت الجانب الأيمن، والمقعدة على الأرض، ونصب اليمنى. سهم يبين خروج القدم اليسرى."
+      },
+      "altReview": {
+        "so": "pending",
+        "en": "pending",
+        "ar": "pending"
+      },
+      "generationStatus": "missing",
+      "generator": null,
+      "aiVisualSelfCheck": null,
+      "visualReviewStatus": "pending",
+      "religiousReviewStatus": "pending",
+      "approvalStatus": "not_approved",
+      "review": {
+        "visualReviewer": null,
+        "religiousReviewer": null,
+        "approvedBy": null,
+        "approvalDate": null,
+        "notes": null
+      },
+      "mirrorInRtl": false,
+      "shipsInApp": true,
+      "bundled": false,
+      "note": null
+    },
+    {
+      "assetId": "img.salah.tashahhud_final",
+      "fileName": "salah_tashahhud_final.webp",
+      "filePath": "assets/images/salah/steps/salah_tashahhud_final.webp",
+      "format": "webp",
+      "moduleId": "salah.module",
+      "contentIds": [
+        "salah.action.final_tashahhud",
+        "salah.action.salawat_final"
+      ],
+      "illustrationSpecId": "ill.salah.tashahhud_final.main",
+      "category": "salah_step",
+      "role": "step",
+      "pairWith": null,
+      "verdict": null,
+      "marker": "none",
+      "width": 1440,
+      "height": 1080,
+      "aspectRatio": "4:3",
+      "fileSizeBytes": null,
+      "alt": {
+        "so": "Tashahhudka dambe: fadhiga tawarruk, farta murdisada midig oo kor u taagan.",
+        "en": "Final tashahhud: tawarruk sitting with the right index finger raised.",
+        "ar": "التشهد الأخير: جلسة التورك مع رفع السبابة اليمنى."
+      },
+      "altReview": {
+        "so": "pending",
+        "en": "pending",
+        "ar": "pending"
+      },
+      "generationStatus": "missing",
+      "generator": null,
+      "aiVisualSelfCheck": null,
+      "visualReviewStatus": "pending",
+      "religiousReviewStatus": "pending",
+      "approvalStatus": "not_approved",
+      "review": {
+        "visualReviewer": null,
+        "religiousReviewer": null,
+        "approvedBy": null,
+        "approvalDate": null,
+        "notes": null
+      },
+      "mirrorInRtl": false,
+      "shipsInApp": true,
+      "bundled": false,
+      "note": null
+    },
+    {
+      "assetId": "img.salah.qunut",
+      "fileName": "salah_qunut.webp",
+      "filePath": "assets/images/salah/steps/salah_qunut.webp",
+      "format": "webp",
+      "moduleId": "salah.module",
+      "contentIds": [
+        "salah.action.qunut"
+      ],
+      "illustrationSpecId": "ill.salah.qunut.main",
+      "category": "salah_step",
+      "role": "step",
+      "pairWith": null,
+      "verdict": null,
+      "marker": "none",
+      "width": 1440,
+      "height": 1080,
+      "aspectRatio": "4:3",
+      "fileSizeBytes": null,
+      "alt": {
+        "so": "Qunuutka Subaxa: i'tidaalka rakaca labaad, gacmaha kor u qaaday, calaacalaha kor u jeeda.",
+        "en": "Fajr qunut: in the i'tidal of the second rak'ah, hands raised with palms facing upward.",
+        "ar": "قنوت الفجر: في اعتدال الركعة الثانية، اليدان مرفوعتان والكفان إلى السماء."
+      },
+      "altReview": {
+        "so": "pending",
+        "en": "pending",
+        "ar": "pending"
+      },
+      "generationStatus": "missing",
+      "generator": null,
+      "aiVisualSelfCheck": null,
+      "visualReviewStatus": "pending",
+      "religiousReviewStatus": "pending",
+      "approvalStatus": "not_approved",
+      "review": {
+        "visualReviewer": null,
+        "religiousReviewer": null,
+        "approvedBy": null,
+        "approvalDate": null,
+        "notes": null
+      },
+      "mirrorInRtl": false,
+      "shipsInApp": true,
+      "bundled": false,
+      "note": null
+    },
+    {
+      "assetId": "img.salah.taslim_right",
+      "fileName": "salah_taslim_right.webp",
+      "filePath": "assets/images/salah/steps/salah_taslim_right.webp",
+      "format": "webp",
+      "moduleId": "salah.module",
+      "contentIds": [
+        "salah.action.taslim_first"
+      ],
+      "illustrationSpecId": "ill.salah.taslim.main",
+      "category": "salah_step",
+      "role": "step",
+      "pairWith": null,
+      "verdict": null,
+      "marker": "none",
+      "width": 1440,
+      "height": 1080,
+      "aspectRatio": "4:3",
+      "fileSizeBytes": null,
+      "alt": {
+        "so": "Salaanta midig: madaxa oo midig u jeedsaday ilaa dhabanka laga arko. Fallaadh qalloocan oo midig u socota.",
+        "en": "Taslim to the right: the head turned right until the cheek can be seen. A curved arrow to the right.",
+        "ar": "التسليم إلى اليمين: يلتفت الرأس يمينًا حتى يُرى الخد. سهم منحنٍ إلى اليمين."
+      },
+      "altReview": {
+        "so": "pending",
+        "en": "pending",
+        "ar": "pending"
+      },
+      "generationStatus": "missing",
+      "generator": null,
+      "aiVisualSelfCheck": null,
+      "visualReviewStatus": "pending",
+      "religiousReviewStatus": "pending",
+      "approvalStatus": "not_approved",
+      "review": {
+        "visualReviewer": null,
+        "religiousReviewer": null,
+        "approvedBy": null,
+        "approvalDate": null,
+        "notes": null
+      },
+      "mirrorInRtl": false,
+      "shipsInApp": true,
+      "bundled": false,
+      "note": null
+    },
+    {
+      "assetId": "img.salah.taslim_left",
+      "fileName": "salah_taslim_left.webp",
+      "filePath": "assets/images/salah/steps/salah_taslim_left.webp",
+      "format": "webp",
+      "moduleId": "salah.module",
+      "contentIds": [
+        "salah.action.taslim_second"
+      ],
+      "illustrationSpecId": "ill.salah.taslim.main",
+      "category": "salah_step",
+      "role": "step",
+      "pairWith": null,
+      "verdict": null,
+      "marker": "none",
+      "width": 1440,
+      "height": 1080,
+      "aspectRatio": "4:3",
+      "fileSizeBytes": null,
+      "alt": {
+        "so": "Salaanta bidix: madaxa oo bidix u jeedsaday ilaa dhabanka laga arko. Fallaadh qalloocan oo bidix u socota.",
+        "en": "Taslim to the left: the head turned left until the cheek can be seen. A curved arrow to the left.",
+        "ar": "التسليم إلى اليسار: يلتفت الرأس يسارًا حتى يُرى الخد. سهم منحنٍ إلى اليسار."
+      },
+      "altReview": {
+        "so": "pending",
+        "en": "pending",
+        "ar": "pending"
+      },
+      "generationStatus": "missing",
+      "generator": null,
+      "aiVisualSelfCheck": null,
+      "visualReviewStatus": "pending",
+      "religiousReviewStatus": "pending",
+      "approvalStatus": "not_approved",
+      "review": {
+        "visualReviewer": null,
+        "religiousReviewer": null,
+        "approvedBy": null,
+        "approvalDate": null,
+        "notes": null
+      },
+      "mirrorInRtl": false,
+      "shipsInApp": true,
+      "bundled": false,
+      "note": null
+    },
+    {
+      "assetId": "img.salah.sujud_sahw",
+      "fileName": "salah_sujud_sahw.webp",
+      "filePath": "assets/images/salah/steps/salah_sujud_sahw.webp",
+      "format": "webp",
+      "moduleId": "salah.module",
+      "contentIds": [
+        "salah.guide.sahw",
+        "salah.sahw.step.first_sujud",
+        "salah.sahw.step.second_sujud"
+      ],
+      "illustrationSpecId": null,
+      "category": "salah_step",
+      "role": "step",
+      "pairWith": null,
+      "verdict": null,
+      "marker": "none",
+      "width": 1440,
+      "height": 1080,
+      "aspectRatio": "4:3",
+      "fileSizeBytes": null,
+      "alt": {
+        "so": "Sujuudda sahwiga: tashahhudka dambe kadib, laba sujuud oo uu dhexeeyo fadhi, kadibna salaan. Fallaadho is xiga.",
+        "en": "Sujud al-sahw: after the final tashahhud, two prostrations with a sitting between them, then taslim. Arrows in sequence.",
+        "ar": "سجود السهو: بعد التشهد الأخير سجدتان بينهما جلسة ثم التسليم. أسهم متتابعة."
+      },
+      "altReview": {
+        "so": "pending",
+        "en": "pending",
+        "ar": "pending"
+      },
+      "generationStatus": "missing",
+      "generator": null,
+      "aiVisualSelfCheck": null,
+      "visualReviewStatus": "pending",
+      "religiousReviewStatus": "pending",
+      "approvalStatus": "not_approved",
+      "review": {
+        "visualReviewer": null,
+        "religiousReviewer": null,
+        "approvedBy": null,
+        "approvalDate": null,
+        "notes": null
+      },
+      "mirrorInRtl": false,
+      "shipsInApp": true,
+      "bundled": false,
+      "note": null
+    },
+    {
+      "assetId": "img.salah.index_finger",
+      "fileName": "salah_index_finger.webp",
+      "filePath": "assets/images/salah/details/salah_index_finger.webp",
+      "format": "webp",
+      "moduleId": "salah.module",
+      "contentIds": [
+        "salah.action.final_tashahhud",
+        "salah.action.first_tashahhud"
+      ],
+      "illustrationSpecId": null,
+      "category": "salah_detail",
+      "role": "detail",
+      "pairWith": null,
+      "verdict": null,
+      "marker": "none",
+      "width": 1440,
+      "height": 1080,
+      "aspectRatio": "4:3",
+      "fileSizeBytes": null,
+      "alt": {
+        "so": "Farta murdisada (dhow): gacanta midig oo xiran farta murdisada mooyee oo kor u taagan; gacanta bidix oo bowdada dul fidsan.",
+        "en": "Index finger (close-up): the right hand closed except the index finger, which is raised; the left hand flat on the thigh.",
+        "ar": "السبابة (عن قرب): اليد اليمنى مقبوضة إلا السبابة مرفوعة؛ واليسرى مبسوطة على الفخذ."
+      },
+      "altReview": {
+        "so": "pending",
+        "en": "pending",
+        "ar": "pending"
+      },
+      "generationStatus": "missing",
+      "generator": null,
+      "aiVisualSelfCheck": null,
+      "visualReviewStatus": "pending",
+      "religiousReviewStatus": "pending",
+      "approvalStatus": "not_approved",
+      "review": {
+        "visualReviewer": null,
+        "religiousReviewer": null,
+        "approvedBy": null,
+        "approvalDate": null,
+        "notes": null
+      },
+      "mirrorInRtl": false,
+      "shipsInApp": true,
+      "bundled": false,
+      "note": null
+    },
+    {
+      "assetId": "img.salah.detail_ruku_hands",
+      "fileName": "salah_detail_ruku_hands.webp",
+      "filePath": "assets/images/salah/details/salah_detail_ruku_hands.webp",
+      "format": "webp",
+      "moduleId": "salah.module",
+      "contentIds": [
+        "salah.action.ruku"
+      ],
+      "illustrationSpecId": null,
+      "category": "salah_detail",
+      "role": "detail",
+      "pairWith": null,
+      "verdict": null,
+      "marker": "none",
+      "width": 1440,
+      "height": 1080,
+      "aspectRatio": "4:3",
+      "fileSizeBytes": null,
+      "alt": {
+        "so": "Gacmaha rukuuca (dhow): calaacalaha jilbaha qabsanaya, faraha kala furan.",
+        "en": "Hands in ruku (close-up): palms gripping the knees, fingers spread.",
+        "ar": "اليدان في الركوع (عن قرب): الكفان قابضتان على الركبتين، والأصابع مفرّجة."
+      },
+      "altReview": {
+        "so": "pending",
+        "en": "pending",
+        "ar": "pending"
+      },
+      "generationStatus": "missing",
+      "generator": null,
+      "aiVisualSelfCheck": null,
+      "visualReviewStatus": "pending",
+      "religiousReviewStatus": "pending",
+      "approvalStatus": "not_approved",
+      "review": {
+        "visualReviewer": null,
+        "religiousReviewer": null,
+        "approvedBy": null,
+        "approvalDate": null,
+        "notes": null
+      },
+      "mirrorInRtl": false,
+      "shipsInApp": true,
+      "bundled": false,
+      "note": null
+    },
+    {
+      "assetId": "img.salah.detail_sujud_hands",
+      "fileName": "salah_detail_sujud_hands.webp",
+      "filePath": "assets/images/salah/details/salah_detail_sujud_hands.webp",
+      "format": "webp",
+      "moduleId": "salah.module",
+      "contentIds": [
+        "salah.action.sujud_first"
+      ],
+      "illustrationSpecId": null,
+      "category": "salah_detail",
+      "role": "detail",
+      "pairWith": null,
+      "verdict": null,
+      "marker": "none",
+      "width": 1440,
+      "height": 1080,
+      "aspectRatio": "4:3",
+      "fileSizeBytes": null,
+      "alt": {
+        "so": "Gacmaha sujuudda (dhow): calaacalaha dhulka fidsan, garbaha la siman, faraha isku dhegsan oo qiblada u jeeda.",
+        "en": "Hands in sujud (close-up): palms flat on the ground level with the shoulders, fingers together pointing to the qibla.",
+        "ar": "اليدان في السجود (عن قرب): الكفان مبسوطتان على الأرض حذو المنكبين، والأصابع مضمومة نحو القبلة."
+      },
+      "altReview": {
+        "so": "pending",
+        "en": "pending",
+        "ar": "pending"
+      },
+      "generationStatus": "missing",
+      "generator": null,
+      "aiVisualSelfCheck": null,
+      "visualReviewStatus": "pending",
+      "religiousReviewStatus": "pending",
+      "approvalStatus": "not_approved",
+      "review": {
+        "visualReviewer": null,
+        "religiousReviewer": null,
+        "approvedBy": null,
+        "approvalDate": null,
+        "notes": null
+      },
+      "mirrorInRtl": false,
+      "shipsInApp": true,
+      "bundled": false,
+      "note": null
+    },
+    {
+      "assetId": "img.salah.detail_sujud_toes",
+      "fileName": "salah_detail_sujud_toes.webp",
+      "filePath": "assets/images/salah/details/salah_detail_sujud_toes.webp",
+      "format": "webp",
+      "moduleId": "salah.module",
+      "contentIds": [
+        "salah.action.sujud_first",
+        "salah.mistake.feet_lifted"
+      ],
+      "illustrationSpecId": null,
+      "category": "salah_detail",
+      "role": "detail",
+      "pairWith": null,
+      "verdict": null,
+      "marker": "none",
+      "width": 1440,
+      "height": 1080,
+      "aspectRatio": "4:3",
+      "fileSizeBytes": null,
+      "alt": {
+        "so": "Cagaha sujuudda (dhow): faraha lugaha oo laablaaban, calooshoodu dhulka saaran tahay, qiblada u jeeda.",
+        "en": "Feet in sujud (close-up): toes bent with their undersides on the ground, pointing to the qibla.",
+        "ar": "القدمان في السجود (عن قرب): أصابع القدمين منثنية وبطونها على الأرض متجهة إلى القبلة."
+      },
+      "altReview": {
+        "so": "pending",
+        "en": "pending",
+        "ar": "pending"
+      },
+      "generationStatus": "missing",
+      "generator": null,
+      "aiVisualSelfCheck": null,
+      "visualReviewStatus": "pending",
+      "religiousReviewStatus": "pending",
+      "approvalStatus": "not_approved",
+      "review": {
+        "visualReviewer": null,
+        "religiousReviewer": null,
+        "approvedBy": null,
+        "approvalDate": null,
+        "notes": null
+      },
+      "mirrorInRtl": false,
+      "shipsInApp": true,
+      "bundled": false,
+      "note": null
+    },
+    {
+      "assetId": "img.salah.detail_sujud_knees",
+      "fileName": "salah_detail_sujud_knees.webp",
+      "filePath": "assets/images/salah/details/salah_detail_sujud_knees.webp",
+      "format": "webp",
+      "moduleId": "salah.module",
+      "contentIds": [
+        "salah.action.sujud_first"
+      ],
+      "illustrationSpecId": null,
+      "category": "salah_detail",
+      "role": "detail",
+      "pairWith": null,
+      "verdict": null,
+      "marker": "none",
+      "width": 1440,
+      "height": 1080,
+      "aspectRatio": "4:3",
+      "fileSizeBytes": null,
+      "alt": {
+        "so": "Jilbaha sujuudda (dhow): labada jilib oo dhulka saaran.",
+        "en": "Knees in sujud (close-up): both knees resting on the ground.",
+        "ar": "الركبتان في السجود (عن قرب): الركبتان على الأرض."
+      },
+      "altReview": {
+        "so": "pending",
+        "en": "pending",
+        "ar": "pending"
+      },
+      "generationStatus": "missing",
+      "generator": null,
+      "aiVisualSelfCheck": null,
+      "visualReviewStatus": "pending",
+      "religiousReviewStatus": "pending",
+      "approvalStatus": "not_approved",
+      "review": {
+        "visualReviewer": null,
+        "religiousReviewer": null,
+        "approvedBy": null,
+        "approvalDate": null,
+        "notes": null
+      },
+      "mirrorInRtl": false,
+      "shipsInApp": true,
+      "bundled": false,
+      "note": "The sunnah spacing between knees/feet is left to the scholar; do not depict a specific distance until confirmed."
+    },
+    {
+      "assetId": "img.salah.detail_sujud_forehead",
+      "fileName": "salah_detail_sujud_forehead.webp",
+      "filePath": "assets/images/salah/details/salah_detail_sujud_forehead.webp",
+      "format": "webp",
+      "moduleId": "salah.module",
+      "contentIds": [
+        "salah.action.sujud_first",
+        "salah.mistake.forehead_covered"
+      ],
+      "illustrationSpecId": null,
+      "category": "salah_detail",
+      "role": "detail",
+      "pairWith": null,
+      "verdict": null,
+      "marker": "none",
+      "width": 1440,
+      "height": 1080,
+      "aspectRatio": "4:3",
+      "fileSizeBytes": null,
+      "alt": {
+        "so": "Foodda iyo sanka (dhow): foodda qaawan oo dhulka taabata, sankuna dhulka.",
+        "en": "Forehead and nose (close-up): the bare forehead touching the ground, the nose on the ground.",
+        "ar": "الجبهة والأنف (عن قرب): الجبهة مكشوفة على الأرض، والأنف على الأرض."
+      },
+      "altReview": {
+        "so": "pending",
+        "en": "pending",
+        "ar": "pending"
+      },
+      "generationStatus": "missing",
+      "generator": null,
+      "aiVisualSelfCheck": null,
+      "visualReviewStatus": "pending",
+      "religiousReviewStatus": "pending",
+      "approvalStatus": "not_approved",
+      "review": {
+        "visualReviewer": null,
+        "religiousReviewer": null,
+        "approvedBy": null,
+        "approvalDate": null,
+        "notes": null
+      },
+      "mirrorInRtl": false,
+      "shipsInApp": true,
+      "bundled": false,
+      "note": null
+    },
+    {
+      "assetId": "img.salah.detail_sujud_elbows",
+      "fileName": "salah_detail_sujud_elbows.webp",
+      "filePath": "assets/images/salah/details/salah_detail_sujud_elbows.webp",
+      "format": "webp",
+      "moduleId": "salah.module",
+      "contentIds": [
+        "salah.action.sujud_first"
+      ],
+      "illustrationSpecId": null,
+      "category": "salah_detail",
+      "role": "detail",
+      "pairWith": null,
+      "verdict": null,
+      "marker": "none",
+      "width": 1440,
+      "height": 1080,
+      "aspectRatio": "4:3",
+      "fileSizeBytes": null,
+      "alt": {
+        "so": "Xusullada sujuudda (dhow, ragga): xusullada dhulka kor uga qaaday oo dhinacyada ka fogeeyay.",
+        "en": "Elbows in sujud (close-up, men): elbows lifted off the ground and held away from the sides.",
+        "ar": "المرفقان في السجود (عن قرب، للرجال): المرفقان مرفوعان عن الأرض ومتجافيان عن الجنبين."
+      },
+      "altReview": {
+        "so": "pending",
+        "en": "pending",
+        "ar": "pending"
+      },
+      "generationStatus": "missing",
+      "generator": null,
+      "aiVisualSelfCheck": null,
+      "visualReviewStatus": "pending",
+      "religiousReviewStatus": "pending",
+      "approvalStatus": "not_approved",
+      "review": {
+        "visualReviewer": null,
+        "religiousReviewer": null,
+        "approvedBy": null,
+        "approvalDate": null,
+        "notes": null
+      },
+      "mirrorInRtl": false,
+      "shipsInApp": true,
+      "bundled": false,
+      "note": "Men's form. The women's form differs (D-04) and needs its own asset after review."
+    },
+    {
+      "assetId": "img.salah.detail_sujud_contact",
+      "fileName": "salah_detail_sujud_contact.webp",
+      "filePath": "assets/images/salah/details/salah_detail_sujud_contact.webp",
+      "format": "webp",
+      "moduleId": "salah.module",
+      "contentIds": [
+        "salah.action.sujud_first",
+        "salah.item.pillars"
+      ],
+      "illustrationSpecId": null,
+      "category": "salah_detail",
+      "role": "detail",
+      "pairWith": null,
+      "verdict": null,
+      "marker": "none",
+      "width": 1440,
+      "height": 1080,
+      "aspectRatio": "4:3",
+      "fileSizeBytes": null,
+      "alt": {
+        "so": "Toddobada xubnood ee sujuudda: foodda (iyo sanka), labada calaacal, labada jilib iyo faraha labada lugood — mid kasta waa la iftiimiyay.",
+        "en": "The seven parts of sujud: forehead (with nose), two palms, two knees and the toes of both feet — each highlighted.",
+        "ar": "أعضاء السجود السبعة: الجبهة (مع الأنف) والكفان والركبتان وأطراف القدمين — كل منها مظلل."
+      },
+      "altReview": {
+        "so": "pending",
+        "en": "pending",
+        "ar": "pending"
+      },
+      "generationStatus": "missing",
+      "generator": null,
+      "aiVisualSelfCheck": null,
+      "visualReviewStatus": "pending",
+      "religiousReviewStatus": "pending",
+      "approvalStatus": "not_approved",
+      "review": {
+        "visualReviewer": null,
+        "religiousReviewer": null,
+        "approvedBy": null,
+        "approvalDate": null,
+        "notes": null
+      },
+      "mirrorInRtl": false,
+      "shipsInApp": true,
+      "bundled": false,
+      "note": null
+    },
+    {
+      "assetId": "img.salah.mistake_gaze_correct",
+      "fileName": "mistake_salah_gaze_correct.webp",
+      "filePath": "assets/images/salah/mistakes/mistake_salah_gaze_correct.webp",
+      "format": "webp",
+      "moduleId": "salah.module",
+      "contentIds": [
+        "salah.mistake.looking_around",
+        "salah.action.qiyam"
+      ],
+      "illustrationSpecId": null,
+      "category": "salah_mistake",
+      "role": "comparison_correct",
+      "pairWith": "img.salah.mistake_gaze_incorrect",
+      "verdict": "disliked_only",
+      "marker": "check",
+      "width": 1440,
+      "height": 1080,
+      "aspectRatio": "4:3",
+      "fileSizeBytes": null,
+      "alt": {
+        "so": "Sax: indhuhu meesha sujuudda ayay eegayaan.",
+        "en": "Correct: the eyes look at the place of prostration.",
+        "ar": "صحيح: النظر إلى موضع السجود."
+      },
+      "altReview": {
+        "so": "pending",
+        "en": "pending",
+        "ar": "pending"
+      },
+      "generationStatus": "missing",
+      "generator": null,
+      "aiVisualSelfCheck": null,
+      "visualReviewStatus": "pending",
+      "religiousReviewStatus": "pending",
+      "approvalStatus": "not_approved",
+      "review": {
+        "visualReviewer": null,
+        "religiousReviewer": null,
+        "approvedBy": null,
+        "approvalDate": null,
+        "notes": null
+      },
+      "mirrorInRtl": false,
+      "shipsInApp": true,
+      "bundled": false,
+      "note": null
+    },
+    {
+      "assetId": "img.salah.mistake_gaze_incorrect",
+      "fileName": "mistake_salah_gaze_looking_around.webp",
+      "filePath": "assets/images/salah/mistakes/mistake_salah_gaze_looking_around.webp",
+      "format": "webp",
+      "moduleId": "salah.module",
+      "contentIds": [
+        "salah.mistake.looking_around",
+        "salah.action.qiyam"
+      ],
+      "illustrationSpecId": null,
+      "category": "salah_mistake",
+      "role": "comparison_incorrect",
+      "pairWith": "img.salah.mistake_gaze_correct",
+      "verdict": "disliked_only",
+      "marker": "caution",
+      "width": 1440,
+      "height": 1080,
+      "aspectRatio": "4:3",
+      "fileSizeBytes": null,
+      "alt": {
+        "so": "Makruuh (salaaddu way ansaxaysaa): madaxa oo dhinac u jeedsaday. Calaamad digniin ah.",
+        "en": "Disliked (the prayer remains valid): the head turned to the side. A caution marker.",
+        "ar": "مكروه (الصلاة صحيحة): الرأس ملتفت إلى الجانب. علامة تنبيه."
+      },
+      "altReview": {
+        "so": "pending",
+        "en": "pending",
+        "ar": "pending"
+      },
+      "generationStatus": "missing",
+      "generator": null,
+      "aiVisualSelfCheck": null,
+      "visualReviewStatus": "pending",
+      "religiousReviewStatus": "pending",
+      "approvalStatus": "not_approved",
+      "review": {
+        "visualReviewer": null,
+        "religiousReviewer": null,
+        "approvedBy": null,
+        "approvalDate": null,
+        "notes": null
+      },
+      "mirrorInRtl": false,
+      "shipsInApp": true,
+      "bundled": false,
+      "note": null
+    },
+    {
+      "assetId": "img.salah.mistake_ruku_correct",
+      "fileName": "mistake_salah_ruku_correct.webp",
+      "filePath": "assets/images/salah/mistakes/mistake_salah_ruku_correct.webp",
+      "format": "webp",
+      "moduleId": "salah.module",
+      "contentIds": [
+        "salah.action.ruku"
+      ],
+      "illustrationSpecId": "ill.salah.ruku.correct",
+      "category": "salah_mistake",
+      "role": "comparison_correct",
+      "pairWith": "img.salah.mistake_ruku_incorrect",
+      "verdict": "invalidating",
+      "marker": "check",
+      "width": 1440,
+      "height": 1080,
+      "aspectRatio": "4:3",
+      "fileSizeBytes": null,
+      "alt": {
+        "so": "Sax: wuu u foorarsaday ilaa calaacaluhu jilbaha gaaraan.",
+        "en": "Correct: bowing until the palms reach the knees.",
+        "ar": "صحيح: الانحناء حتى تبلغ الكفان الركبتين."
+      },
+      "altReview": {
+        "so": "pending",
+        "en": "pending",
+        "ar": "pending"
+      },
+      "generationStatus": "missing",
+      "generator": null,
+      "aiVisualSelfCheck": null,
+      "visualReviewStatus": "pending",
+      "religiousReviewStatus": "pending",
+      "approvalStatus": "not_approved",
+      "review": {
+        "visualReviewer": null,
+        "religiousReviewer": null,
+        "approvedBy": null,
+        "approvalDate": null,
+        "notes": null
+      },
+      "mirrorInRtl": false,
+      "shipsInApp": true,
+      "bundled": false,
+      "note": "Phase 3 spec described \"calm vs hasty\" ruku; haste cannot be shown in a still image, so tranquility is covered by explain_salah_tumaninah and this pair shows the minimum bow."
+    },
+    {
+      "assetId": "img.salah.mistake_ruku_incorrect",
+      "fileName": "mistake_salah_ruku_insufficient.webp",
+      "filePath": "assets/images/salah/mistakes/mistake_salah_ruku_insufficient.webp",
+      "format": "webp",
+      "moduleId": "salah.module",
+      "contentIds": [
+        "salah.action.ruku"
+      ],
+      "illustrationSpecId": "ill.salah.ruku.incorrect",
+      "category": "salah_mistake",
+      "role": "comparison_incorrect",
+      "pairWith": "img.salah.mistake_ruku_correct",
+      "verdict": "invalidating",
+      "marker": "cross",
+      "width": 1440,
+      "height": 1080,
+      "aspectRatio": "4:3",
+      "fileSizeBytes": null,
+      "alt": {
+        "so": "Khalad: foorarsi yar; calaacaluhu ma gaaraan jilbaha.",
+        "en": "Incorrect: only a slight bend; the palms do not reach the knees.",
+        "ar": "خطأ: انحناء يسير لا تبلغ فيه الكفان الركبتين."
+      },
+      "altReview": {
+        "so": "pending",
+        "en": "pending",
+        "ar": "pending"
+      },
+      "generationStatus": "missing",
+      "generator": null,
+      "aiVisualSelfCheck": null,
+      "visualReviewStatus": "pending",
+      "religiousReviewStatus": "pending",
+      "approvalStatus": "not_approved",
+      "review": {
+        "visualReviewer": null,
+        "religiousReviewer": null,
+        "approvedBy": null,
+        "approvalDate": null,
+        "notes": null
+      },
+      "mirrorInRtl": false,
+      "shipsInApp": true,
+      "bundled": false,
+      "note": "Phase 3 spec described \"calm vs hasty\" ruku; haste cannot be shown in a still image, so tranquility is covered by explain_salah_tumaninah and this pair shows the minimum bow."
+    },
+    {
+      "assetId": "img.salah.mistake_itidal_correct",
+      "fileName": "mistake_salah_itidal_correct.webp",
+      "filePath": "assets/images/salah/mistakes/mistake_salah_itidal_correct.webp",
+      "format": "webp",
+      "moduleId": "salah.module",
+      "contentIds": [
+        "salah.mistake.incomplete_itidal",
+        "salah.action.itidal"
+      ],
+      "illustrationSpecId": "ill.salah.itidal.correct",
+      "category": "salah_mistake",
+      "role": "comparison_correct",
+      "pairWith": "img.salah.mistake_itidal_incorrect",
+      "verdict": "invalidating",
+      "marker": "check",
+      "width": 1440,
+      "height": 1080,
+      "aspectRatio": "4:3",
+      "fileSizeBytes": null,
+      "alt": {
+        "so": "Sax: si buuxda ayuu u toosay.",
+        "en": "Correct: fully upright.",
+        "ar": "صحيح: اعتدال تام."
+      },
+      "altReview": {
+        "so": "pending",
+        "en": "pending",
+        "ar": "pending"
+      },
+      "generationStatus": "missing",
+      "generator": null,
+      "aiVisualSelfCheck": null,
+      "visualReviewStatus": "pending",
+      "religiousReviewStatus": "pending",
+      "approvalStatus": "not_approved",
+      "review": {
+        "visualReviewer": null,
+        "religiousReviewer": null,
+        "approvedBy": null,
+        "approvalDate": null,
+        "notes": null
+      },
+      "mirrorInRtl": false,
+      "shipsInApp": true,
+      "bundled": false,
+      "note": null
+    },
+    {
+      "assetId": "img.salah.mistake_itidal_incorrect",
+      "fileName": "mistake_salah_itidal_incomplete.webp",
+      "filePath": "assets/images/salah/mistakes/mistake_salah_itidal_incomplete.webp",
+      "format": "webp",
+      "moduleId": "salah.module",
+      "contentIds": [
+        "salah.mistake.incomplete_itidal",
+        "salah.action.itidal"
+      ],
+      "illustrationSpecId": "ill.salah.itidal.incorrect",
+      "category": "salah_mistake",
+      "role": "comparison_incorrect",
+      "pairWith": "img.salah.mistake_itidal_correct",
+      "verdict": "invalidating",
+      "marker": "cross",
+      "width": 1440,
+      "height": 1080,
+      "aspectRatio": "4:3",
+      "fileSizeBytes": null,
+      "alt": {
+        "so": "Khalad: badh-toosnaan; jirku weli wuu foorarsan yahay.",
+        "en": "Incorrect: half-upright; the body is still bent.",
+        "ar": "خطأ: اعتدال ناقص؛ الجسم ما زال منحنيًا."
+      },
+      "altReview": {
+        "so": "pending",
+        "en": "pending",
+        "ar": "pending"
+      },
+      "generationStatus": "missing",
+      "generator": null,
+      "aiVisualSelfCheck": null,
+      "visualReviewStatus": "pending",
+      "religiousReviewStatus": "pending",
+      "approvalStatus": "not_approved",
+      "review": {
+        "visualReviewer": null,
+        "religiousReviewer": null,
+        "approvedBy": null,
+        "approvalDate": null,
+        "notes": null
+      },
+      "mirrorInRtl": false,
+      "shipsInApp": true,
+      "bundled": false,
+      "note": null
+    },
+    {
+      "assetId": "img.salah.mistake_forehead_correct",
+      "fileName": "mistake_salah_forehead_correct.webp",
+      "filePath": "assets/images/salah/mistakes/mistake_salah_forehead_correct.webp",
+      "format": "webp",
+      "moduleId": "salah.module",
+      "contentIds": [
+        "salah.mistake.forehead_covered",
+        "salah.action.sujud_first"
+      ],
+      "illustrationSpecId": "ill.salah.forehead.correct",
+      "category": "salah_mistake",
+      "role": "comparison_correct",
+      "pairWith": "img.salah.mistake_forehead_incorrect",
+      "verdict": "invalidating",
+      "marker": "check",
+      "width": 1440,
+      "height": 1080,
+      "aspectRatio": "4:3",
+      "fileSizeBytes": null,
+      "alt": {
+        "so": "Sax: qayb ka mid ah foodda qaawan ayaa dhulka taabata.",
+        "en": "Correct: part of the bare forehead touches the ground.",
+        "ar": "صحيح: جزء من الجبهة المكشوفة يمس الأرض."
+      },
+      "altReview": {
+        "so": "pending",
+        "en": "pending",
+        "ar": "pending"
+      },
+      "generationStatus": "missing",
+      "generator": null,
+      "aiVisualSelfCheck": null,
+      "visualReviewStatus": "pending",
+      "religiousReviewStatus": "pending",
+      "approvalStatus": "not_approved",
+      "review": {
+        "visualReviewer": null,
+        "religiousReviewer": null,
+        "approvedBy": null,
+        "approvalDate": null,
+        "notes": null
+      },
+      "mirrorInRtl": false,
+      "shipsInApp": true,
+      "bundled": false,
+      "note": null
+    },
+    {
+      "assetId": "img.salah.mistake_forehead_incorrect",
+      "fileName": "mistake_salah_forehead_covered.webp",
+      "filePath": "assets/images/salah/mistakes/mistake_salah_forehead_covered.webp",
+      "format": "webp",
+      "moduleId": "salah.module",
+      "contentIds": [
+        "salah.mistake.forehead_covered",
+        "salah.action.sujud_first"
+      ],
+      "illustrationSpecId": "ill.salah.forehead.incorrect",
+      "category": "salah_mistake",
+      "role": "comparison_incorrect",
+      "pairWith": "img.salah.mistake_forehead_correct",
+      "verdict": "invalidating",
+      "marker": "cross",
+      "width": 1440,
+      "height": 1080,
+      "aspectRatio": "4:3",
+      "fileSizeBytes": null,
+      "alt": {
+        "so": "Khalad: foodda oo dhan waxaa dabooley koofiyad/cimaamad dhaqdhaqaaqda; waa la iftiimiyay.",
+        "en": "Incorrect: the whole forehead is covered by a cap/turban that moves with him; highlighted.",
+        "ar": "خطأ: الجبهة كلها مغطاة بقلنسوة أو عمامة تتحرك بحركته؛ مظللة."
+      },
+      "altReview": {
+        "so": "pending",
+        "en": "pending",
+        "ar": "pending"
+      },
+      "generationStatus": "missing",
+      "generator": null,
+      "aiVisualSelfCheck": null,
+      "visualReviewStatus": "pending",
+      "religiousReviewStatus": "pending",
+      "approvalStatus": "not_approved",
+      "review": {
+        "visualReviewer": null,
+        "religiousReviewer": null,
+        "approvedBy": null,
+        "approvalDate": null,
+        "notes": null
+      },
+      "mirrorInRtl": false,
+      "shipsInApp": true,
+      "bundled": false,
+      "note": null
+    },
+    {
+      "assetId": "img.salah.mistake_feet_correct",
+      "fileName": "mistake_salah_feet_correct.webp",
+      "filePath": "assets/images/salah/mistakes/mistake_salah_feet_correct.webp",
+      "format": "webp",
+      "moduleId": "salah.module",
+      "contentIds": [
+        "salah.mistake.feet_lifted",
+        "salah.action.sujud_first"
+      ],
+      "illustrationSpecId": "ill.salah.feet.correct",
+      "category": "salah_mistake",
+      "role": "comparison_correct",
+      "pairWith": "img.salah.mistake_feet_incorrect",
+      "verdict": "invalidating",
+      "marker": "check",
+      "width": 1440,
+      "height": 1080,
+      "aspectRatio": "4:3",
+      "fileSizeBytes": null,
+      "alt": {
+        "so": "Sax: faraha labada lugood waxay taabanayaan dhulka.",
+        "en": "Correct: the toes of both feet touch the ground.",
+        "ar": "صحيح: أطراف القدمين تمس الأرض."
+      },
+      "altReview": {
+        "so": "pending",
+        "en": "pending",
+        "ar": "pending"
+      },
+      "generationStatus": "missing",
+      "generator": null,
+      "aiVisualSelfCheck": null,
+      "visualReviewStatus": "pending",
+      "religiousReviewStatus": "pending",
+      "approvalStatus": "not_approved",
+      "review": {
+        "visualReviewer": null,
+        "religiousReviewer": null,
+        "approvedBy": null,
+        "approvalDate": null,
+        "notes": null
+      },
+      "mirrorInRtl": false,
+      "shipsInApp": true,
+      "bundled": false,
+      "note": null
+    },
+    {
+      "assetId": "img.salah.mistake_feet_incorrect",
+      "fileName": "mistake_salah_feet_lifted.webp",
+      "filePath": "assets/images/salah/mistakes/mistake_salah_feet_lifted.webp",
+      "format": "webp",
+      "moduleId": "salah.module",
+      "contentIds": [
+        "salah.mistake.feet_lifted",
+        "salah.action.sujud_first"
+      ],
+      "illustrationSpecId": "ill.salah.feet.incorrect",
+      "category": "salah_mistake",
+      "role": "comparison_incorrect",
+      "pairWith": "img.salah.mistake_feet_correct",
+      "verdict": "invalidating",
+      "marker": "cross",
+      "width": 1440,
+      "height": 1080,
+      "aspectRatio": "4:3",
+      "fileSizeBytes": null,
+      "alt": {
+        "so": "Khalad: labada lugood oo dhulka ka kacay muddada sujuudda oo dhan.",
+        "en": "Incorrect: both feet lifted off the ground for the whole prostration.",
+        "ar": "خطأ: القدمان مرفوعتان عن الأرض طوال السجود."
+      },
+      "altReview": {
+        "so": "pending",
+        "en": "pending",
+        "ar": "pending"
+      },
+      "generationStatus": "missing",
+      "generator": null,
+      "aiVisualSelfCheck": null,
+      "visualReviewStatus": "pending",
+      "religiousReviewStatus": "pending",
+      "approvalStatus": "not_approved",
+      "review": {
+        "visualReviewer": null,
+        "religiousReviewer": null,
+        "approvedBy": null,
+        "approvalDate": null,
+        "notes": null
+      },
+      "mirrorInRtl": false,
+      "shipsInApp": true,
+      "bundled": false,
+      "note": null
+    },
+    {
+      "assetId": "img.salah.explain_tumaninah",
+      "fileName": "explain_salah_tumaninah.svg",
+      "filePath": "assets/images/salah/mistakes/explain_salah_tumaninah.svg",
+      "format": "svg",
+      "moduleId": "salah.module",
+      "contentIds": [
+        "salah.mistake.no_tumaninah",
+        "salah.item.tumaninah"
+      ],
+      "illustrationSpecId": null,
+      "category": "salah_explainer",
+      "role": "explainer",
+      "pairWith": null,
+      "verdict": "invalidating",
+      "marker": "cross",
+      "width": 1440,
+      "height": 1080,
+      "aspectRatio": "4:3",
+      "fileSizeBytes": 6321,
+      "alt": {
+        "so": "Tumaaniinada: safka sare (sax ✓) — booska kasta waa la deggan yahay (calaamadaha xasilloonida) ka hor dhaqdhaqaaqa xiga. Safka hoose (khalad ✗) — boosaska waa la isku dhex dhaafayaa iyadoo aan la degganayn.",
+        "en": "Tranquility: top row (correct ✓) — each position is held still (stillness marks) before the next movement. Bottom row (incorrect ✗) — positions run into each other without stillness.",
+        "ar": "الطمأنينة: الصف العلوي (صحيح ✓) — يُستقر في كل وضع (علامات السكون) قبل الحركة التالية. الصف السفلي (خطأ ✗) — تتداخل الأوضاع دون استقرار."
+      },
+      "altReview": {
+        "so": "pending",
+        "en": "pending",
+        "ar": "pending"
+      },
+      "generationStatus": "generated",
+      "generator": "hand-coded SVG (tool/assets/svg_kit.dart), no AI image model",
+      "aiVisualSelfCheck": "passed",
+      "visualReviewStatus": "pending",
+      "religiousReviewStatus": "pending",
+      "approvalStatus": "not_approved",
+      "review": {
+        "visualReviewer": null,
+        "religiousReviewer": null,
+        "approvedBy": null,
+        "approvalDate": null,
+        "notes": null
+      },
+      "mirrorInRtl": false,
+      "shipsInApp": true,
+      "bundled": false,
+      "note": null
+    },
+    {
+      "assetId": "img.salah.explain_recitation",
+      "fileName": "explain_salah_recitation_audible.svg",
+      "filePath": "assets/images/salah/mistakes/explain_salah_recitation_audible.svg",
+      "format": "svg",
+      "moduleId": "salah.module",
+      "contentIds": [
+        "salah.mistake.silent_without_tongue",
+        "salah.action.fatiha"
+      ],
+      "illustrationSpecId": null,
+      "category": "salah_explainer",
+      "role": "explainer",
+      "pairWith": null,
+      "verdict": "invalidating",
+      "marker": "cross",
+      "width": 1440,
+      "height": 1080,
+      "aspectRatio": "4:3",
+      "fileSizeBytes": 1916,
+      "alt": {
+        "so": "Akhriska: safka sare (sax ✓) — afka iyo carrabka ayaa dhaqdhaqaaqa, codkuna qofka laftiisa wuu maqlaa (mawjado cod ah). Safka hoose (khalad ✗) — maskaxda oo keliya ayaa lagu akhrinayaa (daruur fikir), cod ma jiro.",
+        "en": "Recitation: top row (correct ✓) — the tongue and lips move so that one hears oneself (sound waves). Bottom row (incorrect ✗) — reading only in the mind (thought cloud), no sound.",
+        "ar": "القراءة: الصف العلوي (صحيح ✓) — يتحرك اللسان والشفتان بحيث يُسمع القارئ نفسه (موجات صوت). الصف السفلي (خطأ ✗) — القراءة بالقلب فقط (فقاعة تفكير) دون صوت."
+      },
+      "altReview": {
+        "so": "pending",
+        "en": "pending",
+        "ar": "pending"
+      },
+      "generationStatus": "generated",
+      "generator": "hand-coded SVG (tool/assets/svg_kit.dart), no AI image model",
+      "aiVisualSelfCheck": "passed",
+      "visualReviewStatus": "pending",
+      "religiousReviewStatus": "pending",
+      "approvalStatus": "not_approved",
+      "review": {
+        "visualReviewer": null,
+        "religiousReviewer": null,
+        "approvedBy": null,
+        "approvalDate": null,
+        "notes": null
+      },
+      "mirrorInRtl": false,
+      "shipsInApp": true,
+      "bundled": false,
+      "note": null
+    },
+    {
+      "assetId": "img.wudu.explain_intention",
+      "fileName": "explain_wudu_intention_heart.svg",
+      "filePath": "assets/images/wudu/mistakes/explain_wudu_intention_heart.svg",
+      "format": "svg",
+      "moduleId": "wudu.module",
+      "contentIds": [
+        "wudu.mistake.spoken_niyyah_required",
+        "wudu.item.niyyah"
+      ],
+      "illustrationSpecId": null,
+      "category": "wudu_explainer",
+      "role": "explainer",
+      "pairWith": null,
+      "verdict": "correctable",
+      "marker": "caution",
+      "width": 1440,
+      "height": 1080,
+      "aspectRatio": "4:3",
+      "fileSizeBytes": 1160,
+      "alt": {
+        "so": "Niyadda: qalbiga (wadne leh calaamadda ✓) waa waajib. Ku dhawaaqiddu (xumbo hadal leh xiddig) waa sunnah ikhtiyaari ah — waajib maaha, xaaraanna maaha.",
+        "en": "Intention: the heart (heart with ✓) is what is required. Saying it aloud (speech bubble with a star) is an optional sunnah — neither required nor forbidden.",
+        "ar": "النية: محلها القلب (قلب مع ✓) وهو الواجب. التلفظ بها (فقاعة كلام مع نجمة) سنة اختيارية — ليس واجبًا ولا محرمًا."
+      },
+      "altReview": {
+        "so": "pending",
+        "en": "pending",
+        "ar": "pending"
+      },
+      "generationStatus": "generated",
+      "generator": "hand-coded SVG (tool/assets/svg_kit.dart), no AI image model",
+      "aiVisualSelfCheck": "passed",
+      "visualReviewStatus": "pending",
+      "religiousReviewStatus": "pending",
+      "approvalStatus": "not_approved",
+      "review": {
+        "visualReviewer": null,
+        "religiousReviewer": null,
+        "approvedBy": null,
+        "approvalDate": null,
+        "notes": null
+      },
+      "mirrorInRtl": false,
+      "shipsInApp": true,
+      "bundled": false,
+      "note": null
+    },
+    {
+      "assetId": "img.times.day_arc",
+      "fileName": "prayer_time_day_arc.svg",
+      "filePath": "assets/images/prayer_times/prayer_time_day_arc.svg",
+      "format": "svg",
+      "moduleId": "times.module",
+      "contentIds": [
+        "times.module"
+      ],
+      "illustrationSpecId": null,
+      "category": "prayer_time",
+      "role": "time_phase",
+      "pairWith": null,
+      "verdict": null,
+      "marker": "none",
+      "width": 1440,
+      "height": 1080,
+      "aspectRatio": "4:3",
+      "fileSizeBytes": 13763,
+      "alt": {
+        "so": "Qaanso maalmeed: cirka laga bilaabo habeen ilaa habeen (bari bidix, galbeed midig), jidka qorraxda, iyo 12 calaamadood oo xilliyada ah oo hoos ku yaal.",
+        "en": "Day arc: the sky from night to night (east left, west right), the sun's path, and 12 phase markers along the bottom.",
+        "ar": "قوس اليوم: السماء من الليل إلى الليل (الشرق يسارًا والغرب يمينًا)، ومسار الشمس، و12 علامة للأوقات في الأسفل."
+      },
+      "altReview": {
+        "so": "pending",
+        "en": "pending",
+        "ar": "pending"
+      },
+      "generationStatus": "generated",
+      "generator": "hand-coded SVG (tool/assets/svg_kit.dart), no AI image model",
+      "aiVisualSelfCheck": "passed",
+      "visualReviewStatus": "pending",
+      "religiousReviewStatus": "pending",
+      "approvalStatus": "not_approved",
+      "review": {
+        "visualReviewer": null,
+        "religiousReviewer": null,
+        "approvedBy": null,
+        "approvalDate": null,
+        "notes": null
+      },
+      "mirrorInRtl": false,
+      "shipsInApp": true,
+      "bundled": false,
+      "note": null
+    },
+    {
+      "assetId": "img.times.false_dawn",
+      "fileName": "prayer_time_false_dawn.svg",
+      "filePath": "assets/images/prayer_times/prayer_time_false_dawn.svg",
+      "format": "svg",
+      "moduleId": "times.module",
+      "contentIds": [
+        "times.phase.false_dawn",
+        "times.window.fajr"
+      ],
+      "illustrationSpecId": "ill.times.false_dawn.main",
+      "category": "prayer_time",
+      "role": "time_phase",
+      "pairWith": null,
+      "verdict": null,
+      "marker": "none",
+      "width": 1440,
+      "height": 1080,
+      "aspectRatio": "4:3",
+      "fileSizeBytes": 11730,
+      "alt": {
+        "so": "Waaberiga beenta ah: iftiin toosan oo cidhiidhi ah oo cirka bari (bidix) kor u fuulaya, hareerihiisuna mugdi yihiin. Waqtiga Subaxu kuma bilaabmo.",
+        "en": "False dawn: a narrow vertical streak of light rising in the eastern (left) sky, with darkness around it. Fajr time does not begin with it.",
+        "ar": "الفجر الكاذب: ضوء عمودي ضيق يصعد في السماء الشرقية (يسارًا) والظلام حوله. لا يدخل به وقت الفجر."
+      },
+      "altReview": {
+        "so": "pending",
+        "en": "pending",
+        "ar": "pending"
+      },
+      "generationStatus": "generated",
+      "generator": "hand-coded SVG (tool/assets/svg_kit.dart), no AI image model",
+      "aiVisualSelfCheck": "passed",
+      "visualReviewStatus": "pending",
+      "religiousReviewStatus": "pending",
+      "approvalStatus": "not_approved",
+      "review": {
+        "visualReviewer": null,
+        "religiousReviewer": null,
+        "approvedBy": null,
+        "approvalDate": null,
+        "notes": null
+      },
+      "mirrorInRtl": false,
+      "shipsInApp": true,
+      "bundled": false,
+      "note": null
+    },
+    {
+      "assetId": "img.times.true_dawn",
+      "fileName": "prayer_time_true_dawn.svg",
+      "filePath": "assets/images/prayer_times/prayer_time_true_dawn.svg",
+      "format": "svg",
+      "moduleId": "times.module",
+      "contentIds": [
+        "times.phase.true_dawn",
+        "times.window.fajr",
+        "times.window.isha"
+      ],
+      "illustrationSpecId": "ill.times.true_dawn.main",
+      "category": "prayer_time",
+      "role": "time_phase",
+      "pairWith": null,
+      "verdict": null,
+      "marker": "none",
+      "width": 1440,
+      "height": 1080,
+      "aspectRatio": "4:3",
+      "fileSizeBytes": 8316,
+      "alt": {
+        "so": "Waaberiga runta ah: iftiin cad oo jiifa oo ku fidaya geeska bari (bidix). Waqtiga Subaxu halkan ayuu ka bilaabmaa, Cishaana halkan ayuu ku dhammaadaa.",
+        "en": "True dawn: white light spreading horizontally along the eastern (left) horizon. Fajr time begins here, and Isha ends here.",
+        "ar": "الفجر الصادق: بياض منتشر أفقيًا على الأفق الشرقي (يسارًا). يدخل به وقت الفجر وينتهي به وقت العشاء."
+      },
+      "altReview": {
+        "so": "pending",
+        "en": "pending",
+        "ar": "pending"
+      },
+      "generationStatus": "generated",
+      "generator": "hand-coded SVG (tool/assets/svg_kit.dart), no AI image model",
+      "aiVisualSelfCheck": "passed",
+      "visualReviewStatus": "pending",
+      "religiousReviewStatus": "pending",
+      "approvalStatus": "not_approved",
+      "review": {
+        "visualReviewer": null,
+        "religiousReviewer": null,
+        "approvedBy": null,
+        "approvalDate": null,
+        "notes": null
+      },
+      "mirrorInRtl": false,
+      "shipsInApp": true,
+      "bundled": false,
+      "note": "Also used for the end of Isha (approaching true dawn) — no duplicate asset."
+    },
+    {
+      "assetId": "img.times.isfar",
+      "fileName": "prayer_time_isfar.svg",
+      "filePath": "assets/images/prayer_times/prayer_time_isfar.svg",
+      "format": "svg",
+      "moduleId": "times.module",
+      "contentIds": [
+        "times.phase.isfar",
+        "times.window.fajr"
+      ],
+      "illustrationSpecId": "ill.times.isfar.main",
+      "category": "prayer_time",
+      "role": "time_phase",
+      "pairWith": null,
+      "verdict": null,
+      "marker": "none",
+      "width": 1440,
+      "height": 1080,
+      "aspectRatio": "4:3",
+      "fileSizeBytes": 1052,
+      "alt": {
+        "so": "Isfaar: cirku si cad ayuu u iftiimay, qorraxduse weli ma soo bixin.",
+        "en": "Isfar: the sky is clearly bright, but the sun has not yet risen.",
+        "ar": "الإسفار: أضاءت السماء بوضوح ولم تطلع الشمس بعد."
+      },
+      "altReview": {
+        "so": "pending",
+        "en": "pending",
+        "ar": "pending"
+      },
+      "generationStatus": "generated",
+      "generator": "hand-coded SVG (tool/assets/svg_kit.dart), no AI image model",
+      "aiVisualSelfCheck": "passed",
+      "visualReviewStatus": "pending",
+      "religiousReviewStatus": "pending",
+      "approvalStatus": "not_approved",
+      "review": {
+        "visualReviewer": null,
+        "religiousReviewer": null,
+        "approvedBy": null,
+        "approvalDate": null,
+        "notes": null
+      },
+      "mirrorInRtl": false,
+      "shipsInApp": true,
+      "bundled": false,
+      "note": null
+    },
+    {
+      "assetId": "img.times.sunrise",
+      "fileName": "prayer_time_sunrise.svg",
+      "filePath": "assets/images/prayer_times/prayer_time_sunrise.svg",
+      "format": "svg",
+      "moduleId": "times.module",
+      "contentIds": [
+        "times.phase.sunrise",
+        "times.window.fajr"
+      ],
+      "illustrationSpecId": "ill.times.sunrise.main",
+      "category": "prayer_time",
+      "role": "time_phase",
+      "pairWith": null,
+      "verdict": null,
+      "marker": "none",
+      "width": 1440,
+      "height": 1080,
+      "aspectRatio": "4:3",
+      "fileSizeBytes": 1245,
+      "alt": {
+        "so": "Qorrax-soo-bax: qorraxda oo ka soo muuqata geeska bari (bidix). Waqtiga Subaxu halkan ayuu ku dhammaadaa.",
+        "en": "Sunrise: the sun appears on the eastern (left) horizon. Fajr time ends here.",
+        "ar": "الشروق: تظهر الشمس على الأفق الشرقي (يسارًا). ينتهي هنا وقت الفجر."
+      },
+      "altReview": {
+        "so": "pending",
+        "en": "pending",
+        "ar": "pending"
+      },
+      "generationStatus": "generated",
+      "generator": "hand-coded SVG (tool/assets/svg_kit.dart), no AI image model",
+      "aiVisualSelfCheck": "passed",
+      "visualReviewStatus": "pending",
+      "religiousReviewStatus": "pending",
+      "approvalStatus": "not_approved",
+      "review": {
+        "visualReviewer": null,
+        "religiousReviewer": null,
+        "approvedBy": null,
+        "approvalDate": null,
+        "notes": null
+      },
+      "mirrorInRtl": false,
+      "shipsInApp": true,
+      "bundled": false,
+      "note": null
+    },
+    {
+      "assetId": "img.times.dhuhr_before_zawal",
+      "fileName": "prayer_time_dhuhr_before_zawal.svg",
+      "filePath": "assets/images/prayer_times/prayer_time_dhuhr_before_zawal.svg",
+      "format": "svg",
+      "moduleId": "times.module",
+      "contentIds": [
+        "times.phase.zawal",
+        "times.window.dhuhr"
+      ],
+      "illustrationSpecId": null,
+      "category": "prayer_time",
+      "role": "time_phase",
+      "pairWith": null,
+      "verdict": null,
+      "marker": "none",
+      "width": 1440,
+      "height": 1080,
+      "aspectRatio": "4:3",
+      "fileSizeBytes": 16848,
+      "alt": {
+        "so": "Ka hor zawaalka: qorraxdu waxay ku dhow dahay meesha ugu sarreysa (wali bari), hooska ushuna galbeed (midig) ayuu u jeedaa oo wuu sii gaabanayaa (fallaadh cagaar ah oo usha u socota).",
+        "en": "Before zawal: the sun is near its highest point (still east), the stick's shadow points west (right) and is shrinking (green arrow toward the stick).",
+        "ar": "قبل الزوال: الشمس قرب أعلى نقطة (ما زالت شرقًا)، وظل العصا نحو الغرب (يمينًا) ويقصر (سهم أخضر نحو العصا)."
+      },
+      "altReview": {
+        "so": "pending",
+        "en": "pending",
+        "ar": "pending"
+      },
+      "generationStatus": "generated",
+      "generator": "hand-coded SVG (tool/assets/svg_kit.dart), no AI image model",
+      "aiVisualSelfCheck": "passed",
+      "visualReviewStatus": "pending",
+      "religiousReviewStatus": "pending",
+      "approvalStatus": "not_approved",
+      "review": {
+        "visualReviewer": null,
+        "religiousReviewer": null,
+        "approvedBy": null,
+        "approvalDate": null,
+        "notes": null
+      },
+      "mirrorInRtl": false,
+      "shipsInApp": true,
+      "bundled": false,
+      "note": null
+    },
+    {
+      "assetId": "img.times.zawal",
+      "fileName": "prayer_time_zawal.svg",
+      "filePath": "assets/images/prayer_times/prayer_time_zawal.svg",
+      "format": "svg",
+      "moduleId": "times.module",
+      "contentIds": [
+        "times.phase.zawal",
+        "times.window.dhuhr"
+      ],
+      "illustrationSpecId": "ill.times.zawal.main",
+      "category": "prayer_time",
+      "role": "time_phase",
+      "pairWith": null,
+      "verdict": null,
+      "marker": "none",
+      "width": 1440,
+      "height": 1080,
+      "aspectRatio": "4:3",
+      "fileSizeBytes": 15905,
+      "alt": {
+        "so": "Zawaal: qorraxdu waxay ka leexatay meesha ugu sarreysa; hooska ugu gaaban (hooska zawaalka, buluug) ayaa la xusuustaa. Duhurku halkan ayuu ka bilaabmaa.",
+        "en": "Zawal: the sun has just passed its highest point; the shortest shadow (the zawal shadow, in blue) is noted. Dhuhr begins here.",
+        "ar": "الزوال: مالت الشمس عن أعلى نقطة؛ ويُحفظ أقصر ظل (ظل الزوال، بالأزرق). يدخل هنا وقت الظهر."
+      },
+      "altReview": {
+        "so": "pending",
+        "en": "pending",
+        "ar": "pending"
+      },
+      "generationStatus": "generated",
+      "generator": "hand-coded SVG (tool/assets/svg_kit.dart), no AI image model",
+      "aiVisualSelfCheck": "passed",
+      "visualReviewStatus": "pending",
+      "religiousReviewStatus": "pending",
+      "approvalStatus": "not_approved",
+      "review": {
+        "visualReviewer": null,
+        "religiousReviewer": null,
+        "approvedBy": null,
+        "approvalDate": null,
+        "notes": null
+      },
+      "mirrorInRtl": false,
+      "shipsInApp": true,
+      "bundled": false,
+      "note": null
+    },
+    {
+      "assetId": "img.times.dhuhr_shadow_growing",
+      "fileName": "prayer_time_dhuhr_shadow_growing.svg",
+      "filePath": "assets/images/prayer_times/prayer_time_dhuhr_shadow_growing.svg",
+      "format": "svg",
+      "moduleId": "times.module",
+      "contentIds": [
+        "times.phase.zawal",
+        "times.window.dhuhr"
+      ],
+      "illustrationSpecId": null,
+      "category": "prayer_time",
+      "role": "time_phase",
+      "pairWith": null,
+      "verdict": null,
+      "marker": "none",
+      "width": 1440,
+      "height": 1080,
+      "aspectRatio": "4:3",
+      "fileSizeBytes": 16897,
+      "alt": {
+        "so": "Hooska oo sii dheeraanaya: qorraxdu galbeed (midig) ayay u sii socotaa, hooskuna bari (bidix) ayuu u sii dheeraanayaa (fallaadh cagaar ah). Hooska zawaalka (buluug) wuu muuqdaa.",
+        "en": "Shadow growing: the sun moves west (right) and the shadow lengthens to the east (left) (green arrow). The zawal shadow (blue) remains visible.",
+        "ar": "الظل يطول: تتجه الشمس غربًا (يمينًا) ويطول الظل نحو الشرق (يسارًا) (سهم أخضر). ظل الزوال (أزرق) ما زال ظاهرًا."
+      },
+      "altReview": {
+        "so": "pending",
+        "en": "pending",
+        "ar": "pending"
+      },
+      "generationStatus": "generated",
+      "generator": "hand-coded SVG (tool/assets/svg_kit.dart), no AI image model",
+      "aiVisualSelfCheck": "passed",
+      "visualReviewStatus": "pending",
+      "religiousReviewStatus": "pending",
+      "approvalStatus": "not_approved",
+      "review": {
+        "visualReviewer": null,
+        "religiousReviewer": null,
+        "approvedBy": null,
+        "approvalDate": null,
+        "notes": null
+      },
+      "mirrorInRtl": false,
+      "shipsInApp": true,
+      "bundled": false,
+      "note": null
+    },
+    {
+      "assetId": "img.times.shadow_equal",
+      "fileName": "prayer_time_shadow_equal.svg",
+      "filePath": "assets/images/prayer_times/prayer_time_shadow_equal.svg",
+      "format": "svg",
+      "moduleId": "times.module",
+      "contentIds": [
+        "times.phase.shadow_equal",
+        "times.window.dhuhr",
+        "times.window.asr"
+      ],
+      "illustrationSpecId": "ill.times.shadow_equal.main",
+      "category": "prayer_time",
+      "role": "time_phase",
+      "pairWith": null,
+      "verdict": null,
+      "marker": "none",
+      "width": 1440,
+      "height": 1080,
+      "aspectRatio": "4:3",
+      "fileSizeBytes": 19779,
+      "alt": {
+        "so": "Hooska = dhererka usha: hooska zawaalka (buluug) kadib, hooska inta ka dhimman waxay le'eg tahay dhererka usha (sanduuqa cagaarka ah ee go'an). Duhurku halkan ayuu ku dhammaadaa; Casarku wuu bilaabmaa marka uu wax yar ka badiyo.",
+        "en": "Shadow = stick height: beyond the zawal shadow (blue), the rest of the shadow equals the stick's height (green dashed box). Dhuhr ends here; Asr begins once it exceeds this slightly.",
+        "ar": "الظل = طول العصا: بعد ظل الزوال (الأزرق) يساوي باقي الظل طول العصا (المستطيل الأخضر المتقطع). ينتهي الظهر هنا ويدخل العصر إذا زاد عليه أدنى زيادة."
+      },
+      "altReview": {
+        "so": "pending",
+        "en": "pending",
+        "ar": "pending"
+      },
+      "generationStatus": "generated",
+      "generator": "hand-coded SVG (tool/assets/svg_kit.dart), no AI image model",
+      "aiVisualSelfCheck": "passed",
+      "visualReviewStatus": "pending",
+      "religiousReviewStatus": "pending",
+      "approvalStatus": "not_approved",
+      "review": {
+        "visualReviewer": null,
+        "religiousReviewer": null,
+        "approvedBy": null,
+        "approvalDate": null,
+        "notes": null
+      },
+      "mirrorInRtl": false,
+      "shipsInApp": true,
+      "bundled": false,
+      "note": null
+    },
+    {
+      "assetId": "img.times.shadow_double",
+      "fileName": "prayer_time_shadow_double.svg",
+      "filePath": "assets/images/prayer_times/prayer_time_shadow_double.svg",
+      "format": "svg",
+      "moduleId": "times.module",
+      "contentIds": [
+        "times.phase.shadow_double",
+        "times.window.asr"
+      ],
+      "illustrationSpecId": "ill.times.shadow_double.main",
+      "category": "prayer_time",
+      "role": "time_phase",
+      "pairWith": null,
+      "verdict": null,
+      "marker": "none",
+      "width": 1440,
+      "height": 1080,
+      "aspectRatio": "4:3",
+      "fileSizeBytes": 24055,
+      "alt": {
+        "so": "Hooska = laba jibaar: hooska zawaalka (buluug) kadib, hooska inta ka dhimman waxay le'eg tahay laba jeer dhererka usha (laba sanduuq oo cagaar ah). Waqtiga la doorbido ee Casarka halkan ayuu ku dhammaadaa.",
+        "en": "Shadow = twice the height: beyond the zawal shadow (blue), the rest of the shadow equals twice the stick's height (two green dashed boxes). The preferred time of Asr ends here.",
+        "ar": "الظل = مثلا العصا: بعد ظل الزوال (الأزرق) يساوي باقي الظل مثلي طول العصا (مستطيلان أخضران متقطعان). ينتهي هنا وقت الاختيار للعصر."
+      },
+      "altReview": {
+        "so": "pending",
+        "en": "pending",
+        "ar": "pending"
+      },
+      "generationStatus": "generated",
+      "generator": "hand-coded SVG (tool/assets/svg_kit.dart), no AI image model",
+      "aiVisualSelfCheck": "passed",
+      "visualReviewStatus": "pending",
+      "religiousReviewStatus": "pending",
+      "approvalStatus": "not_approved",
+      "review": {
+        "visualReviewer": null,
+        "religiousReviewer": null,
+        "approvedBy": null,
+        "approvalDate": null,
+        "notes": null
+      },
+      "mirrorInRtl": false,
+      "shipsInApp": true,
+      "bundled": false,
+      "note": null
+    },
+    {
+      "assetId": "img.times.yellowing",
+      "fileName": "prayer_time_yellowing.svg",
+      "filePath": "assets/images/prayer_times/prayer_time_yellowing.svg",
+      "format": "svg",
+      "moduleId": "times.module",
+      "contentIds": [
+        "times.phase.yellowing",
+        "times.window.asr"
+      ],
+      "illustrationSpecId": "ill.times.yellowing.main",
+      "category": "prayer_time",
+      "role": "time_phase",
+      "pairWith": null,
+      "verdict": null,
+      "marker": "none",
+      "width": 1440,
+      "height": 1080,
+      "aspectRatio": "4:3",
+      "fileSizeBytes": 11913,
+      "alt": {
+        "so": "Qorraxda oo jaalle noqotay: qorrax hoose oo jaalle khafiif ah oo galbeed (midig) ku taal, hoosk dheer oo bari u fidsan. Dib u dhigidda Casarka ilaa halkan iyadoo aan cudur daar lahayn waa la nacay.",
+        "en": "Sun yellowing: a low, pale yellow sun in the west (right) and a long shadow stretching east. Delaying Asr to this point without excuse is disapproved.",
+        "ar": "اصفرار الشمس: شمس منخفضة صفراء باهتة في الغرب (يمينًا) وظل طويل ممتد شرقًا. تأخير العصر إلى هنا بلا عذر مكروه."
+      },
+      "altReview": {
+        "so": "pending",
+        "en": "pending",
+        "ar": "pending"
+      },
+      "generationStatus": "generated",
+      "generator": "hand-coded SVG (tool/assets/svg_kit.dart), no AI image model",
+      "aiVisualSelfCheck": "passed",
+      "visualReviewStatus": "pending",
+      "religiousReviewStatus": "pending",
+      "approvalStatus": "not_approved",
+      "review": {
+        "visualReviewer": null,
+        "religiousReviewer": null,
+        "approvedBy": null,
+        "approvalDate": null,
+        "notes": null
+      },
+      "mirrorInRtl": false,
+      "shipsInApp": true,
+      "bundled": false,
+      "note": null
+    },
+    {
+      "assetId": "img.times.sunset_touching",
+      "fileName": "prayer_time_sunset_touching.svg",
+      "filePath": "assets/images/prayer_times/prayer_time_sunset_touching.svg",
+      "format": "svg",
+      "moduleId": "times.module",
+      "contentIds": [
+        "times.phase.sunset",
+        "times.window.asr"
+      ],
+      "illustrationSpecId": null,
+      "category": "prayer_time",
+      "role": "time_phase",
+      "pairWith": null,
+      "verdict": null,
+      "marker": "none",
+      "width": 1440,
+      "height": 1080,
+      "aspectRatio": "4:3",
+      "fileSizeBytes": 1378,
+      "alt": {
+        "so": "Qorraxda oo taabanaysa geeska galbeed (midig): weli ma dhicin; Casarku wali waa waqtigiisa.",
+        "en": "The sun touching the western (right) horizon: it has not yet set; it is still Asr time.",
+        "ar": "الشمس تلامس الأفق الغربي (يمينًا): لم تغرب بعد؛ ما زال وقت العصر."
+      },
+      "altReview": {
+        "so": "pending",
+        "en": "pending",
+        "ar": "pending"
+      },
+      "generationStatus": "generated",
+      "generator": "hand-coded SVG (tool/assets/svg_kit.dart), no AI image model",
+      "aiVisualSelfCheck": "passed",
+      "visualReviewStatus": "pending",
+      "religiousReviewStatus": "pending",
+      "approvalStatus": "not_approved",
+      "review": {
+        "visualReviewer": null,
+        "religiousReviewer": null,
+        "approvedBy": null,
+        "approvalDate": null,
+        "notes": null
+      },
+      "mirrorInRtl": false,
+      "shipsInApp": true,
+      "bundled": false,
+      "note": null
+    },
+    {
+      "assetId": "img.times.sunset",
+      "fileName": "prayer_time_sunset.svg",
+      "filePath": "assets/images/prayer_times/prayer_time_sunset.svg",
+      "format": "svg",
+      "moduleId": "times.module",
+      "contentIds": [
+        "times.phase.sunset",
+        "times.window.maghrib",
+        "times.window.asr"
+      ],
+      "illustrationSpecId": "ill.times.sunset.main",
+      "category": "prayer_time",
+      "role": "time_phase",
+      "pairWith": null,
+      "verdict": null,
+      "marker": "none",
+      "width": 1440,
+      "height": 1080,
+      "aspectRatio": "4:3",
+      "fileSizeBytes": 1053,
+      "alt": {
+        "so": "Qorrax-dhac: qorraxda oo dhan waxay ka hoosaysay geeska galbeed (midig); iftiin oranji ah ayaa hadhay. Casarku wuu dhammaaday, Maqribkuna wuu bilaabmay.",
+        "en": "Sunset: the whole sun has gone below the western (right) horizon; an orange glow remains. Asr ends and Maghrib begins.",
+        "ar": "الغروب: غاب قرص الشمس كله تحت الأفق الغربي (يمينًا) وبقي توهج برتقالي. ينتهي العصر ويدخل المغرب."
+      },
+      "altReview": {
+        "so": "pending",
+        "en": "pending",
+        "ar": "pending"
+      },
+      "generationStatus": "generated",
+      "generator": "hand-coded SVG (tool/assets/svg_kit.dart), no AI image model",
+      "aiVisualSelfCheck": "passed",
+      "visualReviewStatus": "pending",
+      "religiousReviewStatus": "pending",
+      "approvalStatus": "not_approved",
+      "review": {
+        "visualReviewer": null,
+        "religiousReviewer": null,
+        "approvedBy": null,
+        "approvalDate": null,
+        "notes": null
+      },
+      "mirrorInRtl": false,
+      "shipsInApp": true,
+      "bundled": false,
+      "note": null
+    },
+    {
+      "assetId": "img.times.red_twilight",
+      "fileName": "prayer_time_red_twilight.svg",
+      "filePath": "assets/images/prayer_times/prayer_time_red_twilight.svg",
+      "format": "svg",
+      "moduleId": "times.module",
+      "contentIds": [
+        "times.phase.red_twilight",
+        "times.window.maghrib"
+      ],
+      "illustrationSpecId": "ill.times.red_twilight.main",
+      "category": "prayer_time",
+      "role": "time_phase",
+      "pairWith": null,
+      "verdict": null,
+      "marker": "none",
+      "width": 1440,
+      "height": 1080,
+      "aspectRatio": "4:3",
+      "fileSizeBytes": 4329,
+      "alt": {
+        "so": "Shafaqa cas: iftiin cas oo ku yaal geeska galbeed (midig) kadib qorrax-dhaca; xiddigihii ugu horreeyay ayaa muuqda.",
+        "en": "Red twilight: a red glow on the western (right) horizon after sunset; the first stars appear.",
+        "ar": "الشفق الأحمر: حمرة على الأفق الغربي (يمينًا) بعد الغروب؛ وتظهر النجوم الأولى."
+      },
+      "altReview": {
+        "so": "pending",
+        "en": "pending",
+        "ar": "pending"
+      },
+      "generationStatus": "generated",
+      "generator": "hand-coded SVG (tool/assets/svg_kit.dart), no AI image model",
+      "aiVisualSelfCheck": "passed",
+      "visualReviewStatus": "pending",
+      "religiousReviewStatus": "pending",
+      "approvalStatus": "not_approved",
+      "review": {
+        "visualReviewer": null,
+        "religiousReviewer": null,
+        "approvedBy": null,
+        "approvalDate": null,
+        "notes": null
+      },
+      "mirrorInRtl": false,
+      "shipsInApp": true,
+      "bundled": false,
+      "note": null
+    },
+    {
+      "assetId": "img.times.twilight_gone",
+      "fileName": "prayer_time_twilight_gone.svg",
+      "filePath": "assets/images/prayer_times/prayer_time_twilight_gone.svg",
+      "format": "svg",
+      "moduleId": "times.module",
+      "contentIds": [
+        "times.phase.twilight_gone",
+        "times.window.maghrib",
+        "times.window.isha"
+      ],
+      "illustrationSpecId": "ill.times.twilight_gone.main",
+      "category": "prayer_time",
+      "role": "time_phase",
+      "pairWith": null,
+      "verdict": null,
+      "marker": "none",
+      "width": 1440,
+      "height": 1080,
+      "aspectRatio": "4:3",
+      "fileSizeBytes": 12959,
+      "alt": {
+        "so": "Shafaqa oo dhammaaday: cas ma jiro, cirku waa mugdi, buluug fudud ayaa galbeed ku hadhay. Cishaa halkan ayuu ka bilaabmaa.",
+        "en": "Twilight gone: no red remains, the sky is dark with only faint blue in the west. Isha begins here.",
+        "ar": "غياب الشفق: لا حمرة، والسماء مظلمة مع زرقة خفيفة في الغرب. يدخل هنا وقت العشاء."
+      },
+      "altReview": {
+        "so": "pending",
+        "en": "pending",
+        "ar": "pending"
+      },
+      "generationStatus": "generated",
+      "generator": "hand-coded SVG (tool/assets/svg_kit.dart), no AI image model",
+      "aiVisualSelfCheck": "passed",
+      "visualReviewStatus": "pending",
+      "religiousReviewStatus": "pending",
+      "approvalStatus": "not_approved",
+      "review": {
+        "visualReviewer": null,
+        "religiousReviewer": null,
+        "approvedBy": null,
+        "approvalDate": null,
+        "notes": null
+      },
+      "mirrorInRtl": false,
+      "shipsInApp": true,
+      "bundled": false,
+      "note": null
+    },
+    {
+      "assetId": "img.times.night",
+      "fileName": "prayer_time_night.svg",
+      "filePath": "assets/images/prayer_times/prayer_time_night.svg",
+      "format": "svg",
+      "moduleId": "times.module",
+      "contentIds": [
+        "times.phase.third_of_night",
+        "times.window.isha"
+      ],
+      "illustrationSpecId": null,
+      "category": "prayer_time",
+      "role": "time_phase",
+      "pairWith": null,
+      "verdict": null,
+      "marker": "none",
+      "width": 1440,
+      "height": 1080,
+      "aspectRatio": "4:3",
+      "fileSizeBytes": 20148,
+      "alt": {
+        "so": "Habeenkii: cir madow oo xiddigo badan leh (qaybta habeenka ee waqtiga la doorbido ee Cishaa).",
+        "en": "Night: a dark sky full of stars (the part of the night in which Isha's preferred time lies).",
+        "ar": "الليل: سماء مظلمة مليئة بالنجوم (جزء الليل الذي يقع فيه وقت الاختيار للعشاء)."
+      },
+      "altReview": {
+        "so": "pending",
+        "en": "pending",
+        "ar": "pending"
+      },
+      "generationStatus": "generated",
+      "generator": "hand-coded SVG (tool/assets/svg_kit.dart), no AI image model",
+      "aiVisualSelfCheck": "passed",
+      "visualReviewStatus": "pending",
+      "religiousReviewStatus": "pending",
+      "approvalStatus": "not_approved",
+      "review": {
+        "visualReviewer": null,
+        "religiousReviewer": null,
+        "approvedBy": null,
+        "approvalDate": null,
+        "notes": null
+      },
+      "mirrorInRtl": false,
+      "shipsInApp": true,
+      "bundled": false,
+      "note": null
+    },
+    {
+      "assetId": "img.icon.arrow_system_sheet",
+      "fileName": "arrow_system_sheet.svg",
+      "filePath": "assets/images/reference/arrow_system_sheet.svg",
+      "format": "svg",
+      "moduleId": null,
+      "contentIds": [],
+      "illustrationSpecId": null,
+      "category": "arrow_system",
+      "role": "reference",
+      "pairWith": null,
+      "verdict": null,
+      "marker": "none",
+      "width": 1440,
+      "height": 1080,
+      "aspectRatio": "4:3",
+      "fileSizeBytes": 15405,
+      "alt": {
+        "so": "Xaashida nidaamka fallaadhaha iyo calaamadaha (tixraac sawir-qaadaha).",
+        "en": "Sheet of the arrow and marker system (illustrator reference).",
+        "ar": "لوحة نظام الأسهم والعلامات (مرجع للرسام)."
+      },
+      "altReview": {
+        "so": "pending",
+        "en": "pending",
+        "ar": "pending"
+      },
+      "generationStatus": "generated",
+      "generator": "hand-coded SVG (tool/assets/svg_kit.dart), no AI image model",
+      "aiVisualSelfCheck": "passed",
+      "visualReviewStatus": "pending",
+      "religiousReviewStatus": "not_applicable",
+      "approvalStatus": "not_approved",
+      "review": {
+        "visualReviewer": null,
+        "religiousReviewer": null,
+        "approvedBy": null,
+        "approvalDate": null,
+        "notes": null
+      },
+      "mirrorInRtl": false,
+      "shipsInApp": false,
+      "bundled": false,
+      "note": null
+    },
+    {
+      "assetId": "img.icon.arrow_straight",
+      "fileName": "arrow_straight.svg",
+      "filePath": "assets/images/icons/arrow_straight.svg",
+      "format": "svg",
+      "moduleId": null,
+      "contentIds": [],
+      "illustrationSpecId": null,
+      "category": "ui_icon",
+      "role": "ui_icon",
+      "pairWith": null,
+      "verdict": null,
+      "marker": "none",
+      "width": 240,
+      "height": 240,
+      "aspectRatio": "1:1",
+      "fileSizeBytes": 479,
+      "alt": {
+        "so": "Fallaadh toosan oo cagaar ah: jihada dhaqdhaqaaqa saxda ah.",
+        "en": "Straight green arrow: direction of a correct movement.",
+        "ar": "سهم أخضر مستقيم: اتجاه الحركة الصحيحة."
+      },
+      "altReview": {
+        "so": "pending",
+        "en": "pending",
+        "ar": "pending"
+      },
+      "generationStatus": "generated",
+      "generator": "hand-coded SVG (tool/assets/svg_kit.dart), no AI image model",
+      "aiVisualSelfCheck": "passed",
+      "visualReviewStatus": "pending",
+      "religiousReviewStatus": "not_applicable",
+      "approvalStatus": "not_approved",
+      "review": {
+        "visualReviewer": null,
+        "religiousReviewer": null,
+        "approvedBy": null,
+        "approvalDate": null,
+        "notes": null
+      },
+      "mirrorInRtl": false,
+      "shipsInApp": true,
+      "bundled": true,
+      "note": null
+    },
+    {
+      "assetId": "img.icon.arrow_curved",
+      "fileName": "arrow_curved.svg",
+      "filePath": "assets/images/icons/arrow_curved.svg",
+      "format": "svg",
+      "moduleId": null,
+      "contentIds": [],
+      "illustrationSpecId": null,
+      "category": "ui_icon",
+      "role": "ui_icon",
+      "pairWith": null,
+      "verdict": null,
+      "marker": "none",
+      "width": 240,
+      "height": 240,
+      "aspectRatio": "1:1",
+      "fileSizeBytes": 1483,
+      "alt": {
+        "so": "Fallaadh wareeg ah: dhaqdhaqaaq wareeg ah (masax ama xoqid).",
+        "en": "Circular arrow: a rotating movement (rubbing).",
+        "ar": "سهم دائري: حركة دورانية (دلك)."
+      },
+      "altReview": {
+        "so": "pending",
+        "en": "pending",
+        "ar": "pending"
+      },
+      "generationStatus": "generated",
+      "generator": "hand-coded SVG (tool/assets/svg_kit.dart), no AI image model",
+      "aiVisualSelfCheck": "passed",
+      "visualReviewStatus": "pending",
+      "religiousReviewStatus": "not_applicable",
+      "approvalStatus": "not_approved",
+      "review": {
+        "visualReviewer": null,
+        "religiousReviewer": null,
+        "approvedBy": null,
+        "approvalDate": null,
+        "notes": null
+      },
+      "mirrorInRtl": false,
+      "shipsInApp": true,
+      "bundled": true,
+      "note": null
+    },
+    {
+      "assetId": "img.icon.arrow_wash",
+      "fileName": "arrow_wash.svg",
+      "filePath": "assets/images/icons/arrow_wash.svg",
+      "format": "svg",
+      "moduleId": null,
+      "contentIds": [],
+      "illustrationSpecId": null,
+      "category": "ui_icon",
+      "role": "ui_icon",
+      "pairWith": null,
+      "verdict": null,
+      "marker": "none",
+      "width": 240,
+      "height": 240,
+      "aspectRatio": "1:1",
+      "fileSizeBytes": 1908,
+      "alt": {
+        "so": "Fallaadh mawjad ah oo buluug ah oo dhibco leh: jihada dhaqidda.",
+        "en": "Blue wavy arrow with drops: direction of washing.",
+        "ar": "سهم متموج أزرق مع قطرات: اتجاه الغسل."
+      },
+      "altReview": {
+        "so": "pending",
+        "en": "pending",
+        "ar": "pending"
+      },
+      "generationStatus": "generated",
+      "generator": "hand-coded SVG (tool/assets/svg_kit.dart), no AI image model",
+      "aiVisualSelfCheck": "passed",
+      "visualReviewStatus": "pending",
+      "religiousReviewStatus": "not_applicable",
+      "approvalStatus": "not_approved",
+      "review": {
+        "visualReviewer": null,
+        "religiousReviewer": null,
+        "approvedBy": null,
+        "approvalDate": null,
+        "notes": null
+      },
+      "mirrorInRtl": false,
+      "shipsInApp": true,
+      "bundled": true,
+      "note": null
+    },
+    {
+      "assetId": "img.icon.arrow_wipe",
+      "fileName": "arrow_wipe.svg",
+      "filePath": "assets/images/icons/arrow_wipe.svg",
+      "format": "svg",
+      "moduleId": null,
+      "contentIds": [],
+      "illustrationSpecId": null,
+      "category": "ui_icon",
+      "role": "ui_icon",
+      "pairWith": null,
+      "verdict": null,
+      "marker": "none",
+      "width": 240,
+      "height": 240,
+      "aspectRatio": "1:1",
+      "fileSizeBytes": 2287,
+      "alt": {
+        "so": "Fallaadh go'an oo qalloocan: jihada marsashada.",
+        "en": "Dashed curved arrow: direction of wiping.",
+        "ar": "سهم منحنٍ متقطع: اتجاه المسح."
+      },
+      "altReview": {
+        "so": "pending",
+        "en": "pending",
+        "ar": "pending"
+      },
+      "generationStatus": "generated",
+      "generator": "hand-coded SVG (tool/assets/svg_kit.dart), no AI image model",
+      "aiVisualSelfCheck": "passed",
+      "visualReviewStatus": "pending",
+      "religiousReviewStatus": "not_applicable",
+      "approvalStatus": "not_approved",
+      "review": {
+        "visualReviewer": null,
+        "religiousReviewer": null,
+        "approvedBy": null,
+        "approvalDate": null,
+        "notes": null
+      },
+      "mirrorInRtl": false,
+      "shipsInApp": true,
+      "bundled": true,
+      "note": null
+    },
+    {
+      "assetId": "img.icon.arrow_raise",
+      "fileName": "arrow_raise.svg",
+      "filePath": "assets/images/icons/arrow_raise.svg",
+      "format": "svg",
+      "moduleId": null,
+      "contentIds": [],
+      "illustrationSpecId": null,
+      "category": "ui_icon",
+      "role": "ui_icon",
+      "pairWith": null,
+      "verdict": null,
+      "marker": "none",
+      "width": 240,
+      "height": 240,
+      "aspectRatio": "1:1",
+      "fileSizeBytes": 473,
+      "alt": {
+        "so": "Fallaadh kor u socota: kor u qaadid ama kicid.",
+        "en": "Upward arrow: raising or rising.",
+        "ar": "سهم صاعد: رفع أو قيام."
+      },
+      "altReview": {
+        "so": "pending",
+        "en": "pending",
+        "ar": "pending"
+      },
+      "generationStatus": "generated",
+      "generator": "hand-coded SVG (tool/assets/svg_kit.dart), no AI image model",
+      "aiVisualSelfCheck": "passed",
+      "visualReviewStatus": "pending",
+      "religiousReviewStatus": "not_applicable",
+      "approvalStatus": "not_approved",
+      "review": {
+        "visualReviewer": null,
+        "religiousReviewer": null,
+        "approvedBy": null,
+        "approvalDate": null,
+        "notes": null
+      },
+      "mirrorInRtl": false,
+      "shipsInApp": true,
+      "bundled": true,
+      "note": null
+    },
+    {
+      "assetId": "img.icon.arrow_lower",
+      "fileName": "arrow_lower.svg",
+      "filePath": "assets/images/icons/arrow_lower.svg",
+      "format": "svg",
+      "moduleId": null,
+      "contentIds": [],
+      "illustrationSpecId": null,
+      "category": "ui_icon",
+      "role": "ui_icon",
+      "pairWith": null,
+      "verdict": null,
+      "marker": "none",
+      "width": 240,
+      "height": 240,
+      "aspectRatio": "1:1",
+      "fileSizeBytes": 479,
+      "alt": {
+        "so": "Fallaadh hoos u socota: hoos u dhigid ama degid.",
+        "en": "Downward arrow: lowering or going down.",
+        "ar": "سهم نازل: خفض أو هويّ."
+      },
+      "altReview": {
+        "so": "pending",
+        "en": "pending",
+        "ar": "pending"
+      },
+      "generationStatus": "generated",
+      "generator": "hand-coded SVG (tool/assets/svg_kit.dart), no AI image model",
+      "aiVisualSelfCheck": "passed",
+      "visualReviewStatus": "pending",
+      "religiousReviewStatus": "not_applicable",
+      "approvalStatus": "not_approved",
+      "review": {
+        "visualReviewer": null,
+        "religiousReviewer": null,
+        "approvedBy": null,
+        "approvalDate": null,
+        "notes": null
+      },
+      "mirrorInRtl": false,
+      "shipsInApp": true,
+      "bundled": true,
+      "note": null
+    },
+    {
+      "assetId": "img.icon.arrow_bend",
+      "fileName": "arrow_bend.svg",
+      "filePath": "assets/images/icons/arrow_bend.svg",
+      "format": "svg",
+      "moduleId": null,
+      "contentIds": [],
+      "illustrationSpecId": null,
+      "category": "ui_icon",
+      "role": "ui_icon",
+      "pairWith": null,
+      "verdict": null,
+      "marker": "none",
+      "width": 240,
+      "height": 240,
+      "aspectRatio": "1:1",
+      "fileSizeBytes": 1513,
+      "alt": {
+        "so": "Fallaadh hore-hoos u qalloocata: foorarsiga rukuuca.",
+        "en": "Arrow curving forward and down: bending into ruku.",
+        "ar": "سهم منحنٍ إلى الأمام والأسفل: الانحناء للركوع."
+      },
+      "altReview": {
+        "so": "pending",
+        "en": "pending",
+        "ar": "pending"
+      },
+      "generationStatus": "generated",
+      "generator": "hand-coded SVG (tool/assets/svg_kit.dart), no AI image model",
+      "aiVisualSelfCheck": "passed",
+      "visualReviewStatus": "pending",
+      "religiousReviewStatus": "not_applicable",
+      "approvalStatus": "not_approved",
+      "review": {
+        "visualReviewer": null,
+        "religiousReviewer": null,
+        "approvedBy": null,
+        "approvalDate": null,
+        "notes": null
+      },
+      "mirrorInRtl": false,
+      "shipsInApp": true,
+      "bundled": true,
+      "note": null
+    },
+    {
+      "assetId": "img.icon.arrow_head_turn",
+      "fileName": "arrow_head_turn.svg",
+      "filePath": "assets/images/icons/arrow_head_turn.svg",
+      "format": "svg",
+      "moduleId": null,
+      "contentIds": [],
+      "illustrationSpecId": null,
+      "category": "ui_icon",
+      "role": "ui_icon",
+      "pairWith": null,
+      "verdict": null,
+      "marker": "none",
+      "width": 240,
+      "height": 240,
+      "aspectRatio": "1:1",
+      "fileSizeBytes": 1528,
+      "alt": {
+        "so": "Fallaadh jiifta oo qalloocan: madax-jeedsiga salaanta.",
+        "en": "Horizontal curved arrow: turning the head in taslim.",
+        "ar": "سهم أفقي منحنٍ: التفات الرأس في التسليم."
+      },
+      "altReview": {
+        "so": "pending",
+        "en": "pending",
+        "ar": "pending"
+      },
+      "generationStatus": "generated",
+      "generator": "hand-coded SVG (tool/assets/svg_kit.dart), no AI image model",
+      "aiVisualSelfCheck": "passed",
+      "visualReviewStatus": "pending",
+      "religiousReviewStatus": "not_applicable",
+      "approvalStatus": "not_approved",
+      "review": {
+        "visualReviewer": null,
+        "religiousReviewer": null,
+        "approvedBy": null,
+        "approvalDate": null,
+        "notes": null
+      },
+      "mirrorInRtl": false,
+      "shipsInApp": true,
+      "bundled": true,
+      "note": null
+    },
+    {
+      "assetId": "img.icon.arrow_incorrect",
+      "fileName": "arrow_incorrect.svg",
+      "filePath": "assets/images/icons/arrow_incorrect.svg",
+      "format": "svg",
+      "moduleId": null,
+      "contentIds": [],
+      "illustrationSpecId": null,
+      "category": "ui_icon",
+      "role": "ui_icon",
+      "pairWith": null,
+      "verdict": null,
+      "marker": "none",
+      "width": 240,
+      "height": 240,
+      "aspectRatio": "1:1",
+      "fileSizeBytes": 479,
+      "alt": {
+        "so": "Fallaadh cas: dhaqdhaqaaq khaldan.",
+        "en": "Red arrow: an incorrect movement.",
+        "ar": "سهم أحمر: حركة خاطئة."
+      },
+      "altReview": {
+        "so": "pending",
+        "en": "pending",
+        "ar": "pending"
+      },
+      "generationStatus": "generated",
+      "generator": "hand-coded SVG (tool/assets/svg_kit.dart), no AI image model",
+      "aiVisualSelfCheck": "passed",
+      "visualReviewStatus": "pending",
+      "religiousReviewStatus": "not_applicable",
+      "approvalStatus": "not_approved",
+      "review": {
+        "visualReviewer": null,
+        "religiousReviewer": null,
+        "approvedBy": null,
+        "approvalDate": null,
+        "notes": null
+      },
+      "mirrorInRtl": false,
+      "shipsInApp": true,
+      "bundled": true,
+      "note": null
+    },
+    {
+      "assetId": "img.icon.marker_correct",
+      "fileName": "marker_correct.svg",
+      "filePath": "assets/images/icons/marker_correct.svg",
+      "format": "svg",
+      "moduleId": null,
+      "contentIds": [],
+      "illustrationSpecId": null,
+      "category": "ui_icon",
+      "role": "ui_icon",
+      "pairWith": null,
+      "verdict": null,
+      "marker": "none",
+      "width": 240,
+      "height": 240,
+      "aspectRatio": "1:1",
+      "fileSizeBytes": 340,
+      "alt": {
+        "so": "Calaamadda sax (✓) ee wareegga cagaarka ah.",
+        "en": "Correct marker (✓) in a green circle.",
+        "ar": "علامة صحيح (✓) في دائرة خضراء."
+      },
+      "altReview": {
+        "so": "pending",
+        "en": "pending",
+        "ar": "pending"
+      },
+      "generationStatus": "generated",
+      "generator": "hand-coded SVG (tool/assets/svg_kit.dart), no AI image model",
+      "aiVisualSelfCheck": "passed",
+      "visualReviewStatus": "pending",
+      "religiousReviewStatus": "not_applicable",
+      "approvalStatus": "not_approved",
+      "review": {
+        "visualReviewer": null,
+        "religiousReviewer": null,
+        "approvedBy": null,
+        "approvalDate": null,
+        "notes": null
+      },
+      "mirrorInRtl": false,
+      "shipsInApp": true,
+      "bundled": true,
+      "note": null
+    },
+    {
+      "assetId": "img.icon.marker_incorrect",
+      "fileName": "marker_incorrect.svg",
+      "filePath": "assets/images/icons/marker_incorrect.svg",
+      "format": "svg",
+      "moduleId": null,
+      "contentIds": [],
+      "illustrationSpecId": null,
+      "category": "ui_icon",
+      "role": "ui_icon",
+      "pairWith": null,
+      "verdict": null,
+      "marker": "none",
+      "width": 240,
+      "height": 240,
+      "aspectRatio": "1:1",
+      "fileSizeBytes": 457,
+      "alt": {
+        "so": "Calaamadda khalad (✗) ee wareegga cas: waxa baabi'iya.",
+        "en": "Incorrect marker (✗) in a red circle: invalidating.",
+        "ar": "علامة خطأ (✗) في دائرة حمراء: مبطل."
+      },
+      "altReview": {
+        "so": "pending",
+        "en": "pending",
+        "ar": "pending"
+      },
+      "generationStatus": "generated",
+      "generator": "hand-coded SVG (tool/assets/svg_kit.dart), no AI image model",
+      "aiVisualSelfCheck": "passed",
+      "visualReviewStatus": "pending",
+      "religiousReviewStatus": "not_applicable",
+      "approvalStatus": "not_approved",
+      "review": {
+        "visualReviewer": null,
+        "religiousReviewer": null,
+        "approvedBy": null,
+        "approvalDate": null,
+        "notes": null
+      },
+      "mirrorInRtl": false,
+      "shipsInApp": true,
+      "bundled": true,
+      "note": null
+    },
+    {
+      "assetId": "img.icon.marker_caution",
+      "fileName": "marker_caution.svg",
+      "filePath": "assets/images/icons/marker_caution.svg",
+      "format": "svg",
+      "moduleId": null,
+      "contentIds": [],
+      "illustrationSpecId": null,
+      "category": "ui_icon",
+      "role": "ui_icon",
+      "pairWith": null,
+      "verdict": null,
+      "marker": "none",
+      "width": 240,
+      "height": 240,
+      "aspectRatio": "1:1",
+      "fileSizeBytes": 379,
+      "alt": {
+        "so": "Calaamadda digniin (!) ee wareegga oranjiga ah: makruuh ama la sixi karo, ma baabi'iyo.",
+        "en": "Caution marker (!) in an amber circle: disliked or correctable, not invalidating.",
+        "ar": "علامة تنبيه (!) في دائرة كهرمانية: مكروه أو قابل للتصحيح، غير مبطل."
+      },
+      "altReview": {
+        "so": "pending",
+        "en": "pending",
+        "ar": "pending"
+      },
+      "generationStatus": "generated",
+      "generator": "hand-coded SVG (tool/assets/svg_kit.dart), no AI image model",
+      "aiVisualSelfCheck": "passed",
+      "visualReviewStatus": "pending",
+      "religiousReviewStatus": "not_applicable",
+      "approvalStatus": "not_approved",
+      "review": {
+        "visualReviewer": null,
+        "religiousReviewer": null,
+        "approvedBy": null,
+        "approvalDate": null,
+        "notes": null
+      },
+      "mirrorInRtl": false,
+      "shipsInApp": true,
+      "bundled": true,
+      "note": null
+    },
+    {
+      "assetId": "img.icon.highlight_zone",
+      "fileName": "highlight_zone.svg",
+      "filePath": "assets/images/icons/highlight_zone.svg",
+      "format": "svg",
+      "moduleId": null,
+      "contentIds": [],
+      "illustrationSpecId": null,
+      "category": "ui_icon",
+      "role": "ui_icon",
+      "pairWith": null,
+      "verdict": null,
+      "marker": "none",
+      "width": 240,
+      "height": 240,
+      "aspectRatio": "1:1",
+      "fileSizeBytes": 2949,
+      "alt": {
+        "so": "Goobta la iftiimiyay: xubinta jirka ee loo baahan yahay in la fiiriyo.",
+        "en": "Highlight zone: the body part to pay attention to.",
+        "ar": "منطقة التظليل: العضو الذي ينبغي الانتباه إليه."
+      },
+      "altReview": {
+        "so": "pending",
+        "en": "pending",
+        "ar": "pending"
+      },
+      "generationStatus": "generated",
+      "generator": "hand-coded SVG (tool/assets/svg_kit.dart), no AI image model",
+      "aiVisualSelfCheck": "passed",
+      "visualReviewStatus": "pending",
+      "religiousReviewStatus": "not_applicable",
+      "approvalStatus": "not_approved",
+      "review": {
+        "visualReviewer": null,
+        "religiousReviewer": null,
+        "approvedBy": null,
+        "approvalDate": null,
+        "notes": null
+      },
+      "mirrorInRtl": false,
+      "shipsInApp": true,
+      "bundled": true,
+      "note": null
+    }
+  ]
+}

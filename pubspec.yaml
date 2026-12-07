@@ -13,6 +13,7 @@ dependencies:
   flutter_localizations:
     sdk: flutter
   flutter_riverpod: ^3.5.0
+  flutter_svg: ^2.5.1
   go_router: ^18.1.5
   intl: ^0.20.3
   shared_preferences: ^2.5.6
@@ -25,3 +26,10 @@ dev_dependencies:
 flutter:
   uses-material-design: true
   generate: true
+
+  # Only non-religious UI graphics are bundled (arrows and markers).
+  # Religious illustrations (assets/images/wudu|salah|prayer_times) are added
+  # here ONLY after scholarly approval; tool/build_assets.dart fails the
+  # build if an unapproved illustration is registered (CI-06, CI-08).
+  assets:
+    - assets/images/icons/

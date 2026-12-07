@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 1080" width="1440" height="1080">
+<rect x="0" y="0" width="1440" height="1080" rx="32" fill="#F1ECE3"/>
+<path d="M 470 710 C 210 550 270 340 470 450 C 670 340 730 550 470 710 Z" fill="#C8584A" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="640" cy="360" r="66" fill="#FFFFFF"/>
+<circle cx="640" cy="360" r="60" fill="#1B7A4A"/>
+<polyline points="613,360 634,382.8 670,338.4" fill="none" stroke="#FFFFFF" stroke-width="13.2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="840" y="350" width="380" height="240" rx="70" fill="#FFFFFF" stroke="#B9B2A4" stroke-width="8"/>
+<polygon points="940,580 880,680 1020,586" fill="#FFFFFF"/>
+<circle cx="950" cy="470" r="20" fill="#B9B2A4"/>
+<circle cx="1030" cy="470" r="20" fill="#B9B2A4"/>
+<circle cx="1110" cy="470" r="20" fill="#B9B2A4"/>
+<circle cx="1190" cy="330" r="58" fill="#FFFFFF"/>
+<circle cx="1190" cy="330" r="52" fill="#7A5C2E"/>
+<polygon points="1190,297.8 1197.9,319.1 1220.7,320 1202.9,334.2 1209,356.1 1190,343.5 1171,356.1 1177.1,334.2 1159.3,320 1182.1,319.1" fill="#FFFFFF"/>
+</svg>

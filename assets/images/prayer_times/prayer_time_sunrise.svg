@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 1080" width="1440" height="1080">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6FA8DC"/><stop offset="0.55" stop-color="#A9CBEA"/><stop offset="1" stop-color="#F3D7A6"/></linearGradient>
+<radialGradient id="srg" cx="220" cy="780" r="700" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#FFC27A" stop-opacity="0.60"/><stop offset="1" stop-color="#FFC27A" stop-opacity="0"/></radialGradient>
+<radialGradient id="sun" cx="220" cy="780" r="166.4" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#F59A2E" stop-opacity="0.85"/><stop offset="1" stop-color="#F59A2E" stop-opacity="0"/></radialGradient>
+</defs>
+<rect x="0" y="0" width="1440" height="780" fill="url(#sky)"/>
+<rect x="0" y="0" width="1440" height="780" fill="url(#srg)"/>
+<circle cx="220" cy="780" r="166.4" fill="url(#sun)"/>
+<circle cx="220" cy="780" r="52" fill="#F59A2E"/>
+<rect x="0" y="780" width="1440" height="300" fill="#BBA77E"/>
+<rect x="0" y="930" width="1440" height="150" fill="#C6B38A"/>
+<polyline points="0,780 1440,780" fill="none" stroke="#000000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.25"/>
+</svg>
