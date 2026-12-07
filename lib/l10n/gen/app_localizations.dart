@@ -1263,6 +1263,252 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Text'**
   String get referenceFieldQuote;
+
+  /// No description provided for @mistakeGroupAll.
+  ///
+  /// In en, this message translates to:
+  /// **'All'**
+  String get mistakeGroupAll;
+
+  /// No description provided for @mistakeGroupInvalidating.
+  ///
+  /// In en, this message translates to:
+  /// **'Mistakes affecting validity'**
+  String get mistakeGroupInvalidating;
+
+  /// No description provided for @mistakeGroupCorrectable.
+  ///
+  /// In en, this message translates to:
+  /// **'Correctable mistakes'**
+  String get mistakeGroupCorrectable;
+
+  /// No description provided for @mistakeGroupSunnah.
+  ///
+  /// In en, this message translates to:
+  /// **'Departures from the sunnah'**
+  String get mistakeGroupSunnah;
+
+  /// No description provided for @mistakeGroupDisliked.
+  ///
+  /// In en, this message translates to:
+  /// **'Disliked (makruh) practices'**
+  String get mistakeGroupDisliked;
+
+  /// No description provided for @mistakeFilterLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Filter by type'**
+  String get mistakeFilterLabel;
+
+  /// No description provided for @mistakeCatIntention.
+  ///
+  /// In en, this message translates to:
+  /// **'Intention'**
+  String get mistakeCatIntention;
+
+  /// No description provided for @mistakeCatHands.
+  ///
+  /// In en, this message translates to:
+  /// **'Washing the hands'**
+  String get mistakeCatHands;
+
+  /// No description provided for @mistakeCatFace.
+  ///
+  /// In en, this message translates to:
+  /// **'Washing the face'**
+  String get mistakeCatFace;
+
+  /// No description provided for @mistakeCatArms.
+  ///
+  /// In en, this message translates to:
+  /// **'Washing the arms'**
+  String get mistakeCatArms;
+
+  /// No description provided for @mistakeCatHead.
+  ///
+  /// In en, this message translates to:
+  /// **'Wiping the head'**
+  String get mistakeCatHead;
+
+  /// No description provided for @mistakeCatFeet.
+  ///
+  /// In en, this message translates to:
+  /// **'Washing the feet'**
+  String get mistakeCatFeet;
+
+  /// No description provided for @mistakeCatSequence.
+  ///
+  /// In en, this message translates to:
+  /// **'Required sequence'**
+  String get mistakeCatSequence;
+
+  /// No description provided for @mistakeCatBoundaries.
+  ///
+  /// In en, this message translates to:
+  /// **'Washing boundaries'**
+  String get mistakeCatBoundaries;
+
+  /// No description provided for @mistakeCatWaterUsage.
+  ///
+  /// In en, this message translates to:
+  /// **'Water usage'**
+  String get mistakeCatWaterUsage;
+
+  /// No description provided for @mistakeCatWaterBlocking.
+  ///
+  /// In en, this message translates to:
+  /// **'Water-blocking substances'**
+  String get mistakeCatWaterBlocking;
+
+  /// No description provided for @mistakeCatOther.
+  ///
+  /// In en, this message translates to:
+  /// **'Other common mistakes'**
+  String get mistakeCatOther;
+
+  /// No description provided for @comparisonCorrect.
+  ///
+  /// In en, this message translates to:
+  /// **'Correct'**
+  String get comparisonCorrect;
+
+  /// No description provided for @comparisonIncorrect.
+  ///
+  /// In en, this message translates to:
+  /// **'Incorrect'**
+  String get comparisonIncorrect;
+
+  /// No description provided for @comparisonCaution.
+  ///
+  /// In en, this message translates to:
+  /// **'Caution'**
+  String get comparisonCaution;
+
+  /// No description provided for @mistakeExplanation.
+  ///
+  /// In en, this message translates to:
+  /// **'What the mistake is'**
+  String get mistakeExplanation;
+
+  /// No description provided for @mistakeCorrectMethod.
+  ///
+  /// In en, this message translates to:
+  /// **'Correct method'**
+  String get mistakeCorrectMethod;
+
+  /// No description provided for @mistakeIncorrectMethod.
+  ///
+  /// In en, this message translates to:
+  /// **'Incorrect method'**
+  String get mistakeIncorrectMethod;
+
+  /// No description provided for @mistakeEffect.
+  ///
+  /// In en, this message translates to:
+  /// **'Effect on wudu validity'**
+  String get mistakeEffect;
+
+  /// No description provided for @mistakeCorrection.
+  ///
+  /// In en, this message translates to:
+  /// **'Required correction'**
+  String get mistakeCorrection;
+
+  /// No description provided for @mistakeRepeat.
+  ///
+  /// In en, this message translates to:
+  /// **'What must be repeated'**
+  String get mistakeRepeat;
+
+  /// No description provided for @mistakeIntentionality.
+  ///
+  /// In en, this message translates to:
+  /// **'On purpose, forgetting or not knowing'**
+  String get mistakeIntentionality;
+
+  /// No description provided for @mistakeValidYes.
+  ///
+  /// In en, this message translates to:
+  /// **'The wudu remains valid'**
+  String get mistakeValidYes;
+
+  /// No description provided for @mistakeValidNo.
+  ///
+  /// In en, this message translates to:
+  /// **'The wudu is not valid'**
+  String get mistakeValidNo;
+
+  /// No description provided for @mistakeValidDepends.
+  ///
+  /// In en, this message translates to:
+  /// **'It depends on the situation'**
+  String get mistakeValidDepends;
+
+  /// No description provided for @mistakePrevious.
+  ///
+  /// In en, this message translates to:
+  /// **'Previous mistake'**
+  String get mistakePrevious;
+
+  /// No description provided for @mistakeNext.
+  ///
+  /// In en, this message translates to:
+  /// **'Next mistake'**
+  String get mistakeNext;
+
+  /// No description provided for @mistakeCount.
+  ///
+  /// In en, this message translates to:
+  /// **'Mistake {current} of {total}'**
+  String mistakeCount(int current, int total);
+
+  /// No description provided for @relatedMistakes.
+  ///
+  /// In en, this message translates to:
+  /// **'Common mistakes at this step'**
+  String get relatedMistakes;
+
+  /// No description provided for @wuduNonNullifiers.
+  ///
+  /// In en, this message translates to:
+  /// **'Things that do not break wudu'**
+  String get wuduNonNullifiers;
+
+  /// No description provided for @wuduDoubts.
+  ///
+  /// In en, this message translates to:
+  /// **'Doubt and certainty'**
+  String get wuduDoubts;
+
+  /// No description provided for @wuduPrinciple.
+  ///
+  /// In en, this message translates to:
+  /// **'Legal maxim'**
+  String get wuduPrinciple;
+
+  /// No description provided for @nullifierConditions.
+  ///
+  /// In en, this message translates to:
+  /// **'Conditions'**
+  String get nullifierConditions;
+
+  /// No description provided for @nullifierExceptions.
+  ///
+  /// In en, this message translates to:
+  /// **'Exceptions'**
+  String get nullifierExceptions;
+
+  /// No description provided for @nullifierExamples.
+  ///
+  /// In en, this message translates to:
+  /// **'Examples'**
+  String get nullifierExamples;
+
+  /// No description provided for @wuduNullifiersMore.
+  ///
+  /// In en, this message translates to:
+  /// **'Related topics'**
+  String get wuduNullifiersMore;
 }
 
 class _AppLocalizationsDelegate

@@ -17,6 +17,7 @@ import '../learning/reference_section.dart';
 import '../learning/step_viewer.dart';
 import 'data/wudu_progress.dart';
 import 'data/wudu_repository.dart';
+import 'wudu_mistakes.dart';
 import 'wudu_widgets.dart';
 
 /// W04: "Sida Loo Weysaysto": pick a mode, continue, restart or open any
@@ -371,6 +372,12 @@ class WuduStepPage extends StatelessWidget {
         )) ...<Widget>[
           const SizedBox(height: AppSpacing.md),
           RecitationBlock(recitation: r, content: content),
+        ],
+        if (content.mistakesForStep(step.id)
+            case final List<WuduMistake> related
+            when related.isNotEmpty) ...<Widget>[
+          const SizedBox(height: AppSpacing.md),
+          RelatedMistakes(mistakes: related),
         ],
         const SizedBox(height: AppSpacing.md),
         ReferenceSection(

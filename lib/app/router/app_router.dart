@@ -16,6 +16,7 @@ import '../../features/settings/design_gallery_screen.dart';
 import '../../features/settings/settings_screens.dart';
 import '../../features/wudu/data/wudu_repository.dart';
 import '../../features/wudu/wudu_learning.dart';
+import '../../features/wudu/wudu_mistakes.dart';
 import '../../features/wudu/wudu_screens.dart';
 import '../not_found_screen.dart';
 import 'app_shell.dart';
@@ -106,6 +107,21 @@ final Provider<GoRouter> routerProvider = Provider<GoRouter>((Ref ref) {
                       path: topic.segment,
                       builder: (_, _) => WuduTopicScreen(topic: topic),
                     ),
+                  GoRoute(
+                    path: 'mistakes',
+                    builder: (_, _) => const WuduMistakesScreen(),
+                    routes: <RouteBase>[
+                      GoRoute(
+                        path: ':id',
+                        // Root navigator: opened from learning steps too.
+                        parentNavigatorKey: rootKey,
+                        builder: (_, GoRouterState s) =>
+                            WuduMistakeDetailScreen(
+                              id: s.pathParameters['id']!,
+                            ),
+                      ),
+                    ],
+                  ),
                   GoRoute(
                     path: 'compare',
                     builder: (_, _) => const WuduComparisonListScreen(),

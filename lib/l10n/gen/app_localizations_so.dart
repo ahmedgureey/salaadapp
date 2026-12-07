@@ -640,4 +640,130 @@ class AppLocalizationsSo extends AppLocalizations {
 
   @override
   String get referenceFieldQuote => 'Qoraalka';
+
+  @override
+  String get mistakeGroupAll => 'Dhammaan';
+
+  @override
+  String get mistakeGroupInvalidating =>
+      'Khaladaadka saameeya ansaxnimada weysada';
+
+  @override
+  String get mistakeGroupCorrectable => 'Khaladaadka la sixi karo';
+
+  @override
+  String get mistakeGroupSunnah => 'Khaladaadka sunnada khilaafsan';
+
+  @override
+  String get mistakeGroupDisliked => 'Waxyaabaha makruuhka ah';
+
+  @override
+  String get mistakeFilterLabel => 'Kala sooc nooca';
+
+  @override
+  String get mistakeCatIntention => 'Niyadda';
+
+  @override
+  String get mistakeCatHands => 'Dhaqidda calaacalaha';
+
+  @override
+  String get mistakeCatFace => 'Dhaqidda wejiga';
+
+  @override
+  String get mistakeCatArms => 'Dhaqidda gacmaha ilaa xusulka';
+
+  @override
+  String get mistakeCatHead => 'Marsashada madaxa';
+
+  @override
+  String get mistakeCatFeet => 'Dhaqidda lugaha';
+
+  @override
+  String get mistakeCatSequence => 'Tartiibta (kala horraynta)';
+
+  @override
+  String get mistakeCatBoundaries => 'Xuduudaha dhaqidda';
+
+  @override
+  String get mistakeCatWaterUsage => 'Isticmaalka biyaha';
+
+  @override
+  String get mistakeCatWaterBlocking => 'Waxyaabaha biyaha celiya';
+
+  @override
+  String get mistakeCatOther => 'Khaladaad kale';
+
+  @override
+  String get comparisonCorrect => 'Sax';
+
+  @override
+  String get comparisonIncorrect => 'Khalad';
+
+  @override
+  String get comparisonCaution => 'Digniin';
+
+  @override
+  String get mistakeExplanation => 'Sharaxaadda khaladka';
+
+  @override
+  String get mistakeCorrectMethod => 'Habka saxda ah';
+
+  @override
+  String get mistakeIncorrectMethod => 'Habka khaldan';
+
+  @override
+  String get mistakeEffect => 'Saamaynta ansaxnimada weysada';
+
+  @override
+  String get mistakeCorrection => 'Sixitaanka loo baahan yahay';
+
+  @override
+  String get mistakeRepeat => 'Waxa dib loo samaynayo';
+
+  @override
+  String get mistakeIntentionality => 'Ula kac, illoobid iyo jahli';
+
+  @override
+  String get mistakeValidYes => 'Weysadu way ansaxdaa';
+
+  @override
+  String get mistakeValidNo => 'Weysadu ma ansaxdo';
+
+  @override
+  String get mistakeValidDepends => 'Waxay ku xidhan tahay xaaladda';
+
+  @override
+  String get mistakePrevious => 'Khaladka hore';
+
+  @override
+  String get mistakeNext => 'Khaladka xiga';
+
+  @override
+  String mistakeCount(int current, int total) {
+    return 'Khalad $current / $total';
+  }
+
+  @override
+  String get relatedMistakes => 'Khaladaadka caadiga ah ee tallaabadan';
+
+  @override
+  String get wuduNonNullifiers => 'Waxyaabaha aan weysada jebin';
+
+  @override
+  String get wuduDoubts => 'Shakiga iyo hubaasha';
+
+  @override
+  String get wuduPrinciple => 'Qaacidada fiqhiga';
+
+  @override
+  String get nullifierConditions => 'Shuruudaha';
+
+  @override
+  String get nullifierExceptions => 'Waxa laga reebay';
+
+  @override
+  String get nullifierExamples => 'Tusaalooyin';
+
+  @override
+  String get wuduNullifiersMore => 'Arrimo la xidhiidha';
 }

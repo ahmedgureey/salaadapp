@@ -6,11 +6,11 @@ import '../../core/content/content_models.dart';
 import '../../core/dev/dev_content.dart';
 import '../../core/l10n/l10n_ext.dart';
 import '../../core/theme/app_tokens.dart';
-import '../../core/theme/classification.dart';
 import '../../core/widgets/app_scaffold.dart';
 import '../../core/widgets/cards.dart';
 import '../../core/widgets/responsive.dart';
 import '../../l10n/gen/app_localizations.dart';
+import '../learning/arabic_text_block.dart';
 import '../learning/content_item_card.dart';
 import '../learning/generic_screens.dart';
 import '../learning/learning_models.dart';
@@ -18,42 +18,33 @@ import '../learning/reference_section.dart';
 import 'data/wudu_repository.dart';
 import 'wudu_widgets.dart';
 
-/// Wudu topic screens.
-///
-/// Intro, conditions, obligatory and sunnah read the reviewed content
-/// bundle. Mistakes and nullifiers are Phase 6: their navigation entries
-/// exist and still show the Phase 2 development samples.
+/// Wudu topic screens; each reads one topic of the content bundle.
+/// The mistakes screens live in wudu_mistakes.dart (Phase 6).
 enum WuduTopic {
   intro('intro', WuduIds.topicIntro),
   conditions('conditions', WuduIds.topicConditions),
   obligatory('obligatory', WuduIds.topicObligatory),
   sunnah('sunnah', WuduIds.topicSunnah),
-  mistakes('mistakes', null),
-  nullifiers('nullifiers', null);
+  nullifiers('nullifiers', WuduIds.topicNullifiers),
+  nonNullifiers('non-nullifiers', WuduIds.topicNonNullifiers),
+  doubts('doubts', WuduIds.topicDoubts);
 
   const WuduTopic(this.segment, this.topicId);
 
   final String segment;
 
-  /// Content record id, or null for Phase 6 placeholders.
-  final String? topicId;
+  /// Content record id.
+  final String topicId;
 
   String title(AppLocalizations l) => switch (this) {
     WuduTopic.intro => l.wuduIntro,
     WuduTopic.conditions => l.wuduConditions,
     WuduTopic.obligatory => l.wuduObligatory,
     WuduTopic.sunnah => l.wuduSunnah,
-    WuduTopic.mistakes => l.wuduMistakes,
     WuduTopic.nullifiers => l.wuduNullifiers,
+    WuduTopic.nonNullifiers => l.wuduNonNullifiers,
+    WuduTopic.doubts => l.wuduDoubts,
   };
-
-  List<ContentItemData> devItems(AppLocalizations l) {
-    final String p = 'wudu.$segment';
-    return switch (this) {
-      WuduTopic.mistakes => DevContent.mistakes(l, p),
-      _ => DevContent.items(l, p, Classification.wuduNullifier),
-    };
-  }
 }
 
 /// W00: Wudu overview with the eight sections (Phase 5 §2).
@@ -133,6 +124,24 @@ ContentItemData wuduItemCard(
         ContentNote(label: l.wuduMinimumLabel, body: item.minimum!.of(lang)),
       if (item.complete != null)
         ContentNote(label: l.wuduCompleteLabel, body: item.complete!.of(lang)),
+      for (final LocalizedText c in item.conditions)
+        ContentNote(
+          label: l.nullifierConditions,
+          body: c.of(lang),
+          icon: Icons.rule,
+        ),
+      for (final LocalizedText e in item.exceptions)
+        ContentNote(
+          label: l.nullifierExceptions,
+          body: e.of(lang),
+          icon: Icons.remove_circle_outline,
+        ),
+      for (final LocalizedText e in item.examples)
+        ContentNote(
+          label: l.nullifierExamples,
+          body: e.of(lang),
+          icon: Icons.lightbulb_outline,
+        ),
       for (final KhilafNote k in item.khilaf)
         ContentNote(
           label: l.classScholarlyDifference,
@@ -152,23 +161,23 @@ class WuduTopicScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final l = context.l10n;
-    final String? id = topic.topicId;
-    if (id == null) {
-      // Phase 6 placeholder (development samples).
-      return TopicScreen(title: topic.title(l), items: topic.devItems(l));
-    }
+    final String id = topic.topicId;
     return AppScaffold(
       title: topic.title(l),
       body: WuduContentGate(
         hasContent: (WuduContent c) => c.itemsOf(id).isNotEmpty,
         builder: (BuildContext context, WuduContent content) {
           final String lang = langOf(context);
+          final LocalizedText? principle = content.topic(id)?.principle;
           return PageListView(
             children: <Widget>[
+              PreviewBanner(content: content),
+              if (principle != null) ...<Widget>[
+                _PrincipleCard(principle: principle),
+                const SizedBox(height: AppSpacing.md),
+              ],
               ContentItemList(
-                bannerMessage: content.isPreview
-                    ? l.contentPreviewBanner
-                    : null,
+                showBanner: false,
                 intro: content.topic(id)?.description?.of(lang),
                 items: <ContentItemData>[
                   for (final WuduItem item in content.itemsOf(id))
@@ -194,10 +203,94 @@ class WuduTopicScreen extends StatelessWidget {
                   ),
                 ),
               ],
+              ..._relatedLinks(context, content),
             ],
           );
         },
       ),
+    );
+  }
+
+  /// Phase 6: the nullifiers screen leads to the misconceptions and doubts
+  /// sections; the doubts screen leads to the waswasah mistake.
+  List<Widget> _relatedLinks(BuildContext context, WuduContent content) {
+    final l = context.l10n;
+    final String lang = langOf(context);
+    final List<Widget> cards = <Widget>[
+      if (topic == WuduTopic.nullifiers || topic == WuduTopic.doubts)
+        if (content.itemsOf(WuduIds.topicNonNullifiers).isNotEmpty)
+          NavCard(
+            icon: Icons.check_circle_outline,
+            title: l.wuduNonNullifiers,
+            onTap: () => context.push(Routes.wuduNonNullifiers),
+          ),
+      if (topic == WuduTopic.nullifiers || topic == WuduTopic.nonNullifiers)
+        if (content.itemsOf(WuduIds.topicDoubts).isNotEmpty)
+          NavCard(
+            icon: Icons.help_outline,
+            title: l.wuduDoubts,
+            onTap: () => context.push(Routes.wuduDoubts),
+          ),
+      if (topic == WuduTopic.doubts)
+        if (content.mistake(WuduIds.mistakeWaswas) case final WuduMistake m)
+          NavCard(
+            icon: Icons.report_outlined,
+            title: m.title.of(lang),
+            onTap: () => context.push(Routes.wuduMistakeDetail(m.id)),
+          ),
+    ];
+    if (cards.isEmpty) return const <Widget>[];
+    return <Widget>[
+      const SizedBox(height: AppSpacing.lg),
+      Semantics(
+        header: true,
+        child: Text(
+          l.wuduNullifiersMore,
+          style: Theme.of(context).textTheme.titleMedium,
+        ),
+      ),
+      const SizedBox(height: AppSpacing.xs),
+      for (final Widget c in cards) ...<Widget>[
+        c,
+        const SizedBox(height: AppSpacing.xs),
+      ],
+    ];
+  }
+}
+
+/// A legal maxim: the Arabic wording (always RTL, unchanged) and its
+/// translation in the UI language, both from the content bundle.
+class _PrincipleCard extends StatelessWidget {
+  const _PrincipleCard({required this.principle});
+
+  final LocalizedText principle;
+
+  @override
+  Widget build(BuildContext context) {
+    final l = context.l10n;
+    final String lang = langOf(context);
+    final String? arabic = principle.values['ar'];
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.start,
+      children: <Widget>[
+        Semantics(
+          header: true,
+          child: Text(
+            l.wuduPrinciple,
+            style: Theme.of(context).textTheme.titleSmall,
+          ),
+        ),
+        const SizedBox(height: AppSpacing.xs),
+        if (arabic != null)
+          ArabicTextBlock(
+            data: ArabicTextData(
+              arabic: arabic,
+              translation: lang == 'ar' ? '' : principle.of(lang),
+            ),
+          )
+        else
+          Text(principle.of(lang)),
+      ],
     );
   }
 }

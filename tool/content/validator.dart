@@ -50,6 +50,21 @@ const Set<String> kSahw = <String>{
   'not_applicable',
 };
 const Set<String> kTriState = <String>{'yes', 'no', 'depends'};
+
+/// Overview sections of the Wudu mistakes screen (Phase 6 §2).
+const Set<String> kWuduMistakeCategories = <String>{
+  'intention',
+  'hands',
+  'face',
+  'arms',
+  'head',
+  'feet',
+  'sequence',
+  'boundaries',
+  'water_usage',
+  'water_blocking',
+  'other',
+};
 const Set<String> kTypes = <String>{
   'source',
   'citation',
@@ -343,6 +358,18 @@ class ContentValidator {
           id,
           'sujud al-sahw cannot apply to wudu',
         );
+      }
+      // Phase 6 navigation metadata (not rulings): overview category and
+      // the learning steps that link to this mistake.
+      if (id.startsWith('wudu.')) {
+        if (!kWuduMistakeCategories.contains(r['category'])) {
+          _err('missing_field', id, 'category missing or not allowed');
+        }
+        for (final String s in asList(r['stepIds']).whereType<String>()) {
+          if (index[s]?['type'] != 'step') {
+            _err('broken_reference', id, 'stepIds → $s is not a step');
+          }
+        }
       }
     }
 

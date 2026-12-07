@@ -302,6 +302,11 @@
         "en": "How to handle doubt: certainty is not removed by doubt.",
         "ar": "كيفية التعامل مع الشك: اليقين لا يزول بالشك."
       },
+      "principle": {
+        "so": "Hubaal shaki kuma baaba'do.",
+        "en": "Certainty is not removed by doubt.",
+        "ar": "الْيَقِينُ لَا يَزُولُ بِالشَّكِّ"
+      },
       "classification": "informational",
       "madhhabPosition": "not_applicable",
       "itemIds": [

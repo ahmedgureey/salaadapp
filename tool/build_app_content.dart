@@ -48,6 +48,7 @@ Map<String, Object?> buildFullBundle() {
   final List<Map<String, Object?>> wudu = <Map<String, Object?>>[
     ..._records('wudu/wudu_topics.json'),
     ..._records('wudu/wudu_steps.json'),
+    ..._records('mistakes/wudu_mistakes.json'),
   ].where((Map<String, Object?> r) => r['moduleId'] == kModuleId).toList();
 
   final Set<String> recitationIds = <String>{};
@@ -87,6 +88,9 @@ Map<String, Object?> buildFullBundle() {
             'format',
             'contentIds',
             'role',
+            'pairWith',
+            'verdict',
+            'marker',
             'width',
             'height',
             'alt',

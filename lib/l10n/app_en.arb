@@ -290,5 +290,56 @@
         "type": "int"
       }
     }
+  },
+  "mistakeGroupAll": "All",
+  "mistakeGroupInvalidating": "Mistakes affecting validity",
+  "mistakeGroupCorrectable": "Correctable mistakes",
+  "mistakeGroupSunnah": "Departures from the sunnah",
+  "mistakeGroupDisliked": "Disliked (makruh) practices",
+  "mistakeFilterLabel": "Filter by type",
+  "mistakeCatIntention": "Intention",
+  "mistakeCatHands": "Washing the hands",
+  "mistakeCatFace": "Washing the face",
+  "mistakeCatArms": "Washing the arms",
+  "mistakeCatHead": "Wiping the head",
+  "mistakeCatFeet": "Washing the feet",
+  "mistakeCatSequence": "Required sequence",
+  "mistakeCatBoundaries": "Washing boundaries",
+  "mistakeCatWaterUsage": "Water usage",
+  "mistakeCatWaterBlocking": "Water-blocking substances",
+  "mistakeCatOther": "Other common mistakes",
+  "comparisonCorrect": "Correct",
+  "comparisonIncorrect": "Incorrect",
+  "comparisonCaution": "Caution",
+  "mistakeExplanation": "What the mistake is",
+  "mistakeCorrectMethod": "Correct method",
+  "mistakeIncorrectMethod": "Incorrect method",
+  "mistakeEffect": "Effect on wudu validity",
+  "mistakeCorrection": "Required correction",
+  "mistakeRepeat": "What must be repeated",
+  "mistakeIntentionality": "On purpose, forgetting or not knowing",
+  "mistakeValidYes": "The wudu remains valid",
+  "mistakeValidNo": "The wudu is not valid",
+  "mistakeValidDepends": "It depends on the situation",
+  "mistakePrevious": "Previous mistake",
+  "mistakeNext": "Next mistake",
+  "mistakeCount": "Mistake {current} of {total}",
+  "relatedMistakes": "Common mistakes at this step",
+  "wuduNonNullifiers": "Things that do not break wudu",
+  "wuduDoubts": "Doubt and certainty",
+  "wuduPrinciple": "Legal maxim",
+  "nullifierConditions": "Conditions",
+  "nullifierExceptions": "Exceptions",
+  "nullifierExamples": "Examples",
+  "wuduNullifiersMore": "Related topics",
+  "@mistakeCount": {
+    "placeholders": {
+      "current": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
   }
 }

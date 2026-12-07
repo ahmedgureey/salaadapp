@@ -140,9 +140,14 @@ class WuduTopicRecord extends ContentRecord {
     super.description,
     super.citationIds,
     required this.itemIds,
+    this.principle,
   });
 
   final List<String> itemIds;
+
+  /// A legal maxim the topic is built on (e.g. the doubts topic), shown
+  /// with the Arabic wording and its translation.
+  final LocalizedText? principle;
 }
 
 /// A topic item (definition, list of conditions, a nullifier, ...).
@@ -159,6 +164,9 @@ class WuduItem extends ContentRecord {
     this.complete,
     this.recitationIds = const <String>[],
     this.khilaf = const <KhilafNote>[],
+    this.conditions = const <LocalizedText>[],
+    this.exceptions = const <LocalizedText>[],
+    this.examples = const <LocalizedText>[],
   });
 
   final RulingKind ruling;
@@ -167,6 +175,95 @@ class WuduItem extends ContentRecord {
   final LocalizedText? complete;
   final List<String> recitationIds;
   final List<KhilafNote> khilaf;
+
+  /// Structured qualifications (Phase 6 §11). Shown only when the content
+  /// provides them; nothing is inferred from the description.
+  final List<LocalizedText> conditions;
+  final List<LocalizedText> exceptions;
+  final List<LocalizedText> examples;
+}
+
+/// The Phase 6 classification groups of a Wudu mistake. A mistake can belong
+/// to more than one group (e.g. correctable AND makruh); every group is
+/// derived from the reviewed `verdict` and `classification` fields.
+enum MistakeGroup {
+  /// Affects the validity of Wudu (verdict `invalidating`).
+  invalidating,
+
+  /// Can be corrected under its conditions (verdict `correctable`).
+  correctable,
+
+  /// Departs from a sunnah without invalidating (classification `sunnah`).
+  sunnah,
+
+  /// Makruh practice (verdict `disliked_only` or classification `makruh`).
+  disliked;
+
+  Classification get badge => switch (this) {
+    MistakeGroup.invalidating => Classification.invalidatingMistake,
+    MistakeGroup.correctable => Classification.correctableMistake,
+    MistakeGroup.sunnah => Classification.sunnah,
+    MistakeGroup.disliked => Classification.disliked,
+  };
+}
+
+/// Whether the Wudu stays valid after a mistake (content field
+/// `remainsValid`).
+enum Validity { yes, no, depends, unknown }
+
+/// A common Wudu mistake (assets/content/mistakes/wudu_mistakes.json).
+class WuduMistake extends ContentRecord {
+  const WuduMistake({
+    required super.id,
+    required super.title,
+    required super.status,
+    super.description,
+    super.citationIds,
+    required this.category,
+    required this.verdict,
+    required this.classification,
+    this.stepIds = const <String>[],
+    this.correctMethod,
+    this.incorrectMethod,
+    this.consequence,
+    this.correction,
+    this.repetitionNote,
+    this.intentionality,
+    this.remainsValid = Validity.unknown,
+    this.khilaf = const <KhilafNote>[],
+  });
+
+  /// Overview section (intention, face, arms, ...).
+  final String category;
+
+  /// Learning steps that link to this mistake.
+  final List<String> stepIds;
+  final String verdict;
+  final String classification;
+  final LocalizedText? correctMethod;
+  final LocalizedText? incorrectMethod;
+
+  /// Effect on the validity of Wudu.
+  final LocalizedText? consequence;
+
+  /// What must be done to correct it.
+  final LocalizedText? correction;
+
+  /// What has to be repeated (Wudu, prayers), if anything.
+  final LocalizedText? repetitionNote;
+
+  /// Difference between doing it on purpose, forgetting and not knowing.
+  final LocalizedText? intentionality;
+  final Validity remainsValid;
+  final List<KhilafNote> khilaf;
+
+  Set<MistakeGroup> get groups => <MistakeGroup>{
+    if (verdict == 'invalidating') MistakeGroup.invalidating,
+    if (verdict == 'correctable') MistakeGroup.correctable,
+    if (classification == 'sunnah') MistakeGroup.sunnah,
+    if (verdict == 'disliked_only' || classification == 'makruh')
+      MistakeGroup.disliked,
+  };
 }
 
 /// One step of the Wudu guide.
@@ -292,6 +389,8 @@ class IllustrationAsset {
     required this.approved,
     required this.bundled,
     this.alt,
+    this.pairWith,
+    this.marker = 'none',
   });
 
   final String assetId;
@@ -302,6 +401,12 @@ class IllustrationAsset {
   final bool approved;
   final bool bundled;
   final LocalizedText? alt;
+
+  /// The other half of a correct/incorrect comparison.
+  final String? pairWith;
+
+  /// Comparison marker: `check`, `cross`, `caution` or `none`.
+  final String marker;
 
   /// Only approved, bundled artwork may be displayed (CI-08). Anything else
   /// shows the neutral pending placeholder; nothing is substituted.

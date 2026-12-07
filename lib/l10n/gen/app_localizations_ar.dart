@@ -277,7 +277,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get wuduCompare => 'الصحيح والخطأ';
 
   @override
-  String get wuduNullifiers => 'نواقض الوضوء';
+  String get wuduNullifiers => 'نَوَاقِضُ الْوُضُوءِ';
 
   @override
   String get wuduDua => 'الدعاء بعد الوضوء';
@@ -634,4 +634,129 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get referenceFieldQuote => 'النص';
+
+  @override
+  String get mistakeGroupAll => 'الكل';
+
+  @override
+  String get mistakeGroupInvalidating => 'أخطاء تؤثر في صحة الوضوء';
+
+  @override
+  String get mistakeGroupCorrectable => 'أخطاء يمكن تداركها';
+
+  @override
+  String get mistakeGroupSunnah => 'مخالفة السنة';
+
+  @override
+  String get mistakeGroupDisliked => 'المكروهات';
+
+  @override
+  String get mistakeFilterLabel => 'التصفية حسب النوع';
+
+  @override
+  String get mistakeCatIntention => 'النية';
+
+  @override
+  String get mistakeCatHands => 'غسل الكفين';
+
+  @override
+  String get mistakeCatFace => 'غسل الوجه';
+
+  @override
+  String get mistakeCatArms => 'غسل اليدين إلى المرفقين';
+
+  @override
+  String get mistakeCatHead => 'مسح الرأس';
+
+  @override
+  String get mistakeCatFeet => 'غسل الرجلين';
+
+  @override
+  String get mistakeCatSequence => 'الترتيب';
+
+  @override
+  String get mistakeCatBoundaries => 'حدود الغسل';
+
+  @override
+  String get mistakeCatWaterUsage => 'استعمال الماء';
+
+  @override
+  String get mistakeCatWaterBlocking => 'الحائل';
+
+  @override
+  String get mistakeCatOther => 'أخطاء أخرى';
+
+  @override
+  String get comparisonCorrect => 'صحيح';
+
+  @override
+  String get comparisonIncorrect => 'خطأ';
+
+  @override
+  String get comparisonCaution => 'تنبيه';
+
+  @override
+  String get mistakeExplanation => 'بيان الخطأ';
+
+  @override
+  String get mistakeCorrectMethod => 'الطريقة الصحيحة';
+
+  @override
+  String get mistakeIncorrectMethod => 'الطريقة الخاطئة';
+
+  @override
+  String get mistakeEffect => 'الأثر على صحة الوضوء';
+
+  @override
+  String get mistakeCorrection => 'التدارك المطلوب';
+
+  @override
+  String get mistakeRepeat => 'ما يجب إعادته';
+
+  @override
+  String get mistakeIntentionality => 'العمد والسهو والجهل';
+
+  @override
+  String get mistakeValidYes => 'الوضوء صحيح';
+
+  @override
+  String get mistakeValidNo => 'الوضوء غير صحيح';
+
+  @override
+  String get mistakeValidDepends => 'يتوقف على الحال';
+
+  @override
+  String get mistakePrevious => 'الخطأ السابق';
+
+  @override
+  String get mistakeNext => 'الخطأ التالي';
+
+  @override
+  String mistakeCount(int current, int total) {
+    return 'الخطأ $current من $total';
+  }
+
+  @override
+  String get relatedMistakes => 'أخطاء شائعة في هذه الخطوة';
+
+  @override
+  String get wuduNonNullifiers => 'ما لا ينقض الوضوء';
+
+  @override
+  String get wuduDoubts => 'الشك واليقين';
+
+  @override
+  String get wuduPrinciple => 'القاعدة الفقهية';
+
+  @override
+  String get nullifierConditions => 'الشروط';
+
+  @override
+  String get nullifierExceptions => 'المستثنيات';
+
+  @override
+  String get nullifierExamples => 'أمثلة';
+
+  @override
+  String get wuduNullifiersMore => 'مواضيع ذات صلة';
 }

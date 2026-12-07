@@ -100,6 +100,7 @@ class ContentItemList extends StatelessWidget {
     required this.items,
     this.intro,
     this.bannerMessage,
+    this.showBanner = true,
   });
 
   final List<ContentItemData> items;
@@ -108,12 +109,15 @@ class ContentItemList extends StatelessWidget {
   /// Text of the top banner; defaults to the development-sample notice.
   final String? bannerMessage;
 
+  /// False when the screen shows its own banner above this list.
+  final bool showBanner;
+
   @override
   Widget build(BuildContext context) {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: <Widget>[
-        DevContentBanner(message: bannerMessage),
+        if (showBanner) DevContentBanner(message: bannerMessage),
         if (intro != null) ...<Widget>[
           Text(intro!, style: Theme.of(context).textTheme.bodyLarge),
           const SizedBox(height: AppSpacing.md),

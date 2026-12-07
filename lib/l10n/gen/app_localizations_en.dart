@@ -640,4 +640,129 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get referenceFieldQuote => 'Text';
+
+  @override
+  String get mistakeGroupAll => 'All';
+
+  @override
+  String get mistakeGroupInvalidating => 'Mistakes affecting validity';
+
+  @override
+  String get mistakeGroupCorrectable => 'Correctable mistakes';
+
+  @override
+  String get mistakeGroupSunnah => 'Departures from the sunnah';
+
+  @override
+  String get mistakeGroupDisliked => 'Disliked (makruh) practices';
+
+  @override
+  String get mistakeFilterLabel => 'Filter by type';
+
+  @override
+  String get mistakeCatIntention => 'Intention';
+
+  @override
+  String get mistakeCatHands => 'Washing the hands';
+
+  @override
+  String get mistakeCatFace => 'Washing the face';
+
+  @override
+  String get mistakeCatArms => 'Washing the arms';
+
+  @override
+  String get mistakeCatHead => 'Wiping the head';
+
+  @override
+  String get mistakeCatFeet => 'Washing the feet';
+
+  @override
+  String get mistakeCatSequence => 'Required sequence';
+
+  @override
+  String get mistakeCatBoundaries => 'Washing boundaries';
+
+  @override
+  String get mistakeCatWaterUsage => 'Water usage';
+
+  @override
+  String get mistakeCatWaterBlocking => 'Water-blocking substances';
+
+  @override
+  String get mistakeCatOther => 'Other common mistakes';
+
+  @override
+  String get comparisonCorrect => 'Correct';
+
+  @override
+  String get comparisonIncorrect => 'Incorrect';
+
+  @override
+  String get comparisonCaution => 'Caution';
+
+  @override
+  String get mistakeExplanation => 'What the mistake is';
+
+  @override
+  String get mistakeCorrectMethod => 'Correct method';
+
+  @override
+  String get mistakeIncorrectMethod => 'Incorrect method';
+
+  @override
+  String get mistakeEffect => 'Effect on wudu validity';
+
+  @override
+  String get mistakeCorrection => 'Required correction';
+
+  @override
+  String get mistakeRepeat => 'What must be repeated';
+
+  @override
+  String get mistakeIntentionality => 'On purpose, forgetting or not knowing';
+
+  @override
+  String get mistakeValidYes => 'The wudu remains valid';
+
+  @override
+  String get mistakeValidNo => 'The wudu is not valid';
+
+  @override
+  String get mistakeValidDepends => 'It depends on the situation';
+
+  @override
+  String get mistakePrevious => 'Previous mistake';
+
+  @override
+  String get mistakeNext => 'Next mistake';
+
+  @override
+  String mistakeCount(int current, int total) {
+    return 'Mistake $current of $total';
+  }
+
+  @override
+  String get relatedMistakes => 'Common mistakes at this step';
+
+  @override
+  String get wuduNonNullifiers => 'Things that do not break wudu';
+
+  @override
+  String get wuduDoubts => 'Doubt and certainty';
+
+  @override
+  String get wuduPrinciple => 'Legal maxim';
+
+  @override
+  String get nullifierConditions => 'Conditions';
+
+  @override
+  String get nullifierExceptions => 'Exceptions';
+
+  @override
+  String get nullifierExamples => 'Examples';
+
+  @override
+  String get wuduNullifiersMore => 'Related topics';
 }

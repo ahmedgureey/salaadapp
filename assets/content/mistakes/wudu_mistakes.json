@@ -7,6 +7,10 @@
       "id": "wudu.mistake.elbows_missed",
       "type": "mistake",
       "moduleId": "wudu.module",
+      "category": "arms",
+      "stepIds": [
+        "wudu.step.wash_arms"
+      ],
       "title": {
         "so": "Xusulka oo aan la dhaqin",
         "en": "Not washing the elbows",
@@ -85,6 +89,10 @@
       "id": "wudu.mistake.heels_dry",
       "type": "mistake",
       "moduleId": "wudu.module",
+      "category": "feet",
+      "stepIds": [
+        "wudu.step.wash_feet"
+      ],
       "title": {
         "so": "Cidhibta oo qallalan",
         "en": "Leaving the heels dry",
@@ -164,6 +172,8 @@
       "id": "wudu.mistake.barrier",
       "type": "mistake",
       "moduleId": "wudu.module",
+      "category": "water_blocking",
+      "stepIds": [],
       "title": {
         "so": "Wax biyaha celiya oo xubinta saaran",
         "en": "A barrier on the limb",
@@ -244,6 +254,8 @@
       "id": "wudu.mistake.order_changed",
       "type": "mistake",
       "moduleId": "wudu.module",
+      "category": "sequence",
+      "stepIds": [],
       "title": {
         "so": "Tartiibka oo la jebiyo",
         "en": "Breaking the required sequence",
@@ -319,6 +331,10 @@
       "id": "wudu.mistake.head_not_wiped",
       "type": "mistake",
       "moduleId": "wudu.module",
+      "category": "head",
+      "stepIds": [
+        "wudu.step.wipe_head"
+      ],
       "title": {
         "so": "Madaxa oo aan la marsan (cimaamad/koofiyad oo keliya)",
         "en": "Not wiping the head itself (only a cap or turban)",
@@ -408,6 +424,10 @@
       "id": "wudu.mistake.face_incomplete",
       "type": "mistake",
       "moduleId": "wudu.module",
+      "category": "face",
+      "stepIds": [
+        "wudu.step.wash_face"
+      ],
       "title": {
         "so": "Wejiga oo aan si buuxda loo dhaqin",
         "en": "Not washing the whole face",
@@ -486,6 +506,10 @@
       "id": "wudu.mistake.spoken_niyyah_required",
       "type": "mistake",
       "moduleId": "wudu.module",
+      "category": "intention",
+      "stepIds": [
+        "wudu.step.intention"
+      ],
       "title": {
         "so": "In la rumaysto in niyadda carrabka lagu dhawaaqo waajib tahay",
         "en": "Believing the spoken intention is obligatory",
@@ -553,6 +577,8 @@
       "id": "wudu.mistake.more_than_three",
       "type": "mistake",
       "moduleId": "wudu.module",
+      "category": "water_usage",
+      "stepIds": [],
       "title": {
         "so": "Ka badinta saddex jeer",
         "en": "Washing more than three times",
@@ -620,6 +646,8 @@
       "id": "wudu.mistake.wasting_water",
       "type": "mistake",
       "moduleId": "wudu.module",
+      "category": "water_usage",
+      "stepIds": [],
       "title": {
         "so": "Biyo khasaarid",
         "en": "Wasting water",
@@ -690,6 +718,8 @@
       "id": "wudu.mistake.wiping_neck",
       "type": "mistake",
       "moduleId": "wudu.module",
+      "category": "other",
+      "stepIds": [],
       "title": {
         "so": "Marsashada qoorta oo loo haysto sunno adag",
         "en": "Treating wiping the neck as an established sunnah",
@@ -770,6 +800,8 @@
       "id": "wudu.mistake.waswas",
       "type": "mistake",
       "moduleId": "wudu.module",
+      "category": "other",
+      "stepIds": [],
       "title": {
         "so": "Shaki badan (waswaas)",
         "en": "Excessive doubt (waswasah)",

@@ -40,6 +40,40 @@ abstract final class WuduIds {
   static const String topicSunnah = 'wudu.topic.sunnah';
   static const String topicDua = 'wudu.topic.dua_after';
   static const String duaItem = 'wudu.item.dua_after';
+  static const String topicMistakes = 'wudu.topic.mistakes';
+  static const String topicNullifiers = 'wudu.topic.nullifiers';
+  static const String topicNonNullifiers = 'wudu.topic.non_nullifiers';
+  static const String topicDoubts = 'wudu.topic.doubts';
+  static const String mistakeWaswas = 'wudu.mistake.waswas';
+}
+
+/// Overview sections of the mistakes screen, in display order (Phase 6 §2).
+const List<String> kWuduMistakeCategories = <String>[
+  'intention',
+  'hands',
+  'face',
+  'arms',
+  'head',
+  'feet',
+  'sequence',
+  'boundaries',
+  'water_usage',
+  'water_blocking',
+  'other',
+];
+
+/// The illustrations of one mistake: a correct/incorrect pair and any
+/// explainer. Every field is null/empty when the manifest has no entry;
+/// nothing is substituted.
+@immutable
+class MistakeArt {
+  const MistakeArt({this.correct, this.incorrect, this.explainers = const []});
+
+  final IllustrationAsset? correct;
+  final IllustrationAsset? incorrect;
+  final List<IllustrationAsset> explainers;
+
+  bool get hasPair => correct != null || incorrect != null;
 }
 
 /// All Wudu content of one channel, with lookups.
@@ -51,6 +85,7 @@ class WuduContent {
     required this._topics,
     required this._items,
     required this._steps,
+    required this._mistakes,
     required this._recitations,
     required this._citations,
     required this._sources,
@@ -65,6 +100,7 @@ class WuduContent {
     topics: const <String, WuduTopicRecord>{},
     items: const <String, WuduItem>{},
     steps: const <String, WuduStep>{},
+    mistakes: const <String, WuduMistake>{},
     recitations: const <String, Recitation>{},
     citations: const <String, Citation>{},
     sources: const <String, SourceWork>{},
@@ -87,6 +123,10 @@ class WuduContent {
     final Map<String, WuduTopicRecord> topics = <String, WuduTopicRecord>{};
     final Map<String, WuduItem> items = <String, WuduItem>{};
     final Map<String, WuduStep> steps = <String, WuduStep>{};
+    final Map<String, WuduMistake> mistakes = <String, WuduMistake>{};
+    List<LocalizedText> texts(Object? raw) => <LocalizedText>[
+      for (final Object? p in asJsonList(raw)) ?LocalizedText.parse(p),
+    ];
 
     for (final Object? raw in asJsonList(root['records'])) {
       if (!keep(raw)) continue;
@@ -115,6 +155,7 @@ class WuduContent {
             description: description,
             citationIds: citations,
             itemIds: asStringList(r['itemIds']),
+            principle: LocalizedText.parse(r['principle']),
           );
         case 'item':
           items[id] = WuduItem(
@@ -124,13 +165,40 @@ class WuduContent {
             description: description,
             citationIds: citations,
             ruling: RulingKind.parse(r['classification']),
-            points: <LocalizedText>[
-              for (final Object? p in asJsonList(r['points']))
-                ?LocalizedText.parse(p),
-            ],
+            points: texts(r['points']),
             minimum: LocalizedText.parse(r['minimum']),
             complete: LocalizedText.parse(r['complete']),
             recitationIds: asStringList(r['recitationIds']),
+            khilaf: _khilafOf(r),
+            conditions: texts(r['conditions']),
+            exceptions: texts(r['exceptions']),
+            examples: texts(r['examples']),
+          );
+        case 'mistake':
+          mistakes[id] = WuduMistake(
+            id: id,
+            title: title,
+            status: status,
+            description: description,
+            citationIds: citations,
+            category: r['category'] as String? ?? 'other',
+            stepIds: asStringList(r['stepIds']),
+            verdict: r['verdict'] as String? ?? '',
+            classification: r['classification'] as String? ?? '',
+            correctMethod: LocalizedText.parse(r['correctMethod']),
+            incorrectMethod: LocalizedText.parse(r['incorrectMethod']),
+            consequence: LocalizedText.parse(r['consequence']),
+            correction: LocalizedText.parse(r['correction']),
+            repetitionNote: LocalizedText.parse(
+              asJsonMap(r['repetitionRequired'])['note'],
+            ),
+            intentionality: LocalizedText.parse(r['intentionality']),
+            remainsValid: switch (r['remainsValid']) {
+              'yes' => Validity.yes,
+              'no' => Validity.no,
+              'depends' => Validity.depends,
+              _ => Validity.unknown,
+            },
             khilaf: _khilafOf(r),
           );
         case 'step':
@@ -227,6 +295,8 @@ class WuduContent {
             approved: a['approvalStatus'] == 'approved',
             bundled: a['bundled'] == true,
             alt: LocalizedText.parse(a['alt']),
+            pairWith: a['pairWith'] as String?,
+            marker: a['marker'] as String? ?? 'none',
           ),
     ];
 
@@ -248,6 +318,7 @@ class WuduContent {
       topics: topics,
       items: items,
       steps: steps,
+      mistakes: mistakes,
       recitations: recitations,
       citations: citations,
       sources: sources,
@@ -268,6 +339,7 @@ class WuduContent {
   final Map<String, WuduTopicRecord> _topics;
   final Map<String, WuduItem> _items;
   final Map<String, WuduStep> _steps;
+  final Map<String, WuduMistake> _mistakes;
   final Map<String, Recitation> _recitations;
   final Map<String, Citation> _citations;
   final Map<String, SourceWork> _sources;
@@ -280,6 +352,45 @@ class WuduContent {
   WuduTopicRecord? topic(String id) => _topics[id];
   WuduItem? item(String id) => _items[id];
   WuduStep? step(String id) => _steps[id];
+  WuduMistake? mistake(String id) => _mistakes[id];
+
+  /// Every mistake in reading order: the mistakes topic's order first, then
+  /// any mistake the topic does not list (so none is hidden).
+  List<WuduMistake> get mistakes {
+    final List<String> order =
+        _topics[WuduIds.topicMistakes]?.itemIds ?? const <String>[];
+    return <WuduMistake>[
+      for (final String id in order) ?_mistakes[id],
+      for (final WuduMistake m in _mistakes.values)
+        if (!order.contains(m.id)) m,
+    ];
+  }
+
+  /// Mistakes linked to a learning step (Phase 6 §12).
+  List<WuduMistake> mistakesForStep(String stepId) => <WuduMistake>[
+    for (final WuduMistake m in mistakes)
+      if (m.stepIds.contains(stepId)) m,
+  ];
+
+  /// The correct/incorrect illustrations and explainers of a mistake.
+  MistakeArt artFor(String mistakeId) {
+    IllustrationAsset? find(String role) {
+      for (final IllustrationAsset a in assets) {
+        if (a.role == role && a.contentIds.contains(mistakeId)) return a;
+      }
+      return null;
+    }
+
+    return MistakeArt(
+      correct: find('comparison_correct'),
+      incorrect: find('comparison_incorrect'),
+      explainers: <IllustrationAsset>[
+        for (final IllustrationAsset a in assets)
+          if (a.role == 'explainer' && a.contentIds.contains(mistakeId)) a,
+      ],
+    );
+  }
+
   Recitation? recitation(String id) => _recitations[id];
   Citation? citation(String id) => _citations[id];
   SourceWork? source(String id) => _sources[id];
@@ -341,7 +452,8 @@ class WuduContent {
   }
 
   /// True when nothing can be shown (e.g. nothing approved yet).
-  bool get isEmpty => _guides.isEmpty && _topics.isEmpty && _steps.isEmpty;
+  bool get isEmpty =>
+      _guides.isEmpty && _topics.isEmpty && _steps.isEmpty && _mistakes.isEmpty;
 }
 
 /// Loads the Wudu bundle for the active channel. No network, no database.

@@ -15,6 +15,9 @@ abstract final class Routes {
   static const String wuduMistakes = '/wudu/mistakes';
   static const String wuduCompare = '/wudu/compare';
   static const String wuduNullifiers = '/wudu/nullifiers';
+  static const String wuduNonNullifiers = '/wudu/non-nullifiers';
+  static const String wuduDoubts = '/wudu/doubts';
+  static String wuduMistakeDetail(String id) => '/wudu/mistakes/$id';
   static const String wuduDua = '/wudu/dua';
   static const String wuduLearn = '/wudu/learn';
   static String wuduLearnStep(String mode, [int step = 0]) =>
