@@ -16,13 +16,28 @@ void main() {
         for (final IllustrationAsset a in previewSalahContent.assets)
           a.assetId: a,
       };
-      expect(kSalahDraftSvg, hasLength(28));
+      expect(kSalahDraftSvg, hasLength(31));
       for (final String id in kSalahDraftSvg.keys) {
         final IllustrationAsset? a = byId[id];
         expect(a, isNotNull, reason: '$id has no manifest asset');
         expect(a!.approved, isFalse, reason: '$id must stay a draft');
         expect(a.gender, isNot('female'), reason: '$id is a male figure');
       }
+    });
+
+    test('every prayer step and sahw step has a male draft', () {
+      final SalahContent c = previewSalahContent;
+      bool drawn(String contentId) => c
+          .illustrationsFor(contentId)
+          .any((IllustrationAsset a) => kSalahDraftSvg.containsKey(a.assetId));
+      final Set<String> missing = <String>{
+        for (final SalahPrayer p in c.prayers)
+          for (final SalahEntry e in c.sequenceOf(p.key))
+            if (!drawn(e.actionId)) e.actionId,
+        for (final WuduStep s in c.sahwSteps)
+          if (!drawn(s.id)) s.id,
+      };
+      expect(missing, isEmpty);
     });
 
     test('drafts never stand in for the female view', () {

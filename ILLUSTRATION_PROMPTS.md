@@ -404,6 +404,17 @@ SCENE: Identical framing: the tap fully open, water splashing far beyond the han
 
 ## Dufcad 3 — Tallaabooyinka salaadda
 
+### `salah_niyyah.webp`
+
+- **ID:** `img.salah.niyyah` · **Meesha:** `assets/images/salah/steps/salah_niyyah.webp`
+- **Nuxurka:** `salah.action.niyyah`
+- **Tixraac:** `character_master_reference.webp`, `character_hands_feet_reference.webp`
+- **Calaamad:** none
+
+```text
+SCENE: Full body, front view on a plain prayer mat: standing upright, arms relaxed at the sides, a small heart symbol on the chest. No arrows, no text.
+```
+
 ### `salah_standing_before.webp`
 
 - **ID:** `img.salah.standing_before` · **Meesha:** `assets/images/salah/steps/salah_standing_before.webp`
@@ -440,7 +451,7 @@ SCENE: Side view, full body: the hands shown mid-way rising from the sides towar
 ### `salah_qiyam.webp`
 
 - **ID:** `img.salah.qiyam` · **Meesha:** `assets/images/salah/steps/salah_qiyam.webp`
-- **Nuxurka:** `salah.action.qiyam` · **Spec:** `ill.salah.qiyam.main`
+- **Nuxurka:** `salah.action.qiyam`, `salah.action.istiftah`, `salah.action.taawwudh`, `salah.action.fatiha`, `salah.action.ameen`, `salah.action.surah` · **Spec:** `ill.salah.qiyam.main`
 - **Tixraac:** `character_master_reference.webp`, `character_hands_feet_reference.webp`
 - **Calaamad:** none
 
@@ -572,7 +583,7 @@ SCENE: Rear three-quarter view, full body: seated with the left hip on the mat, 
 ### `salah_tashahhud_final.webp`
 
 - **ID:** `img.salah.tashahhud_final` · **Meesha:** `assets/images/salah/steps/salah_tashahhud_final.webp`
-- **Nuxurka:** `salah.action.final_tashahhud`, `salah.action.salawat_final` · **Spec:** `ill.salah.tashahhud_final.main`
+- **Nuxurka:** `salah.action.final_tashahhud`, `salah.action.salawat_final`, `salah.action.final_dua` · **Spec:** `ill.salah.tashahhud_final.main`
 - **Tixraac:** `character_master_reference.webp`, `character_hands_feet_reference.webp`
 - **Calaamad:** none
 
@@ -594,7 +605,7 @@ SCENE: Front three-quarter view, full body standing upright (i'tidal) with both 
 ### `salah_taslim_right.webp`
 
 - **ID:** `img.salah.taslim_right` · **Meesha:** `assets/images/salah/steps/salah_taslim_right.webp`
-- **Nuxurka:** `salah.action.taslim_first` · **Spec:** `ill.salah.taslim.main`
+- **Nuxurka:** `salah.action.taslim_first`, `salah.sahw.step.taslim` · **Spec:** `ill.salah.taslim.main`
 - **Tixraac:** `character_master_reference.webp`, `character_hands_feet_reference.webp`
 - **Calaamad:** none
 
@@ -605,7 +616,7 @@ SCENE: Front view, seated in tawarruk, upper body: head turned to HIS right so h
 ### `salah_taslim_left.webp`
 
 - **ID:** `img.salah.taslim_left` · **Meesha:** `assets/images/salah/steps/salah_taslim_left.webp`
-- **Nuxurka:** `salah.action.taslim_second` · **Spec:** `ill.salah.taslim.main`
+- **Nuxurka:** `salah.action.taslim_second`, `salah.sahw.step.taslim` · **Spec:** `ill.salah.taslim.main`
 - **Tixraac:** `character_master_reference.webp`, `character_hands_feet_reference.webp`
 - **Calaamad:** none
 
@@ -622,6 +633,28 @@ SCENE: Same framing as the taslim-right image, head turned to HIS left, curved g
 
 ```text
 SCENE: Side view, four small poses in a row, identical scale: (1) final sitting (tawarruk), (2) sujud, (3) sitting, (4) sujud. Thin green arrows between the poses. No numbers or text.
+```
+
+### `salah_sahw_tashahhud.webp`
+
+- **ID:** `img.salah.sahw_tashahhud` · **Meesha:** `assets/images/salah/steps/salah_sahw_tashahhud.webp`
+- **Nuxurka:** `salah.sahw.step.after_tashahhud`
+- **Tixraac:** `character_master_reference.webp`, `character_hands_feet_reference.webp`
+- **Calaamad:** none
+
+```text
+SCENE: Side view, full body in iftirash (not tawarruk): sitting on the left foot, right foot upright, hands on the thighs, right index finger raised.
+```
+
+### `salah_sahw_sitting.webp`
+
+- **ID:** `img.salah.sahw_sitting` · **Meesha:** `assets/images/salah/steps/salah_sahw_sitting.webp`
+- **Nuxurka:** `salah.sahw.step.sitting`
+- **Tixraac:** `character_master_reference.webp`, `character_hands_feet_reference.webp`
+- **Calaamad:** none
+
+```text
+SCENE: Side view: a faint small sujud pose, then the full sitting pose between the prostrations, with a green upward arrow between them.
 ```
 
 ## Dufcad 4 — Faahfaahinta salaadda

@@ -4,22 +4,38 @@
 
 ## 1. Sawirada (`ASSET_MANIFEST.json`, moduleId `salah.module`)
 
-Wadarta: **40** · la ansixiyay: **0** · bundled: **0** · faylka jira: **2** (labada explainer SVG, `generationStatus: generated`) · maqan: **38**.
+Wadarta: **43** · la ansixiyay: **0** · bundled: **0** · faylka jira: **2** (labada explainer SVG, `generationStatus: generated`) · maqan: **41**.
 
 Sawirada waxay ku xiran yihiin **action-ka**, ma aha tallaabada, sidaas darteed isla sawirka ayaa muuqda salaad kasta iyo rakcad kasta (tusaale `img.salah.sujud` → `sujud_first` + `sujud_second` ee 17-ka rakcadood).
 
 ### Sawirada tijaabada ee code-ka lagu sawiray (preview kaliya)
 
-28 sawir oo SVG ah (20 tallaabo + 8 faahfaahin) ayaa lagu sawiray code bilaash ah: `art_drafts/svg/salah_steps_svg.dart` → `art_drafts/svg/salah_*.svg`. Magaca faylku wuxuu la mid yahay stem-ka `filePath` ee manifest-ka, sidaas darteed `tool/build_app_content.dart` wuxuu ku xiraa assetId-ga oo wuxuu qoraa `lib/core/content/preview/salah_draft_art.g.dart` (`kSalahDraftSvg`).
+31 sawir oo SVG ah (23 tallaabo + 8 faahfaahin) ayaa lagu sawiray code bilaash ah: `art_drafts/svg/salah_steps_svg.dart` → `art_drafts/svg/salah_*.svg`. Magaca faylku wuxuu la mid yahay stem-ka `filePath` ee manifest-ka, sidaas darteed `tool/build_app_content.dart` wuxuu ku xiraa assetId-ga oo wuxuu qoraa `lib/core/content/preview/salah_draft_art.g.dart` (`kSalahDraftSvg`).
 
 - **Lama ansixin, culimo ma eegin.** Manifest-ka waxba lagama beddelin: weli `not_approved`, `bundled: false`. Kuma jiraan `pubspec.yaml`.
 - Waxay muuqdaan **kaliya** dhismaha `--dart-define=BAROSALAADA_CONTENT_PREVIEW=true`. Dhismaha caadiga ah/release-ka wuxuu muujiyaa placeholder-ka (map-ku waa tree-shaken).
 - Qaab kasta wuxuu raacayaa qoraalka `alt` ee manifest-ka; wax cusub laguma darin. Waa sawir fudud oo calaamad ah, ma aha tilmaan sax ah oo jir ahaaneed.
 - **Rag kaliya.** Doorashada haweenka waxay muujinaysaa placeholder-ka; sawirka ragga ma beddelo.
 - Sawirada Marxaladda 8 (sax/khalad) lama samayn.
+- **Meel kasta oo tallaabo ah hadda sawir ayay leedahay** (preview, rag). Tijaabada `salah_draft_art_test.dart` ayaa hubisa in tallaabo kasta oo salaad iyo sahw ah ay sawir leedahay.
 - Sidoo kale 32-ka sawir ee tijaabada weysada (`wudu_*.svg`, `kWuduDraftSvg`) ayaa branch-kan la keenay.
 
-### Tallaabooyinka (role `step`) — 20
+### Meelaha sawirka ka maqnaa ee la buuxiyay
+
+Tallaabooyinkan sawir uma lahayn (placeholder ayaa ka muuqday). Sawirka waxaa laga doortay qoraalka `movement` ee xogta, xukun cusub lama abuurin. Isbeddelka waxaa lagu sameeyay `tool/assets/inventory.dart` → `ASSET_MANIFEST.json`.
+
+| Tallaabo | Sawirka | Sababta (xogta) |
+|---|---|---|
+| istiftah, ta'awwudh, Faatixa, Aamiin, suurad | `img.salah.qiyam` (hore u jiray) | waxaa lagu akhriyaa qiyaamka: "Standing; no movement" |
+| ducada salaanta ka hor (`final_dua`) | `img.salah.tashahhud_final` (hore u jiray) | isla fadhiga salliga, oo horeba sawirkan u isticmaalay |
+| salaanta sahwiga | `img.salah.taslim_right` + `taslim_left` (hore u jiray) | "Head right, then left." |
+| niyadda | **`img.salah.niyyah`** (cusub) | "standing figure with a heart symbol" |
+| tashahhudka ka hor sahwiga | **`img.salah.sahw_tashahhud`** (cusub) | "Sit in iftirash, since prostrations are still due" |
+| fadhiga labada sujuud ee sahwiga | **`img.salah.sahw_sitting`** (cusub) | "Upward arrow (sujud → sitting)" |
+
+Culimadu ha xaqiijiyaan: ducada dambe sawirkeeda farta murdisada waa kor u taagan tahay (sida tashahhudka dambe).
+
+### Tallaabooyinka (role `step`) — 23 (20 hore + 3 cusub)
 
 | assetId | contentIds | xaalad |
 |---|---|---|
@@ -43,6 +59,9 @@ Sawirada waxay ku xiran yihiin **action-ka**, ma aha tallaabada, sidaas darteed 
 | img.salah.taslim_right | salah.action.taslim_first | maqan, lama ansixin |
 | img.salah.taslim_left | salah.action.taslim_second | maqan, lama ansixin |
 | img.salah.sujud_sahw | guide.sahw, sahw first/second sujud | maqan, lama ansixin |
+| img.salah.niyyah | salah.action.niyyah | maqan, lama ansixin (cusub) |
+| img.salah.sahw_tashahhud | salah.sahw.step.after_tashahhud | maqan, lama ansixin (cusub) |
+| img.salah.sahw_sitting | salah.sahw.step.sitting | maqan, lama ansixin (cusub) |
 
 ### Faahfaahin (role `detail`) — 8
 

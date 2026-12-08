@@ -456,6 +456,18 @@ final List<AssetSpec> kAssets = <AssetSpec>[
 
   // ----------------------------------------------------------- salah steps --
   const AssetSpec(
+    id: 'img.salah.niyyah',
+    path: '$_ss/salah_niyyah.webp',
+    module: 'salah',
+    category: 'salah_step',
+    role: 'step',
+    contentIds: <String>['salah.action.niyyah'],
+    so: 'Niyadda: ninka oo taagan, qiblada u jeeda, calaamad qalbi ah oo laabta ku taal; niyaddu waa qalbiga. Dhaqdhaqaaq ma jiro.',
+    en: 'Intention: the man standing, facing the qibla, with a heart symbol on the chest; the intention is in the heart. No movement.',
+    ar: 'النية: الرجل واقف مستقبل القبلة، وعلى صدره رمز القلب؛ النية محلها القلب. لا حركة.',
+    scene: 'Full body, front view on a plain prayer mat: standing upright, arms relaxed at the sides, a small heart symbol on the chest. No arrows, no text.',
+  ),
+  const AssetSpec(
     id: 'img.salah.standing_before',
     path: '$_ss/salah_standing_before.webp',
     module: 'salah',
@@ -498,7 +510,15 @@ final List<AssetSpec> kAssets = <AssetSpec>[
     module: 'salah',
     category: 'salah_step',
     role: 'step',
-    contentIds: <String>['salah.action.qiyam'],
+    contentIds: <String>[
+      'salah.action.qiyam',
+      // Recited standing in qiyam ("Standing; no movement").
+      'salah.action.istiftah',
+      'salah.action.taawwudh',
+      'salah.action.fatiha',
+      'salah.action.ameen',
+      'salah.action.surah',
+    ],
     specId: 'ill.salah.qiyam.main',
     so: 'Qiyaamka: si toosan u taagan, gacanta midig oo bidixda dul saaran laabta hoosteeda, indhuhu meesha sujuudda.',
     en: 'Qiyam: standing upright, right hand over the left below the chest, eyes on the place of prostration.',
@@ -658,6 +678,8 @@ final List<AssetSpec> kAssets = <AssetSpec>[
     contentIds: <String>[
       'salah.action.final_tashahhud',
       'salah.action.salawat_final',
+      // Same sitting, after the salawat and before taslim.
+      'salah.action.final_dua',
     ],
     specId: 'ill.salah.tashahhud_final.main',
     so: 'Tashahhudka dambe: fadhiga tawarruk, farta murdisada midig oo kor u taagan.',
@@ -684,7 +706,7 @@ final List<AssetSpec> kAssets = <AssetSpec>[
     module: 'salah',
     category: 'salah_step',
     role: 'step',
-    contentIds: <String>['salah.action.taslim_first'],
+    contentIds: <String>['salah.action.taslim_first', 'salah.sahw.step.taslim'],
     specId: 'ill.salah.taslim.main',
     so: 'Salaanta midig: madaxa oo midig u jeedsaday ilaa dhabanka laga arko. Fallaadh qalloocan oo midig u socota.',
     en: 'Taslim to the right: the head turned right until the cheek can be seen. A curved arrow to the right.',
@@ -697,7 +719,10 @@ final List<AssetSpec> kAssets = <AssetSpec>[
     module: 'salah',
     category: 'salah_step',
     role: 'step',
-    contentIds: <String>['salah.action.taslim_second'],
+    contentIds: <String>[
+      'salah.action.taslim_second',
+      'salah.sahw.step.taslim',
+    ],
     specId: 'ill.salah.taslim.main',
     so: 'Salaanta bidix: madaxa oo bidix u jeedsaday ilaa dhabanka laga arko. Fallaadh qalloocan oo bidix u socota.',
     en: 'Taslim to the left: the head turned left until the cheek can be seen. A curved arrow to the left.',
@@ -719,6 +744,30 @@ final List<AssetSpec> kAssets = <AssetSpec>[
     en: 'Sujud al-sahw: after the final tashahhud, two prostrations with a sitting between them, then taslim. Arrows in sequence.',
     ar: 'سجود السهو: بعد التشهد الأخير سجدتان بينهما جلسة ثم التسليم. أسهم متتابعة.',
     scene: 'Side view, four small poses in a row, identical scale: (1) final sitting (tawarruk), (2) sujud, (3) sitting, (4) sujud. Thin green arrows between the poses. No numbers or text.',
+  ),
+  const AssetSpec(
+    id: 'img.salah.sahw_tashahhud',
+    path: '$_ss/salah_sahw_tashahhud.webp',
+    module: 'salah',
+    category: 'salah_step',
+    role: 'step',
+    contentIds: <String>['salah.sahw.step.after_tashahhud'],
+    so: 'Ka hor sujuudda sahwiga: tashahhudka dambe oo lagu akhriyo fadhiga iftiraashka, maadaama sujuuddii weli dhiman tahay; farta murdisada midig oo kor u taagan.',
+    en: 'Before sujud al-sahw: the final tashahhud recited in iftirash sitting, since the prostrations are still due; right index finger raised.',
+    ar: 'قبل سجود السهو: يُقرأ التشهد الأخير في جلسة الافتراش لأن السجود لم يُؤدَّ بعد، مع رفع السبابة اليمنى.',
+    scene: 'Side view, full body in iftirash (not tawarruk): sitting on the left foot, right foot upright, hands on the thighs, right index finger raised.',
+  ),
+  const AssetSpec(
+    id: 'img.salah.sahw_sitting',
+    path: '$_ss/salah_sahw_sitting.webp',
+    module: 'salah',
+    category: 'salah_step',
+    role: 'step',
+    contentIds: <String>['salah.sahw.step.sitting'],
+    so: 'Sujuudda sahwiga: fadhiga labada sujuud dhexdooda, sida salaadda oo kale, oo deggan. Fallaadh kor u socota (sujuud → fadhi).',
+    en: 'Sujud al-sahw: sitting between the two prostrations, as in the prayer, and still. An upward arrow (sujud → sitting).',
+    ar: 'سجود السهو: الجلوس بين السجدتين كما في الصلاة مع الطمأنينة. سهم صاعد (من السجود إلى الجلوس).',
+    scene: 'Side view: a faint small sujud pose, then the full sitting pose between the prostrations, with a green upward arrow between them.',
   ),
 
   // --------------------------------------------------------- salah details --

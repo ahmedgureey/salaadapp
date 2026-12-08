@@ -73,7 +73,7 @@ flutter run -d web-server --web-port 8081 --dart-define=BAROSALAADA_CONTENT_PREV
 
 Dhismaha caadiga ah (define la'aan) wuxuu muujiyaa xaaladda "sugaya ansixinta".
 
-Preview-gu wuxuu sidoo kale muujiyaa **28 sawir oo tijaabo ah** (SVG, code bilaash ah, rag kaliya) oo laga sameeyay qoraalka `alt` ee manifest-ka: `art_drafts/svg/salah_steps_svg.dart` → `kSalahDraftSvg`. Lama ansixin; release-ka kuma jiraan. Faahfaahin: `SALAH_ASSET_CHECKLIST.md`.
+Preview-gu wuxuu sidoo kale muujiyaa **31 sawir oo tijaabo ah** (tallaabo kasta oo salaad iyo sahw ah) (SVG, code bilaash ah, rag kaliya) oo laga sameeyay qoraalka `alt` ee manifest-ka: `art_drafts/svg/salah_steps_svg.dart` → `kSalahDraftSvg`. Lama ansixin; release-ka kuma jiraan. Faahfaahin: `SALAH_ASSET_CHECKLIST.md`.
 
 ## 7. Isbeddello kale
 

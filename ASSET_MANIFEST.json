@@ -1573,6 +1573,53 @@
       "note": null
     },
     {
+      "assetId": "img.salah.niyyah",
+      "fileName": "salah_niyyah.webp",
+      "filePath": "assets/images/salah/steps/salah_niyyah.webp",
+      "format": "webp",
+      "moduleId": "salah.module",
+      "contentIds": [
+        "salah.action.niyyah"
+      ],
+      "illustrationSpecId": null,
+      "category": "salah_step",
+      "role": "step",
+      "pairWith": null,
+      "verdict": null,
+      "marker": "none",
+      "width": 1440,
+      "height": 1080,
+      "aspectRatio": "4:3",
+      "fileSizeBytes": null,
+      "alt": {
+        "so": "Niyadda: ninka oo taagan, qiblada u jeeda, calaamad qalbi ah oo laabta ku taal; niyaddu waa qalbiga. Dhaqdhaqaaq ma jiro.",
+        "en": "Intention: the man standing, facing the qibla, with a heart symbol on the chest; the intention is in the heart. No movement.",
+        "ar": "النية: الرجل واقف مستقبل القبلة، وعلى صدره رمز القلب؛ النية محلها القلب. لا حركة."
+      },
+      "altReview": {
+        "so": "pending",
+        "en": "pending",
+        "ar": "pending"
+      },
+      "generationStatus": "missing",
+      "generator": null,
+      "aiVisualSelfCheck": null,
+      "visualReviewStatus": "pending",
+      "religiousReviewStatus": "pending",
+      "approvalStatus": "not_approved",
+      "review": {
+        "visualReviewer": null,
+        "religiousReviewer": null,
+        "approvedBy": null,
+        "approvalDate": null,
+        "notes": null
+      },
+      "mirrorInRtl": false,
+      "shipsInApp": true,
+      "bundled": false,
+      "note": null
+    },
+    {
       "assetId": "img.salah.standing_before",
       "fileName": "salah_standing_before.webp",
       "filePath": "assets/images/salah/steps/salah_standing_before.webp",
@@ -1721,7 +1768,12 @@
       "format": "webp",
       "moduleId": "salah.module",
       "contentIds": [
-        "salah.action.qiyam"
+        "salah.action.qiyam",
+        "salah.action.istiftah",
+        "salah.action.taawwudh",
+        "salah.action.fatiha",
+        "salah.action.ameen",
+        "salah.action.surah"
       ],
       "illustrationSpecId": "ill.salah.qiyam.main",
       "category": "salah_step",
@@ -2289,7 +2341,8 @@
       "moduleId": "salah.module",
       "contentIds": [
         "salah.action.final_tashahhud",
-        "salah.action.salawat_final"
+        "salah.action.salawat_final",
+        "salah.action.final_dua"
       ],
       "illustrationSpecId": "ill.salah.tashahhud_final.main",
       "category": "salah_step",
@@ -2383,7 +2436,8 @@
       "format": "webp",
       "moduleId": "salah.module",
       "contentIds": [
-        "salah.action.taslim_first"
+        "salah.action.taslim_first",
+        "salah.sahw.step.taslim"
       ],
       "illustrationSpecId": "ill.salah.taslim.main",
       "category": "salah_step",
@@ -2430,7 +2484,8 @@
       "format": "webp",
       "moduleId": "salah.module",
       "contentIds": [
-        "salah.action.taslim_second"
+        "salah.action.taslim_second",
+        "salah.sahw.step.taslim"
       ],
       "illustrationSpecId": "ill.salah.taslim.main",
       "category": "salah_step",
@@ -2495,6 +2550,100 @@
         "so": "Sujuudda sahwiga: tashahhudka dambe kadib, laba sujuud oo uu dhexeeyo fadhi, kadibna salaan. Fallaadho is xiga.",
         "en": "Sujud al-sahw: after the final tashahhud, two prostrations with a sitting between them, then taslim. Arrows in sequence.",
         "ar": "سجود السهو: بعد التشهد الأخير سجدتان بينهما جلسة ثم التسليم. أسهم متتابعة."
+      },
+      "altReview": {
+        "so": "pending",
+        "en": "pending",
+        "ar": "pending"
+      },
+      "generationStatus": "missing",
+      "generator": null,
+      "aiVisualSelfCheck": null,
+      "visualReviewStatus": "pending",
+      "religiousReviewStatus": "pending",
+      "approvalStatus": "not_approved",
+      "review": {
+        "visualReviewer": null,
+        "religiousReviewer": null,
+        "approvedBy": null,
+        "approvalDate": null,
+        "notes": null
+      },
+      "mirrorInRtl": false,
+      "shipsInApp": true,
+      "bundled": false,
+      "note": null
+    },
+    {
+      "assetId": "img.salah.sahw_tashahhud",
+      "fileName": "salah_sahw_tashahhud.webp",
+      "filePath": "assets/images/salah/steps/salah_sahw_tashahhud.webp",
+      "format": "webp",
+      "moduleId": "salah.module",
+      "contentIds": [
+        "salah.sahw.step.after_tashahhud"
+      ],
+      "illustrationSpecId": null,
+      "category": "salah_step",
+      "role": "step",
+      "pairWith": null,
+      "verdict": null,
+      "marker": "none",
+      "width": 1440,
+      "height": 1080,
+      "aspectRatio": "4:3",
+      "fileSizeBytes": null,
+      "alt": {
+        "so": "Ka hor sujuudda sahwiga: tashahhudka dambe oo lagu akhriyo fadhiga iftiraashka, maadaama sujuuddii weli dhiman tahay; farta murdisada midig oo kor u taagan.",
+        "en": "Before sujud al-sahw: the final tashahhud recited in iftirash sitting, since the prostrations are still due; right index finger raised.",
+        "ar": "قبل سجود السهو: يُقرأ التشهد الأخير في جلسة الافتراش لأن السجود لم يُؤدَّ بعد، مع رفع السبابة اليمنى."
+      },
+      "altReview": {
+        "so": "pending",
+        "en": "pending",
+        "ar": "pending"
+      },
+      "generationStatus": "missing",
+      "generator": null,
+      "aiVisualSelfCheck": null,
+      "visualReviewStatus": "pending",
+      "religiousReviewStatus": "pending",
+      "approvalStatus": "not_approved",
+      "review": {
+        "visualReviewer": null,
+        "religiousReviewer": null,
+        "approvedBy": null,
+        "approvalDate": null,
+        "notes": null
+      },
+      "mirrorInRtl": false,
+      "shipsInApp": true,
+      "bundled": false,
+      "note": null
+    },
+    {
+      "assetId": "img.salah.sahw_sitting",
+      "fileName": "salah_sahw_sitting.webp",
+      "filePath": "assets/images/salah/steps/salah_sahw_sitting.webp",
+      "format": "webp",
+      "moduleId": "salah.module",
+      "contentIds": [
+        "salah.sahw.step.sitting"
+      ],
+      "illustrationSpecId": null,
+      "category": "salah_step",
+      "role": "step",
+      "pairWith": null,
+      "verdict": null,
+      "marker": "none",
+      "width": 1440,
+      "height": 1080,
+      "aspectRatio": "4:3",
+      "fileSizeBytes": null,
+      "alt": {
+        "so": "Sujuudda sahwiga: fadhiga labada sujuud dhexdooda, sida salaadda oo kale, oo deggan. Fallaadh kor u socota (sujuud → fadhi).",
+        "en": "Sujud al-sahw: sitting between the two prostrations, as in the prayer, and still. An upward arrow (sujud → sitting).",
+        "ar": "سجود السهو: الجلوس بين السجدتين كما في الصلاة مع الطمأنينة. سهم صاعد (من السجود إلى الجلوس)."
       },
       "altReview": {
         "so": "pending",

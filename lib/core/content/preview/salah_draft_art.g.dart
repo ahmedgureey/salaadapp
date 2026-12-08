@@ -353,6 +353,31 @@ const Map<String, String> kSalahDraftSvg = <String, String>{
 <polygon points="452,300 442.2,280.8 461.8,280.8" fill="#1B7A4A"/>
 
 </svg>''',
+  'img.salah.niyyah': r'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" width="480" height="360">
+<rect x="0" y="0" width="480" height="360" rx="24" fill="#F1ECE3"/>
+<rect x="150" y="330" width="180" height="10" rx="4" fill="#DCCFB8"/>
+<polyline points="24,340 456,340" fill="none" stroke="#3A362F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.2"/>
+<rect x="196" y="246" width="40" height="80" rx="10" fill="#9C9283"/>
+<rect x="244" y="246" width="40" height="80" rx="10" fill="#9C9283"/>
+<ellipse cx="214" cy="328" rx="24" ry="8" fill="#D8B48E"/>
+<ellipse cx="266" cy="328" rx="24" ry="8" fill="#D8B48E"/>
+<path d="M196,120 L284,120 Q302,124 304,146 L292,256 L188,256 L176,146 Q178,124 196,120 Z" fill="#CFC6B5"/>
+<rect x="229" y="100" width="22" height="24" rx="6" fill="#C9A27B"/>
+<ellipse cx="209" cy="74" rx="7" ry="11" fill="#C9A27B"/>
+<ellipse cx="271" cy="74" rx="7" ry="11" fill="#C9A27B"/>
+<ellipse cx="240" cy="72" rx="31" ry="38" fill="#D8B48E"/>
+<path d="M209,66 Q206,32 240,32 Q274,32 271,66 Q262,48 240,46 Q218,48 209,66 Z" fill="#3A362F"/>
+<g>
+<polyline points="188,134 176,236" fill="none" stroke="#CFC6B5" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="292,134 304,236" fill="none" stroke="#CFC6B5" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="175" cy="248" r="12" fill="#D8B48E"/>
+<circle cx="305" cy="248" r="12" fill="#D8B48E"/>
+</g>
+<circle cx="240" cy="176" r="34" fill="#F5BF6B" fill-opacity="0.4"/>
+<g transform="translate(240,178) scale(1.6)">
+<path d="M0,10 C-18,-4 -14,-20 0,-11 C14,-20 18,-4 0,10 Z" fill="#1B7A4A" stroke="#FFFFFF" stroke-width="2.5"/>
+</g>
+</svg>''',
   'img.salah.qiyam': r'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" width="480" height="360">
 <rect x="0" y="0" width="480" height="360" rx="24" fill="#F1ECE3"/>
 <rect x="40" y="330" width="400" height="10" rx="4" fill="#DCCFB8"/>
@@ -573,6 +598,78 @@ const Map<String, String> kSalahDraftSvg = <String, String>{
 <polygon points="404,152 377.8,145.2 397.5,125.8" fill="#FFFFFF"/>
 <polyline points="150,96 156.2,93.7 162.4,91.6 168.6,89.7 174.7,87.8 180.8,86.2 186.8,84.6 192.8,83.2 198.7,82 204.6,80.9 210.5,80 216.3,79.2 222.1,78.5 227.9,78 233.6,77.6 239.3,77.4 244.9,77.3 250.5,77.4 256,77.6 261.5,78 267,78.5 272.4,79.2 277.8,80 283.2,80.9 288.5,82 293.8,83.2 299,84.6 304.2,86.2 309.3,87.8 314.5,89.7 319.5,91.6 324.6,93.7 329.6,96 334.5,98.4 339.4,101 344.3,103.7 349.1,106.5 353.9,109.5 358.7,112.6 363.4,115.9 368.1,119.3 372.7,122.9 377.3,126.6 381.8,130.5 386.3,134.5 390.8,138.7" fill="none" stroke="#1B7A4A" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
 <polygon points="404,152 383.5,145.2 397.4,131.4" fill="#1B7A4A"/>
+
+</svg>''',
+  'img.salah.sahw_sitting': r'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" width="480" height="360">
+<rect x="0" y="0" width="480" height="360" rx="24" fill="#F1ECE3"/>
+<rect x="40" y="330" width="400" height="10" rx="4" fill="#DCCFB8"/>
+<polyline points="24,340 456,340" fill="none" stroke="#3A362F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.2"/>
+<g opacity="0.35">
+<g transform="translate(-18.2,178.2) scale(0.4)">
+<polyline points="312,276 274,294" fill="none" stroke="#B9AF9C" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="274,294 310,318" fill="none" stroke="#C9A27B" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="310" cy="318" r="9" fill="#C9A27B"/>
+<polyline points="226,240 244,316 172,304" fill="none" stroke="#857C6E" stroke-width="28" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="172,304 188,322" fill="none" stroke="#C9A27B" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="322,280 340,290" fill="none" stroke="#C9A27B" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="236,244 322,280" fill="none" stroke="#CFC6B5" stroke-width="50" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="236,244 254,320 182,308" fill="none" stroke="#9C9283" stroke-width="28" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="182,308 198,326" fill="none" stroke="#D8B48E" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="362" cy="302" r="26" fill="#D8B48E"/>
+<path d="M378,323.7 L379.6,322.4 L381.1,321 L382.5,319.5 L383.8,317.9 L385,316.2 L386,314.4 L386.9,312.5 L387.6,310.6 L388.2,308.6 L388.6,306.6 L388.9,304.6 L389,302.5 L389,300.5 L388.8,298.4 L388.4,296.4 L387.9,294.4 L387.2,292.4 L386.4,290.5 L385.5,288.7 L384.4,286.9 L383.2,285.3 L381.9,283.7 L380.4,282.2 L378.8,280.9 L377.2,279.7 L375.4,278.6 L373.6,277.6 L371.7,276.8 L369.8,276.1 L367.8,275.6 L365.8,275.3 L363.7,275.1 L361.6,275 L359.6,275.1 L357.5,275.4 L355.5,275.8 L353.5,276.4 L351.6,277.1 L349.7,277.9 L347.9,279 Z" fill="#3A362F"/>
+<polygon points="346.7,330.1 346.2,318.4 356.7,324.2" fill="#D8B48E"/>
+<polyline points="322,280 284,298" fill="none" stroke="#CFC6B5" stroke-width="21" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="284,298 320,322" fill="none" stroke="#D8B48E" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="320" cy="322" r="10" fill="#D8B48E"/>
+
+</g>
+</g>
+<polyline points="150,300 150,293.8 150,287.5 150,281.3 150,275 150,268.8 150,262.5 150,256.3 150,250 150,243.8 150,237.5 150,231.3 150,225 150,218.8 150,212.5 150,206.3 150,200 150,193.8 150,187.5 150,181.3 150,175 150,168.8" fill="none" stroke="#FFFFFF" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="150,150 163.8,173.3 136.2,173.3" fill="#FFFFFF"/>
+<polyline points="150,300 150,293.8 150,287.5 150,281.3 150,275 150,268.8 150,262.5 150,256.3 150,250 150,243.8 150,237.5 150,231.3 150,225 150,218.8 150,212.5 150,206.3 150,200 150,193.8 150,187.5 150,181.3 150,175 150,168.8" fill="none" stroke="#1B7A4A" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="150,150 159.8,169.3 140.2,169.3" fill="#1B7A4A"/>
+
+<polyline points="230,199 244,253" fill="none" stroke="#B9AF9C" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="244,253 278,297" fill="none" stroke="#C9A27B" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="278" cy="297" r="9" fill="#C9A27B"/>
+<polyline points="218,285 300,313 208,317" fill="none" stroke="#857C6E" stroke-width="28" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="208,317 164,321" fill="none" stroke="#C9A27B" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="236,202 238,188" fill="none" stroke="#C9A27B" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="224,288 236,202" fill="none" stroke="#CFC6B5" stroke-width="50" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="224,288 306,316 204,298" fill="none" stroke="#9C9283" stroke-width="28" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="204,298 218,326" fill="none" stroke="#D8B48E" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="242" cy="160" r="26" fill="#D8B48E"/>
+<path d="M256.8,137.4 L255,136.3 L253.1,135.4 L251.2,134.6 L249.3,134 L247.3,133.5 L245.2,133.2 L243.2,133 L241.1,133 L239.1,133.2 L237,133.5 L235,133.9 L233,134.5 L231.1,135.3 L229.3,136.2 L227.5,137.2 L225.8,138.4 L224.2,139.7 L222.7,141.1 L221.3,142.6 L220.1,144.3 L218.9,146 L217.9,147.8 L217.1,149.7 L216.3,151.6 L215.8,153.6 L215.4,155.6 L215.1,157.6 L215,159.7 L215.1,161.8 L215.3,163.8 L215.6,165.8 L216.2,167.8 L216.8,169.8 L217.7,171.7 L218.6,173.5 L219.7,175.2 L220.9,176.9 L222.3,178.5 L223.8,179.9 L225.3,181.2 Z" fill="#3A362F"/>
+<polygon points="273.7,164.5 262.9,169.1 264.6,157.2" fill="#D8B48E"/>
+<polyline points="236,202 250,256" fill="none" stroke="#CFC6B5" stroke-width="21" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="250,256 284,300" fill="none" stroke="#D8B48E" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="284" cy="300" r="10" fill="#D8B48E"/>
+
+</svg>''',
+  'img.salah.sahw_tashahhud': r'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" width="480" height="360">
+<rect x="0" y="0" width="480" height="360" rx="24" fill="#F1ECE3"/>
+<rect x="40" y="330" width="400" height="10" rx="4" fill="#DCCFB8"/>
+<polyline points="24,340 456,340" fill="none" stroke="#3A362F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.2"/>
+<polyline points="230,199 244,253" fill="none" stroke="#B9AF9C" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="244,253 278,297" fill="none" stroke="#C9A27B" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="278" cy="297" r="9" fill="#C9A27B"/>
+<polyline points="218,285 300,313 208,317" fill="none" stroke="#857C6E" stroke-width="28" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="208,317 164,321" fill="none" stroke="#C9A27B" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="236,202 238,188" fill="none" stroke="#C9A27B" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="224,288 236,202" fill="none" stroke="#CFC6B5" stroke-width="50" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="224,288 306,316 204,298" fill="none" stroke="#9C9283" stroke-width="28" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="204,298 218,326" fill="none" stroke="#D8B48E" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="242" cy="160" r="26" fill="#D8B48E"/>
+<path d="M256.8,137.4 L255,136.3 L253.1,135.4 L251.2,134.6 L249.3,134 L247.3,133.5 L245.2,133.2 L243.2,133 L241.1,133 L239.1,133.2 L237,133.5 L235,133.9 L233,134.5 L231.1,135.3 L229.3,136.2 L227.5,137.2 L225.8,138.4 L224.2,139.7 L222.7,141.1 L221.3,142.6 L220.1,144.3 L218.9,146 L217.9,147.8 L217.1,149.7 L216.3,151.6 L215.8,153.6 L215.4,155.6 L215.1,157.6 L215,159.7 L215.1,161.8 L215.3,163.8 L215.6,165.8 L216.2,167.8 L216.8,169.8 L217.7,171.7 L218.6,173.5 L219.7,175.2 L220.9,176.9 L222.3,178.5 L223.8,179.9 L225.3,181.2 Z" fill="#3A362F"/>
+<polygon points="273.7,164.5 262.9,169.1 264.6,157.2" fill="#D8B48E"/>
+<polyline points="236,202 250,256" fill="none" stroke="#CFC6B5" stroke-width="21" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="250,256 284,300" fill="none" stroke="#D8B48E" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="284" cy="300" r="10" fill="#D8B48E"/>
+<polyline points="290,296 300,274" fill="none" stroke="#D8B48E" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="322,290 322.5,288.3 323,286.7 323.5,285 324,283.3 324.5,281.7 325,280 325.5,278.3 326,276.7 326.5,275 327,273.3 327.5,271.7 328,270 328.5,268.3 329,266.7 329.5,265 330,263.3 330.5,261.7" fill="none" stroke="#FFFFFF" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="334,250 339.4,270.2 318.4,263.8" fill="#FFFFFF"/>
+<polyline points="322,290 322.5,288.3 323,286.7 323.5,285 324,283.3 324.5,281.7 325,280 325.5,278.3 326,276.7 326.5,275 327,273.3 327.5,271.7 328,270 328.5,268.3 329,266.7 329.5,265 330,263.3 330.5,261.7" fill="none" stroke="#1B7A4A" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="334,250 336.8,265.2 323.3,261.2" fill="#1B7A4A"/>
 
 </svg>''',
   'img.salah.standing_before': r'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" width="480" height="360">

@@ -31,7 +31,9 @@ Kuwan waxay xogta ku jiraan; app-ku wuxuu u muujiyaa sida ay yihiin. Fadlan xaqi
 8. **Kala-saarka** salaanta 2aad = sunnah hay'ah; salaanta 1aad = rukun; ameen/istiftah/ta'awwudh/suurad/duco = sunnah hay'ah.
 9. **Tirinta rukumada** (17 sida Safiinatun Najaa vs. tiro yar sida Minhaaj) — farqi tirin oo keliya (`salah.item.pillars`).
 10. **Hagaha Sahwiga:** tallaabooyinka `after_tashahhud` (rukun), labada sujuud iyo fadhiga (sunnah), salaanta (rukun).
-11. **Summadaha hub-ka:** "Arkaanta Salaadda", "Sunnada Salaadda", "Waxyaabaha Salaadda Buriya", "Sujuudda Sahwiga" (brief-ka ayay ka yimaadeen) — xaqiiji ereyada.
+11. **Sawirka `img.salah.sujud_sahw`:** qoraalka `scene`-ka (inventory) wuxuu leeyahay "(1) final sitting (tawarruk)", laakiin xogta sahwiga (`salah.sahw.step.after_tashahhud`) waxay leedahay "Sit in iftirash, since prostrations are still due". Sawirka tijaabada ah wuxuu raacay xogta (iftiraash). **Fadlan go'aamiya mid sax ah**, kadib qoraalka kale ha la saxo.
+12. **Sawirada tallaabooyinka akhriska:** istiftah, ta'awwudh, Faatixa, Aamiin iyo suuradda waxay isticmaalaan sawirka qiyaamka; ducada dambe waxay isticmaashaa sawirka tashahhudka dambe (farta oo kor u taagan). Xaqiiji.
+13. **Summadaha hub-ka:** "Arkaanta Salaadda", "Sunnada Salaadda", "Waxyaabaha Salaadda Buriya", "Sujuudda Sahwiga" (brief-ka ayay ka yimaadeen) — xaqiiji ereyada.
 
 ## 3. Su'aalaha furan ee xogta (`openQuestions`)
 

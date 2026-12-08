@@ -292,6 +292,22 @@ String armsFolded() => [
 /// Facing the qibla, upright, arms at the sides. No arrows.
 String standingBefore() => doc([mat(x0: 150, x1: 330), frontFigure()]);
 
+/// Intention: standing, facing the qibla, a heart on the chest. No
+/// movement.
+String niyyah() => doc([
+  mat(x0: 150, x1: 330),
+  frontFigure(
+    overlay: [
+      dot((240, 176), 34, kHighlight, opacity: .4),
+      g(
+        'translate(240,178) scale(1.6)',
+        '<path d="M0,10 C-18,-4 -14,-20 0,-11 C14,-20 18,-4 0,10 Z" '
+            'fill="$kCorrect" stroke="$kHalo" stroke-width="2.5"/>',
+      ),
+    ].join('\n'),
+  ),
+]);
+
 /// Takbirat al-ihram: hands raised, palms to the qibla.
 String takbir() =>
     doc([mat(x0: 150, x1: 330), frontFigure(arms: armsRaised())]);
@@ -495,6 +511,17 @@ String taslim({required bool right}) => doc([
       : arrow(arc((240, 150), 118, -130, -30), w: 7),
 ]);
 
+/// Sujud al-sahw: rising from the first prostration to the sitting between
+/// the two. Upward arrow (sujud → sitting).
+String sahwSitting() => doc([
+  mat(),
+  '<g opacity="0.35">',
+  place(sideFigure(sujudPose), (272, 290), (96, 300), .42),
+  '</g>',
+  arrow(line((150, 300), (150, 150)), w: 7),
+  sideFigure(jalsaPose),
+]);
+
 /// Sujud al-sahw: prostration (1), sitting, prostration (2), then taslim.
 String sujudSahw() {
   final small = sideFigure(sujudPose);
@@ -649,6 +676,7 @@ void main(List<String> args) {
   // tool/build_app_content.dart can attach each draft to its asset id for
   // the content-preview build.
   final scenes = <String, String Function()>{
+    'salah_niyyah': niyyah,
     'salah_standing_before': standingBefore,
     'salah_takbir': takbir,
     'salah_raising_hands': raisingHands,
@@ -669,6 +697,8 @@ void main(List<String> args) {
     'salah_taslim_right': () => taslim(right: true),
     'salah_taslim_left': () => taslim(right: false),
     'salah_sujud_sahw': sujudSahw,
+    'salah_sahw_tashahhud': () => jalsa(finger: true),
+    'salah_sahw_sitting': sahwSitting,
     'salah_index_finger': indexFinger,
     'salah_detail_ruku_hands': rukuHands,
     'salah_detail_sujud_hands': sujudHands,

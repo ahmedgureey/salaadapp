@@ -10,7 +10,7 @@ Taariikh: 2026-12-08 · Branch: `phase-7-salah`
 | `flutter analyze` | No issues found |
 | `dart run tool/validate_content.dart` | 578 record, 0 khalad, 0 digniin |
 | `dart run tool/build_app_content.dart --check` | wudu 0 khalad; salah 65 record, 221 tallaabo (0 la ansixiyay) |
-| `flutter test` | **196 tijaabo, dhammaan way gudbeen** (152 hore + 44 cusub) |
+| `flutter test` | **197 tijaabo, dhammaan way gudbeen** (152 hore + 45 cusub) |
 
 ## 2. Tijaabooyinka cusub
 
@@ -32,7 +32,9 @@ Taariikh: 2026-12-08 · Branch: `phase-7-salah`
 - Cod la ciyaari karo ma jiro.
 - Release: faylka `salah.json` madhan; qabyo lagu akhriyo channel release → waxba; tix hal tallaabo ka maqan tahay → la qariyaa; action aan la ansixin → salaadaha isticmaala waa la qariyaa.
 
-### `test/salah/salah_draft_art_test.dart` (4)
+### `test/salah/salah_draft_art_test.dart` (5)
+
+- Tallaabo kasta oo salaadaha shanta ah iyo hagaha sahwiga waxay leedahay sawir tijaabo ah (rag).
 
 - Sawir kasta oo tijaabo ah wuxuu leeyahay asset salaadeed oo jira, aan la ansixin, oo aan ahayn haween.
 - Doorashada haweenka marna sawirka tijaabada ah ma helo.

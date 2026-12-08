@@ -2,7 +2,7 @@
 
 > **Faylkan si toos ah ayaa loo soo saaray** (`dart run tool/build_assets.dart`).
 
-**71 sawir** ayaa maqan. Dhammaantood waa sawirro qof (WebP) ah. Lama samayn sababtoo ah:
+**74 sawir** ayaa maqan. Dhammaantood waa sawirro qof (WebP) ah. Lama samayn sababtoo ah:
 
 1. **Go'aanka milkiilaha (2026-12-07):** sawirrada qofka leh waxaa lagu samaynayaa **AI** (go'aankii hore ee sawir-qaadaha waa la beddelay; CI-08 waa la cusboonaysiiyay). Qabyada AI waxay ku jiraan `art_drafts/ai/` (`art_drafts/AI_DRAFT_LOG.md`), app-kana ma galaan ilaa dib-u-eegis muuqaal iyo culimo.
 2. Credit-ka sawir-samaynta waa dhammaaday (2/73 qabyo ayaa la sameeyay). Marka faylasha la keeno, ku dhig meelaha hoose oo orod `dart run tool/build_assets.dart`.
@@ -44,44 +44,47 @@ Sawir kasta wuxuu leeyahay brief buuxa oo ku jira `ILLUSTRATION_PROMPTS.md`. Ila
 | 31 | `img.wudu.mistake_barrier_incorrect` | `assets/images/wudu/mistakes/mistake_wudu_nails_barrier.webp` | 2 — Khaladaadka weysada | 1440×1080 |
 | 32 | `img.wudu.mistake_water_correct` | `assets/images/wudu/mistakes/mistake_wudu_water_moderate.webp` | 2 — Khaladaadka weysada | 1440×1080 |
 | 33 | `img.wudu.mistake_water_incorrect` | `assets/images/wudu/mistakes/mistake_wudu_water_wasted.webp` | 2 — Khaladaadka weysada | 1440×1080 |
-| 34 | `img.salah.standing_before` | `assets/images/salah/steps/salah_standing_before.webp` | 3 — Tallaabooyinka salaadda | 1440×1080 |
-| 35 | `img.salah.takbir` | `assets/images/salah/steps/salah_takbir.webp` | 3 — Tallaabooyinka salaadda | 1440×1080 |
-| 36 | `img.salah.raising_hands` | `assets/images/salah/steps/salah_raising_hands.webp` | 3 — Tallaabooyinka salaadda | 1440×1080 |
-| 37 | `img.salah.qiyam` | `assets/images/salah/steps/salah_qiyam.webp` | 3 — Tallaabooyinka salaadda | 1440×1080 |
-| 38 | `img.salah.hand_placement` | `assets/images/salah/steps/salah_hand_placement.webp` | 3 — Tallaabooyinka salaadda | 1440×1080 |
-| 39 | `img.salah.ruku` | `assets/images/salah/steps/salah_ruku.webp` | 3 — Tallaabooyinka salaadda | 1440×1080 |
-| 40 | `img.salah.rising_from_ruku` | `assets/images/salah/steps/salah_rising_from_ruku.webp` | 3 — Tallaabooyinka salaadda | 1440×1080 |
-| 41 | `img.salah.itidal` | `assets/images/salah/steps/salah_itidal.webp` | 3 — Tallaabooyinka salaadda | 1440×1080 |
-| 42 | `img.salah.moving_to_sujud` | `assets/images/salah/steps/salah_moving_to_sujud.webp` | 3 — Tallaabooyinka salaadda | 1440×1080 |
-| 43 | `img.salah.sujud` | `assets/images/salah/steps/salah_sujud.webp` | 3 — Tallaabooyinka salaadda | 1440×1080 |
-| 44 | `img.salah.jalsa` | `assets/images/salah/steps/salah_jalsa.webp` | 3 — Tallaabooyinka salaadda | 1440×1080 |
-| 45 | `img.salah.rising_next_rakah` | `assets/images/salah/steps/salah_rising_next_rakah.webp` | 3 — Tallaabooyinka salaadda | 1440×1080 |
-| 46 | `img.salah.tashahhud_first` | `assets/images/salah/steps/salah_tashahhud_first.webp` | 3 — Tallaabooyinka salaadda | 1440×1080 |
-| 47 | `img.salah.iftirash` | `assets/images/salah/steps/salah_iftirash.webp` | 3 — Tallaabooyinka salaadda | 1440×1080 |
-| 48 | `img.salah.tawarruk` | `assets/images/salah/steps/salah_tawarruk.webp` | 3 — Tallaabooyinka salaadda | 1440×1080 |
-| 49 | `img.salah.tashahhud_final` | `assets/images/salah/steps/salah_tashahhud_final.webp` | 3 — Tallaabooyinka salaadda | 1440×1080 |
-| 50 | `img.salah.qunut` | `assets/images/salah/steps/salah_qunut.webp` | 3 — Tallaabooyinka salaadda | 1440×1080 |
-| 51 | `img.salah.taslim_right` | `assets/images/salah/steps/salah_taslim_right.webp` | 3 — Tallaabooyinka salaadda | 1440×1080 |
-| 52 | `img.salah.taslim_left` | `assets/images/salah/steps/salah_taslim_left.webp` | 3 — Tallaabooyinka salaadda | 1440×1080 |
-| 53 | `img.salah.sujud_sahw` | `assets/images/salah/steps/salah_sujud_sahw.webp` | 3 — Tallaabooyinka salaadda | 1440×1080 |
-| 54 | `img.salah.index_finger` | `assets/images/salah/details/salah_index_finger.webp` | 4 — Faahfaahinta salaadda | 1440×1080 |
-| 55 | `img.salah.detail_ruku_hands` | `assets/images/salah/details/salah_detail_ruku_hands.webp` | 4 — Faahfaahinta salaadda | 1440×1080 |
-| 56 | `img.salah.detail_sujud_hands` | `assets/images/salah/details/salah_detail_sujud_hands.webp` | 4 — Faahfaahinta salaadda | 1440×1080 |
-| 57 | `img.salah.detail_sujud_toes` | `assets/images/salah/details/salah_detail_sujud_toes.webp` | 4 — Faahfaahinta salaadda | 1440×1080 |
-| 58 | `img.salah.detail_sujud_knees` | `assets/images/salah/details/salah_detail_sujud_knees.webp` | 4 — Faahfaahinta salaadda | 1440×1080 |
-| 59 | `img.salah.detail_sujud_forehead` | `assets/images/salah/details/salah_detail_sujud_forehead.webp` | 4 — Faahfaahinta salaadda | 1440×1080 |
-| 60 | `img.salah.detail_sujud_elbows` | `assets/images/salah/details/salah_detail_sujud_elbows.webp` | 4 — Faahfaahinta salaadda | 1440×1080 |
-| 61 | `img.salah.detail_sujud_contact` | `assets/images/salah/details/salah_detail_sujud_contact.webp` | 4 — Faahfaahinta salaadda | 1440×1080 |
-| 62 | `img.salah.mistake_gaze_correct` | `assets/images/salah/mistakes/mistake_salah_gaze_correct.webp` | 5 — Khaladaadka salaadda | 1440×1080 |
-| 63 | `img.salah.mistake_gaze_incorrect` | `assets/images/salah/mistakes/mistake_salah_gaze_looking_around.webp` | 5 — Khaladaadka salaadda | 1440×1080 |
-| 64 | `img.salah.mistake_ruku_correct` | `assets/images/salah/mistakes/mistake_salah_ruku_correct.webp` | 5 — Khaladaadka salaadda | 1440×1080 |
-| 65 | `img.salah.mistake_ruku_incorrect` | `assets/images/salah/mistakes/mistake_salah_ruku_insufficient.webp` | 5 — Khaladaadka salaadda | 1440×1080 |
-| 66 | `img.salah.mistake_itidal_correct` | `assets/images/salah/mistakes/mistake_salah_itidal_correct.webp` | 5 — Khaladaadka salaadda | 1440×1080 |
-| 67 | `img.salah.mistake_itidal_incorrect` | `assets/images/salah/mistakes/mistake_salah_itidal_incomplete.webp` | 5 — Khaladaadka salaadda | 1440×1080 |
-| 68 | `img.salah.mistake_forehead_correct` | `assets/images/salah/mistakes/mistake_salah_forehead_correct.webp` | 5 — Khaladaadka salaadda | 1440×1080 |
-| 69 | `img.salah.mistake_forehead_incorrect` | `assets/images/salah/mistakes/mistake_salah_forehead_covered.webp` | 5 — Khaladaadka salaadda | 1440×1080 |
-| 70 | `img.salah.mistake_feet_correct` | `assets/images/salah/mistakes/mistake_salah_feet_correct.webp` | 5 — Khaladaadka salaadda | 1440×1080 |
-| 71 | `img.salah.mistake_feet_incorrect` | `assets/images/salah/mistakes/mistake_salah_feet_lifted.webp` | 5 — Khaladaadka salaadda | 1440×1080 |
+| 34 | `img.salah.niyyah` | `assets/images/salah/steps/salah_niyyah.webp` | 3 — Tallaabooyinka salaadda | 1440×1080 |
+| 35 | `img.salah.standing_before` | `assets/images/salah/steps/salah_standing_before.webp` | 3 — Tallaabooyinka salaadda | 1440×1080 |
+| 36 | `img.salah.takbir` | `assets/images/salah/steps/salah_takbir.webp` | 3 — Tallaabooyinka salaadda | 1440×1080 |
+| 37 | `img.salah.raising_hands` | `assets/images/salah/steps/salah_raising_hands.webp` | 3 — Tallaabooyinka salaadda | 1440×1080 |
+| 38 | `img.salah.qiyam` | `assets/images/salah/steps/salah_qiyam.webp` | 3 — Tallaabooyinka salaadda | 1440×1080 |
+| 39 | `img.salah.hand_placement` | `assets/images/salah/steps/salah_hand_placement.webp` | 3 — Tallaabooyinka salaadda | 1440×1080 |
+| 40 | `img.salah.ruku` | `assets/images/salah/steps/salah_ruku.webp` | 3 — Tallaabooyinka salaadda | 1440×1080 |
+| 41 | `img.salah.rising_from_ruku` | `assets/images/salah/steps/salah_rising_from_ruku.webp` | 3 — Tallaabooyinka salaadda | 1440×1080 |
+| 42 | `img.salah.itidal` | `assets/images/salah/steps/salah_itidal.webp` | 3 — Tallaabooyinka salaadda | 1440×1080 |
+| 43 | `img.salah.moving_to_sujud` | `assets/images/salah/steps/salah_moving_to_sujud.webp` | 3 — Tallaabooyinka salaadda | 1440×1080 |
+| 44 | `img.salah.sujud` | `assets/images/salah/steps/salah_sujud.webp` | 3 — Tallaabooyinka salaadda | 1440×1080 |
+| 45 | `img.salah.jalsa` | `assets/images/salah/steps/salah_jalsa.webp` | 3 — Tallaabooyinka salaadda | 1440×1080 |
+| 46 | `img.salah.rising_next_rakah` | `assets/images/salah/steps/salah_rising_next_rakah.webp` | 3 — Tallaabooyinka salaadda | 1440×1080 |
+| 47 | `img.salah.tashahhud_first` | `assets/images/salah/steps/salah_tashahhud_first.webp` | 3 — Tallaabooyinka salaadda | 1440×1080 |
+| 48 | `img.salah.iftirash` | `assets/images/salah/steps/salah_iftirash.webp` | 3 — Tallaabooyinka salaadda | 1440×1080 |
+| 49 | `img.salah.tawarruk` | `assets/images/salah/steps/salah_tawarruk.webp` | 3 — Tallaabooyinka salaadda | 1440×1080 |
+| 50 | `img.salah.tashahhud_final` | `assets/images/salah/steps/salah_tashahhud_final.webp` | 3 — Tallaabooyinka salaadda | 1440×1080 |
+| 51 | `img.salah.qunut` | `assets/images/salah/steps/salah_qunut.webp` | 3 — Tallaabooyinka salaadda | 1440×1080 |
+| 52 | `img.salah.taslim_right` | `assets/images/salah/steps/salah_taslim_right.webp` | 3 — Tallaabooyinka salaadda | 1440×1080 |
+| 53 | `img.salah.taslim_left` | `assets/images/salah/steps/salah_taslim_left.webp` | 3 — Tallaabooyinka salaadda | 1440×1080 |
+| 54 | `img.salah.sujud_sahw` | `assets/images/salah/steps/salah_sujud_sahw.webp` | 3 — Tallaabooyinka salaadda | 1440×1080 |
+| 55 | `img.salah.sahw_tashahhud` | `assets/images/salah/steps/salah_sahw_tashahhud.webp` | 3 — Tallaabooyinka salaadda | 1440×1080 |
+| 56 | `img.salah.sahw_sitting` | `assets/images/salah/steps/salah_sahw_sitting.webp` | 3 — Tallaabooyinka salaadda | 1440×1080 |
+| 57 | `img.salah.index_finger` | `assets/images/salah/details/salah_index_finger.webp` | 4 — Faahfaahinta salaadda | 1440×1080 |
+| 58 | `img.salah.detail_ruku_hands` | `assets/images/salah/details/salah_detail_ruku_hands.webp` | 4 — Faahfaahinta salaadda | 1440×1080 |
+| 59 | `img.salah.detail_sujud_hands` | `assets/images/salah/details/salah_detail_sujud_hands.webp` | 4 — Faahfaahinta salaadda | 1440×1080 |
+| 60 | `img.salah.detail_sujud_toes` | `assets/images/salah/details/salah_detail_sujud_toes.webp` | 4 — Faahfaahinta salaadda | 1440×1080 |
+| 61 | `img.salah.detail_sujud_knees` | `assets/images/salah/details/salah_detail_sujud_knees.webp` | 4 — Faahfaahinta salaadda | 1440×1080 |
+| 62 | `img.salah.detail_sujud_forehead` | `assets/images/salah/details/salah_detail_sujud_forehead.webp` | 4 — Faahfaahinta salaadda | 1440×1080 |
+| 63 | `img.salah.detail_sujud_elbows` | `assets/images/salah/details/salah_detail_sujud_elbows.webp` | 4 — Faahfaahinta salaadda | 1440×1080 |
+| 64 | `img.salah.detail_sujud_contact` | `assets/images/salah/details/salah_detail_sujud_contact.webp` | 4 — Faahfaahinta salaadda | 1440×1080 |
+| 65 | `img.salah.mistake_gaze_correct` | `assets/images/salah/mistakes/mistake_salah_gaze_correct.webp` | 5 — Khaladaadka salaadda | 1440×1080 |
+| 66 | `img.salah.mistake_gaze_incorrect` | `assets/images/salah/mistakes/mistake_salah_gaze_looking_around.webp` | 5 — Khaladaadka salaadda | 1440×1080 |
+| 67 | `img.salah.mistake_ruku_correct` | `assets/images/salah/mistakes/mistake_salah_ruku_correct.webp` | 5 — Khaladaadka salaadda | 1440×1080 |
+| 68 | `img.salah.mistake_ruku_incorrect` | `assets/images/salah/mistakes/mistake_salah_ruku_insufficient.webp` | 5 — Khaladaadka salaadda | 1440×1080 |
+| 69 | `img.salah.mistake_itidal_correct` | `assets/images/salah/mistakes/mistake_salah_itidal_correct.webp` | 5 — Khaladaadka salaadda | 1440×1080 |
+| 70 | `img.salah.mistake_itidal_incorrect` | `assets/images/salah/mistakes/mistake_salah_itidal_incomplete.webp` | 5 — Khaladaadka salaadda | 1440×1080 |
+| 71 | `img.salah.mistake_forehead_correct` | `assets/images/salah/mistakes/mistake_salah_forehead_correct.webp` | 5 — Khaladaadka salaadda | 1440×1080 |
+| 72 | `img.salah.mistake_forehead_incorrect` | `assets/images/salah/mistakes/mistake_salah_forehead_covered.webp` | 5 — Khaladaadka salaadda | 1440×1080 |
+| 73 | `img.salah.mistake_feet_correct` | `assets/images/salah/mistakes/mistake_salah_feet_correct.webp` | 5 — Khaladaadka salaadda | 1440×1080 |
+| 74 | `img.salah.mistake_feet_incorrect` | `assets/images/salah/mistakes/mistake_salah_feet_lifted.webp` | 5 — Khaladaadka salaadda | 1440×1080 |
 
 ## La xannibay (sugaya nuxur la hubiyay)
 

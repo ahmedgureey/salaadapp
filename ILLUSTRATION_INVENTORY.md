@@ -5,7 +5,7 @@
 
 | Wadar | Diyaar (SVG) | Maqan (WebP) | La xannibay |
 |---|---|---|---|
-| 104 | 33 | 71 | 3 |
+| 107 | 33 | 74 | 3 |
 
 ## Tixraaca jilaha (2)
 
@@ -61,14 +61,15 @@
 |---|---|---|---|---|---|---|
 | `img.wudu.explain_intention` | `explain_wudu_intention_heart.svg` | `wudu.mistake.spoken_niyyah_required`<br>`wudu.item.niyyah` | caution | ✅ diyaar | 1.1 KB |  |
 
-## Tallaabooyinka salaadda (20)
+## Tallaabooyinka salaadda (23)
 
 | ID | Fayl | Nuxurka la xiriira | Calaamad | Xaalad | Cabbir | Fiiro |
 |---|---|---|---|---|---|---|
+| `img.salah.niyyah` | `salah_niyyah.webp` | `salah.action.niyyah` | none | ⏳ maqan | — |  |
 | `img.salah.standing_before` | `salah_standing_before.webp` | `salah.item.validity_conditions` | none | ⏳ maqan | — |  |
 | `img.salah.takbir` | `salah_takbir.webp` | `salah.action.takbiratul_ihram` | none | ⏳ maqan | — |  |
 | `img.salah.raising_hands` | `salah_raising_hands.webp` | `salah.action.takbiratul_ihram`<br>`salah.item.hayat` | none | ⏳ maqan | — |  |
-| `img.salah.qiyam` | `salah_qiyam.webp` | `salah.action.qiyam` | none | ⏳ maqan | — |  |
+| `img.salah.qiyam` | `salah_qiyam.webp` | `salah.action.qiyam`<br>`salah.action.istiftah`<br>`salah.action.taawwudh`<br>`salah.action.fatiha`<br>`salah.action.ameen`<br>`salah.action.surah` | none | ⏳ maqan | — |  |
 | `img.salah.hand_placement` | `salah_hand_placement.webp` | `salah.action.qiyam`<br>`salah.item.hayat` | none | ⏳ maqan | — |  |
 | `img.salah.ruku` | `salah_ruku.webp` | `salah.action.ruku` | none | ⏳ maqan | — |  |
 | `img.salah.rising_from_ruku` | `salah_rising_from_ruku.webp` | `salah.action.itidal` | none | ⏳ maqan | — |  |
@@ -80,11 +81,13 @@
 | `img.salah.tashahhud_first` | `salah_tashahhud_first.webp` | `salah.action.first_tashahhud` | none | ⏳ maqan | — |  |
 | `img.salah.iftirash` | `salah_iftirash.webp` | `salah.action.jalsa_between`<br>`salah.action.first_tashahhud` | none | ⏳ maqan | — |  |
 | `img.salah.tawarruk` | `salah_tawarruk.webp` | `salah.action.final_sitting` | none | ⏳ maqan | — |  |
-| `img.salah.tashahhud_final` | `salah_tashahhud_final.webp` | `salah.action.final_tashahhud`<br>`salah.action.salawat_final` | none | ⏳ maqan | — |  |
+| `img.salah.tashahhud_final` | `salah_tashahhud_final.webp` | `salah.action.final_tashahhud`<br>`salah.action.salawat_final`<br>`salah.action.final_dua` | none | ⏳ maqan | — |  |
 | `img.salah.qunut` | `salah_qunut.webp` | `salah.action.qunut` | none | ⏳ maqan | — |  |
-| `img.salah.taslim_right` | `salah_taslim_right.webp` | `salah.action.taslim_first` | none | ⏳ maqan | — |  |
-| `img.salah.taslim_left` | `salah_taslim_left.webp` | `salah.action.taslim_second` | none | ⏳ maqan | — |  |
+| `img.salah.taslim_right` | `salah_taslim_right.webp` | `salah.action.taslim_first`<br>`salah.sahw.step.taslim` | none | ⏳ maqan | — |  |
+| `img.salah.taslim_left` | `salah_taslim_left.webp` | `salah.action.taslim_second`<br>`salah.sahw.step.taslim` | none | ⏳ maqan | — |  |
 | `img.salah.sujud_sahw` | `salah_sujud_sahw.webp` | `salah.guide.sahw`<br>`salah.sahw.step.first_sujud`<br>`salah.sahw.step.second_sujud` | none | ⏳ maqan | — |  |
+| `img.salah.sahw_tashahhud` | `salah_sahw_tashahhud.webp` | `salah.sahw.step.after_tashahhud` | none | ⏳ maqan | — |  |
+| `img.salah.sahw_sitting` | `salah_sahw_sitting.webp` | `salah.sahw.step.sitting` | none | ⏳ maqan | — |  |
 
 ## Faahfaahinta salaadda (dhow) (8)
 
