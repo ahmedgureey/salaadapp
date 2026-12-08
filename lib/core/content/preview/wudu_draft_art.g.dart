@@ -12,6 +12,116 @@ const Set<String> kWuduRejectedDraftArt = <String>{'img.wudu.wash_face'};
 
 /// Code-drawn SVG drafts (art_drafts/svg/) by asset id.
 const Map<String, String> kWuduDraftSvg = <String, String>{
+  'img.wudu.explain_intention': r'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" width="480" height="360">
+<rect x="0" y="0" width="480" height="360" rx="24" fill="#F1ECE3"/>
+<circle cx="150" cy="180" r="78" fill="#F5BF6B" fill-opacity="0.4"/>
+<g transform="translate(150,186) scale(4)">
+<path d="M0,10 C-18,-4 -14,-20 0,-11 C14,-20 18,-4 0,10 Z" fill="#1B7A4A" stroke="#FFFFFF" stroke-width="1.2"/>
+</g>
+<circle cx="206" cy="120" r="25.4" fill="#FFFFFF"/>
+<circle cx="206" cy="120" r="22" fill="#1B7A4A"/>
+<polyline points="196.1,120 203.8,128.4 217,112.1" fill="none" stroke="#FFFFFF" stroke-width="4.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M270,110 Q270,90 290,90 L410,90 Q430,90 430,110 L430,200 Q430,220 410,220 L330,220 L300,256 L304,220 L290,220 Q270,220 270,200 Z" fill="#FFFFFF" stroke="#7A5C2E" stroke-width="5"/>
+<polygon points="350,116 360.6,143.4 389.9,145 367.1,163.6 374.7,192 350,176 325.3,192 332.9,163.6 310.1,145 339.4,143.4" fill="#7A5C2E"/>
+</svg>''',
+  'img.wudu.mistake_ankle_correct': r'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" width="480" height="360">
+<rect x="0" y="0" width="480" height="360" rx="24" fill="#F1ECE3"/>
+<rect x="150" y="-10" width="82" height="120" fill="#9C9283"/>
+<rect x="152" y="104" width="78" height="104" fill="#D8B48E"/>
+<path d="M150,196 Q128,230 134,262 Q140,292 176,294 L380,294 Q412,292 410,272 Q404,250 370,246 L300,232 Q252,220 232,196 Z" fill="#D8B48E" stroke="#B08C66" stroke-width="2"/>
+<polyline points="378,260 386,290" fill="none" stroke="#B08C66" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="392,258 398,290" fill="none" stroke="#B08C66" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="200" cy="222" r="11" fill="#C9A27B"/>
+<path d="M148,170 L234,170 L232,196 Q252,220 300,232 L370,246 Q404,250 410,272 Q412,292 380,294 L176,294 Q140,292 134,262 Q128,230 148,170 Z" fill="#F5BF6B" fill-opacity="0.38"/>
+<polyline points="404,238 399.7,236.3 395.4,234.5 391,232.8 386.7,231 382.4,229.3 378.2,227.6 373.9,225.8 369.6,224.1 365.4,222.4 361.1,220.7 356.9,219 352.6,217.3 348.4,215.5 344.2,213.8 340,212.1 335.8,210.4 331.6,208.8 327.4,207.1 323.2,205.4 319.1,203.7 314.9,202 310.8,200.3 306.6,198.7 302.5,197 298.4,195.3 294.3,193.7 290.2,192 286.1,190.4 282,188.7 277.9,187.1 273.8,185.4 269.8,183.8 265.7,182.1 261.7,180.5 257.7,178.9 253.6,177.3 249.6,175.6 245.6,174 241.6,172.4 237.6,170.8 233.6,169.2 229.7,167.6 225.7,166" fill="none" stroke="#FFFFFF" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="206,158 235.8,153.7 224.4,181.8" fill="#FFFFFF"/>
+<polyline points="404,238 399.7,236.3 395.4,234.5 391,232.8 386.7,231 382.4,229.3 378.2,227.6 373.9,225.8 369.6,224.1 365.4,222.4 361.1,220.7 356.9,219 352.6,217.3 348.4,215.5 344.2,213.8 340,212.1 335.8,210.4 331.6,208.8 327.4,207.1 323.2,205.4 319.1,203.7 314.9,202 310.8,200.3 306.6,198.7 302.5,197 298.4,195.3 294.3,193.7 290.2,192 286.1,190.4 282,188.7 277.9,187.1 273.8,185.4 269.8,183.8 265.7,182.1 261.7,180.5 257.7,178.9 253.6,177.3 249.6,175.6 245.6,174 241.6,172.4 237.6,170.8 233.6,169.2 229.7,167.6 225.7,166" fill="none" stroke="#1B7A4A" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="206,158 230.6,155.9 222.2,176.6" fill="#1B7A4A"/>
+
+<circle cx="200" cy="222" r="22" fill="none" stroke="#FFFFFF" stroke-width="11"/>
+<circle cx="200" cy="222" r="22" fill="none" stroke="#1B7A4A" stroke-width="5"/>
+<circle cx="60" cy="60" r="34" fill="#FFFFFF"/>
+<circle cx="60" cy="60" r="30" fill="#1B7A4A"/>
+<polyline points="46.5,60 57,71.4 75,49.2" fill="none" stroke="#FFFFFF" stroke-width="6.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>''',
+  'img.wudu.mistake_ankle_incorrect': r'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" width="480" height="360">
+<rect x="0" y="0" width="480" height="360" rx="24" fill="#F1ECE3"/>
+<rect x="150" y="-10" width="82" height="120" fill="#9C9283"/>
+<rect x="152" y="104" width="78" height="104" fill="#D8B48E"/>
+<path d="M150,196 Q128,230 134,262 Q140,292 176,294 L380,294 Q412,292 410,272 Q404,250 370,246 L300,232 Q252,220 232,196 Z" fill="#D8B48E" stroke="#B08C66" stroke-width="2"/>
+<polyline points="378,260 386,290" fill="none" stroke="#B08C66" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="392,258 398,290" fill="none" stroke="#B08C66" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="200" cy="222" r="11" fill="#C9A27B"/>
+<path d="M140,246 L240,246 Q270,236 300,238 L370,248 Q404,252 410,272 Q412,292 380,294 L176,294 Q140,292 136,262 Z" fill="#F5BF6B" fill-opacity="0.38"/>
+<polyline points="404,250 400.9,249.4 397.8,248.9 394.8,248.3 391.7,247.8 388.6,247.3 385.6,246.9 382.5,246.4 379.5,246 376.5,245.6 373.4,245.2 370.4,244.8 367.4,244.5 364.4,244.2 361.3,243.9 358.3,243.6 355.3,243.3 352.3,243.1 349.3,242.9 346.4,242.7 343.4,242.5 340.4,242.3 337.4,242.2 334.5,242.1 331.5,242 328.5,241.9 325.6,241.9 322.6,241.8 319.7,241.8 316.8,241.8 313.8,241.9 310.9,241.9 308,242 305.1,242.1 302.2,242.2 299.3,242.3 296.4,242.5 293.5,242.7 290.6,242.9 287.7,243.1 284.8,243.3 282,243.6" fill="none" stroke="#FFFFFF" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="262,246 285.7,227.4 289.8,257.6" fill="#FFFFFF"/>
+<polyline points="404,250 400.9,249.4 397.8,248.9 394.8,248.3 391.7,247.8 388.6,247.3 385.6,246.9 382.5,246.4 379.5,246 376.5,245.6 373.4,245.2 370.4,244.8 367.4,244.5 364.4,244.2 361.3,243.9 358.3,243.6 355.3,243.3 352.3,243.1 349.3,242.9 346.4,242.7 343.4,242.5 340.4,242.3 337.4,242.2 334.5,242.1 331.5,242 328.5,241.9 325.6,241.9 322.6,241.8 319.7,241.8 316.8,241.8 313.8,241.9 310.9,241.9 308,242 305.1,242.1 302.2,242.2 299.3,242.3 296.4,242.5 293.5,242.7 290.6,242.9 287.7,243.1 284.8,243.3 282,243.6" fill="none" stroke="#B3261E" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="262,246 282.3,231.9 285.3,254.1" fill="#B3261E"/>
+
+<polyline points="224,222 223.9,224.1 223.6,226.2 223.2,228.2 222.6,230.2 221.9,231.7" fill="none" stroke="#B3261E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="218.2,237.6 217,239 215.4,240.4 213.8,241.7 212,242.8 210.3,243.7" fill="none" stroke="#B3261E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="203.7,245.7 202.1,245.9 200,246 197.9,245.9 195.8,245.6 193.8,245.2 193.8,245.2" fill="none" stroke="#B3261E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="187.4,242.4 186.2,241.7 184.6,240.4 183,239 181.6,237.4 180.3,235.8 180.2,235.5" fill="none" stroke="#B3261E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="177.1,229.3 176.8,228.2 176.4,226.2 176.1,224.1 176,222 176.1,219.9 176.2,219.4" fill="none" stroke="#B3261E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="177.9,212.6 178.2,211.9 179.2,210 180.3,208.2 181.6,206.6 183,205 183.6,204.5" fill="none" stroke="#B3261E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="189.3,200.5 189.9,200.2 191.8,199.4 193.8,198.8 195.8,198.4 197.9,198.1 198.9,198" fill="none" stroke="#B3261E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="205.9,198.7 206.2,198.8 208.2,199.4 210.1,200.2 212,201.2 213.8,202.3 214.8,203.1" fill="none" stroke="#B3261E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="219.6,208.2 219.7,208.2 220.8,210 221.8,211.9 222.6,213.8 223.2,215.8 223.5,217.3" fill="none" stroke="#B3261E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="60" cy="60" r="34" fill="#FFFFFF"/>
+<circle cx="60" cy="60" r="30" fill="#B3261E"/>
+<polyline points="48.6,48.6 71.4,71.4" fill="none" stroke="#FFFFFF" stroke-width="6.6" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="71.4,48.6 48.6,71.4" fill="none" stroke="#FFFFFF" stroke-width="6.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>''',
+  'img.wudu.mistake_arm_correct': r'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" width="480" height="360">
+<rect x="0" y="0" width="480" height="360" rx="24" fill="#F1ECE3"/>
+<polyline points="398,150 452,40" fill="none" stroke="#CFC6B5" stroke-width="58" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="342,232 396,150" fill="none" stroke="#D8B48E" stroke-width="46" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M150,216 L330,206 Q356,206 360,232 Q356,258 330,258 L150,248 Z" fill="#D8B48E"/>
+<circle cx="342" cy="232" r="26" fill="#D8B48E"/>
+<rect x="58" y="212" width="98" height="38" rx="18" fill="#D8B48E" stroke="#B08C66" stroke-width="2.0"/>
+<rect x="118" y="198" width="34" height="15" rx="7" fill="#D8B48E" stroke="#B08C66" stroke-width="2.0"/>
+<path d="M52,204 L330,198 Q368,200 372,232 Q368,266 330,266 L52,258 Z" fill="#F5BF6B" fill-opacity="0.38"/>
+<polyline points="70,176 83.8,176 97.5,176 111.3,176 125,176 138.8,176 152.5,176 166.3,176 180,176 193.8,176 207.5,176 221.3,176 235,176 248.8,176 262.5,176 276.3,176 290,176 303.8,176 317.5,176 331.3,176 345,176 358.8,176 372.5,176" fill="none" stroke="#FFFFFF" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="400,176 374,191.2 374,160.8" fill="#FFFFFF"/>
+<polyline points="70,176 83.8,176 97.5,176 111.3,176 125,176 138.8,176 152.5,176 166.3,176 180,176 193.8,176 207.5,176 221.3,176 235,176 248.8,176 262.5,176 276.3,176 290,176 303.8,176 317.5,176 331.3,176 345,176 358.8,176 372.5,176" fill="none" stroke="#1B7A4A" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="400,176 378,187.2 378,164.8" fill="#1B7A4A"/>
+
+<circle cx="56" cy="310" r="34" fill="#FFFFFF"/>
+<circle cx="56" cy="310" r="30" fill="#1B7A4A"/>
+<polyline points="42.5,310 53,321.4 71,299.2" fill="none" stroke="#FFFFFF" stroke-width="6.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>''',
+  'img.wudu.mistake_arm_incorrect': r'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" width="480" height="360">
+<rect x="0" y="0" width="480" height="360" rx="24" fill="#F1ECE3"/>
+<polyline points="398,150 452,40" fill="none" stroke="#CFC6B5" stroke-width="58" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="342,232 396,150" fill="none" stroke="#D8B48E" stroke-width="46" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M150,216 L330,206 Q356,206 360,232 Q356,258 330,258 L150,248 Z" fill="#D8B48E"/>
+<circle cx="342" cy="232" r="26" fill="#D8B48E"/>
+<rect x="58" y="212" width="98" height="38" rx="18" fill="#D8B48E" stroke="#B08C66" stroke-width="2.0"/>
+<rect x="118" y="198" width="34" height="15" rx="7" fill="#D8B48E" stroke="#B08C66" stroke-width="2.0"/>
+<path d="M52,204 L208,201 L208,261 L52,258 Z" fill="#F5BF6B" fill-opacity="0.38"/>
+<path d="M272,200 L330,198 Q368,200 372,232 Q368,266 330,266 L272,263 Z" fill="#F5BF6B" fill-opacity="0.38"/>
+<polyline points="270,230 269.9,232.6 269.5,235.2 269,237.8 268.3,239.8" fill="none" stroke="#B3261E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="265.3,246.1 264.6,247.2 263,249.3 261.2,251.2 259.3,253 258.6,253.5" fill="none" stroke="#B3261E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="252.7,257.2 252.7,257.2 250.3,258.2 247.8,259 245.2,259.5 243.1,259.8" fill="none" stroke="#B3261E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="236.1,259.7 234.8,259.5 232.2,259 229.7,258.2 227.3,257.2 226.6,256.8" fill="none" stroke="#B3261E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="220.8,253 220.7,253 218.8,251.2 217,249.3 215.4,247.2 214.3,245.4" fill="none" stroke="#B3261E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="211.4,239.1 211,237.8 210.5,235.2 210.1,232.6 210,230 210,229.2" fill="none" stroke="#B3261E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="211,222.3 211,222.2 211.8,219.7 212.8,217.3 214,215 215.1,213.2" fill="none" stroke="#B3261E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="219.7,208 220.7,207 222.8,205.4 225,204 227.3,202.8 228,202.5" fill="none" stroke="#B3261E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="234.7,200.5 234.8,200.5 237.4,200.1 240,200 242.6,200.1 244.7,200.4" fill="none" stroke="#B3261E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="251.4,202.3 252.7,202.8 255,204 257.2,205.4 259.3,207 259.8,207.5" fill="none" stroke="#B3261E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="264.5,212.7 264.6,212.8 266,215 267.2,217.3 268.2,219.7 268.8,221.7" fill="none" stroke="#B3261E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="269.9,228.6 270,230" fill="none" stroke="#B3261E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="70,176 83.8,176 97.5,176 111.3,176 125,176 138.8,176 152.5,176 166.3,176 180,176 193.8,176 207.5,176 221.3,176 235,176 248.8,176 262.5,176 276.3,176 290,176 303.8,176 317.5,176 331.3,176 345,176 358.8,176 372.5,176" fill="none" stroke="#FFFFFF" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="400,176 374,191.2 374,160.8" fill="#FFFFFF"/>
+<polyline points="70,176 83.8,176 97.5,176 111.3,176 125,176 138.8,176 152.5,176 166.3,176 180,176 193.8,176 207.5,176 221.3,176 235,176 248.8,176 262.5,176 276.3,176 290,176 303.8,176 317.5,176 331.3,176 345,176 358.8,176 372.5,176" fill="none" stroke="#1B7A4A" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="400,176 378,187.2 378,164.8" fill="#1B7A4A"/>
+
+<circle cx="56" cy="310" r="34" fill="#FFFFFF"/>
+<circle cx="56" cy="310" r="30" fill="#B3261E"/>
+<polyline points="44.6,298.6 67.4,321.4" fill="none" stroke="#FFFFFF" stroke-width="6.6" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="67.4,298.6 44.6,321.4" fill="none" stroke="#FFFFFF" stroke-width="6.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>''',
   'img.wudu.mistake_heel_incorrect': r'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" width="480" height="360">
 <rect x="0" y="0" width="480" height="360" rx="24" fill="#F1ECE3"/>
 <rect x="150" y="-10" width="82" height="120" fill="#9C9283"/>
@@ -318,6 +428,142 @@ const Map<String, String> kWuduDraftSvg = <String, String>{
 <polyline points="48.6,48.6 71.4,71.4" fill="none" stroke="#FFFFFF" stroke-width="6.6" stroke-linecap="round" stroke-linejoin="round"/>
 <polyline points="71.4,48.6 48.6,71.4" fill="none" stroke="#FFFFFF" stroke-width="6.6" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>''',
+  'img.wudu.mistake_barrier_correct': r'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" width="480" height="360">
+<rect x="0" y="0" width="480" height="360" rx="24" fill="#F1ECE3"/>
+<rect x="120" y="0" width="150" height="22" rx="11" fill="#A9A49B"/>
+<rect x="226" y="10" width="30" height="34" rx="9" fill="#A9A49B"/>
+<rect x="234" y="44" width="14" height="44" rx="7" fill="#2C7FB8" fill-opacity="0.75"/>
+<g transform="translate(240,330) scale(2.4)">
+<rect x="-20" y="-4" width="40" height="60" rx="14" fill="#D8B48E" stroke="#B08C66" stroke-width="2.0"/>
+<rect x="-26" y="-58" width="52" height="60" rx="16" fill="#D8B48E" stroke="#B08C66" stroke-width="2.0"/>
+<rect x="-25" y="-80" width="11" height="34" rx="5.5" fill="#D8B48E" stroke="#B08C66" stroke-width="2.0"/>
+<rect x="-23.5" y="-78" width="8" height="11" rx="4" fill="#EBC9B5"/>
+<rect x="-12" y="-87" width="11" height="41" rx="5.5" fill="#D8B48E" stroke="#B08C66" stroke-width="2.0"/>
+<rect x="-10.5" y="-85" width="8" height="11" rx="4" fill="#EBC9B5"/>
+<rect x="1" y="-85" width="11" height="39" rx="5.5" fill="#D8B48E" stroke="#B08C66" stroke-width="2.0"/>
+<rect x="2.5" y="-83" width="8" height="11" rx="4" fill="#EBC9B5"/>
+<rect x="14" y="-78" width="11" height="32" rx="5.5" fill="#D8B48E" stroke="#B08C66" stroke-width="2.0"/>
+<rect x="15.5" y="-76" width="8" height="11" rx="4" fill="#EBC9B5"/>
+<g transform="translate(24,-24) rotate(38)">
+<rect x="-6" y="-30" width="12" height="32" rx="6" fill="#D8B48E" stroke="#B08C66" stroke-width="2.0"/>
+</g>
+
+<path d="M-19.5,-96 Q-16.4,-92 -19.5,-89.8 Q-22.6,-92 -19.5,-96 Z" fill="#2C7FB8"/>
+<rect x="-23.5" y="-78" width="8" height="11" rx="4" fill="#2C7FB8" fill-opacity="0.35"/>
+<path d="M-6.5,-103 Q-3.4,-99 -6.5,-96.8 Q-9.7,-99 -6.5,-103 Z" fill="#2C7FB8"/>
+<rect x="-10.5" y="-85" width="8" height="11" rx="4" fill="#2C7FB8" fill-opacity="0.35"/>
+<path d="M6.5,-101 Q9.7,-97 6.5,-94.8 Q3.4,-97 6.5,-101 Z" fill="#2C7FB8"/>
+<rect x="2.5" y="-83" width="8" height="11" rx="4" fill="#2C7FB8" fill-opacity="0.35"/>
+<path d="M19.5,-94 Q22.6,-90 19.5,-87.8 Q16.4,-90 19.5,-94 Z" fill="#2C7FB8"/>
+<rect x="15.5" y="-76" width="8" height="11" rx="4" fill="#2C7FB8" fill-opacity="0.35"/>
+
+</g>
+<circle cx="60" cy="60" r="34" fill="#FFFFFF"/>
+<circle cx="60" cy="60" r="30" fill="#1B7A4A"/>
+<polyline points="46.5,60 57,71.4 75,49.2" fill="none" stroke="#FFFFFF" stroke-width="6.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>''',
+  'img.wudu.mistake_water_correct': r'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" width="480" height="360">
+<rect x="0" y="0" width="480" height="360" rx="24" fill="#F1ECE3"/>
+<rect x="120" y="18" width="150" height="22" rx="11" fill="#A9A49B"/>
+<rect x="226" y="26" width="30" height="44" rx="9" fill="#A9A49B"/>
+<rect x="150" y="6" width="34" height="14" rx="5" fill="#A9A49B"/>
+<rect x="236" y="70" width="10" height="150" rx="5" fill="#2C7FB8" fill-opacity="0.75"/>
+<polyline points="206,260 150,380" fill="none" stroke="#D8B48E" stroke-width="32" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="274,260 330,380" fill="none" stroke="#D8B48E" stroke-width="32" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(240,246) scale(1.3)">
+<path d="M-38,-6 Q-34,30 0,32 Q34,30 38,-6 L30,-6 Q26,20 0,22 Q-26,20 -30,-6 Z" fill="#D8B48E" stroke="#B08C66" stroke-width="2.0"/>
+<ellipse cx="0" cy="2" rx="28" ry="7" fill="#2C7FB8" fill-opacity="0.85"/>
+</g>
+<circle cx="60" cy="60" r="34" fill="#FFFFFF"/>
+<circle cx="60" cy="60" r="30" fill="#1B7A4A"/>
+<polyline points="46.5,60 57,71.4 75,49.2" fill="none" stroke="#FFFFFF" stroke-width="6.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>''',
+  'img.wudu.mistake_water_incorrect': r'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" width="480" height="360">
+<rect x="0" y="0" width="480" height="360" rx="24" fill="#F1ECE3"/>
+<rect x="120" y="18" width="150" height="22" rx="11" fill="#A9A49B"/>
+<rect x="226" y="26" width="30" height="44" rx="9" fill="#A9A49B"/>
+<rect x="150" y="6" width="34" height="14" rx="5" fill="#A9A49B"/>
+<path d="M228,70 L254,70 L300,236 L182,236 Z" fill="#2C7FB8" fill-opacity="0.7"/>
+<path d="M150,241.9 Q156.3,250 150,254.5 Q143.7,250 150,241.9 Z" fill="#2C7FB8"/>
+<path d="M170,281.9 Q176.3,290 170,294.5 Q163.7,290 170,281.9 Z" fill="#2C7FB8"/>
+<path d="M320,247.9 Q326.3,256 320,260.5 Q313.7,256 320,247.9 Z" fill="#2C7FB8"/>
+<path d="M330,291.9 Q336.3,300 330,304.5 Q323.7,300 330,291.9 Z" fill="#2C7FB8"/>
+<path d="M140,311.9 Q146.3,320 140,324.5 Q133.7,320 140,311.9 Z" fill="#2C7FB8"/>
+<path d="M350,321.9 Q356.3,330 350,334.5 Q343.7,330 350,321.9 Z" fill="#2C7FB8"/>
+<path d="M240,331.9 Q246.3,340 240,344.5 Q233.7,340 240,331.9 Z" fill="#2C7FB8"/>
+<polyline points="206,260 150,380" fill="none" stroke="#D8B48E" stroke-width="32" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="274,260 330,380" fill="none" stroke="#D8B48E" stroke-width="32" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(240,246) scale(1.3)">
+<path d="M-38,-6 Q-34,30 0,32 Q34,30 38,-6 L30,-6 Q26,20 0,22 Q-26,20 -30,-6 Z" fill="#D8B48E" stroke="#B08C66" stroke-width="2.0"/>
+<ellipse cx="0" cy="2" rx="28" ry="7" fill="#2C7FB8" fill-opacity="0.85"/>
+</g>
+<circle cx="60" cy="60" r="34" fill="#FFFFFF"/>
+<circle cx="60" cy="60" r="30" fill="#8A5300"/>
+<polyline points="60,45 60,63.6" fill="none" stroke="#FFFFFF" stroke-width="6.6" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="60" cy="73.5" r="3.9" fill="#FFFFFF"/>
+</svg>''',
+  'img.wudu.bismillah': r'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" width="480" height="360">
+<rect x="0" y="0" width="480" height="360" rx="24" fill="#F1ECE3"/>
+<path d="M120,360 Q124,250 200,236 L280,236 Q356,250 360,360 Z" fill="#CFC6B5"/>
+<rect x="222" y="196" width="36" height="44" rx="8" fill="#C9A27B"/>
+<ellipse cx="196" cy="140" rx="10" ry="17" fill="#C9A27B"/>
+<ellipse cx="284" cy="140" rx="10" ry="17" fill="#C9A27B"/>
+<ellipse cx="240" cy="136" rx="46" ry="58" fill="#D8B48E"/>
+<path d="M194,128 Q190,74 240,74 Q290,74 286,128 Q272,102 240,100 Q208,102 194,128 Z" fill="#3A362F"/>
+<polyline points="150,360 196,304" fill="none" stroke="#CFC6B5" stroke-width="40" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="196,304 330,300" fill="none" stroke="#D8B48E" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="342" cy="300" r="17" fill="#D8B48E"/>
+<rect x="180" y="282" width="34" height="44" rx="10" fill="#9C9283" fill-opacity="0.5"/>
+<polyline points="330,360 226,300" fill="none" stroke="#CFC6B5" stroke-width="38" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="214" cy="296" rx="22" ry="17" fill="#D8B48E" stroke="#B08C66" stroke-width="2.0"/>
+</svg>''',
+  'img.wudu.complete': r'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" width="480" height="360">
+<rect x="0" y="0" width="480" height="360" rx="24" fill="#F1ECE3"/>
+<rect x="196" y="246" width="40" height="92" rx="10" fill="#9C9283"/>
+<rect x="244" y="246" width="40" height="92" rx="10" fill="#9C9283"/>
+<ellipse cx="214" cy="340" rx="24" ry="9" fill="#3A362F"/>
+<ellipse cx="266" cy="340" rx="24" ry="9" fill="#3A362F"/>
+<polyline points="188,134 182,180" fill="none" stroke="#CFC6B5" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="292,134 298,180" fill="none" stroke="#CFC6B5" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="182,180 176,236" fill="none" stroke="#D8B48E" stroke-width="19" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="298,180 304,236" fill="none" stroke="#D8B48E" stroke-width="19" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="175" cy="248" r="12" fill="#D8B48E"/>
+<circle cx="305" cy="248" r="12" fill="#D8B48E"/>
+<path d="M196,120 L284,120 Q302,124 304,146 L292,256 L188,256 L176,146 Q178,124 196,120 Z" fill="#CFC6B5"/>
+<rect x="229" y="100" width="22" height="24" rx="6" fill="#C9A27B"/>
+<ellipse cx="209" cy="74" rx="7" ry="11" fill="#C9A27B"/>
+<ellipse cx="271" cy="74" rx="7" ry="11" fill="#C9A27B"/>
+<ellipse cx="240" cy="72" rx="31" ry="38" fill="#D8B48E"/>
+<path d="M209,66 Q206,32 240,32 Q274,32 271,66 Q262,48 240,46 Q218,48 209,66 Z" fill="#3A362F"/>
+<path d="M228,74 Q231.2,78 228,80.3 Q224.8,78 228,74 Z" fill="#2C7FB8"/>
+<path d="M252,86 Q255.2,90 252,92.3 Q248.8,90 252,86 Z" fill="#2C7FB8"/>
+<path d="M240,98.4 Q242.8,102 240,104 Q237.2,102 240,98.4 Z" fill="#2C7FB8"/>
+<path d="M171,201.5 Q174.5,206 171,208.5 Q167.5,206 171,201.5 Z" fill="#2C7FB8"/>
+<path d="M178,221.9 Q181.2,226 178,228.3 Q174.8,226 178,221.9 Z" fill="#2C7FB8"/>
+<path d="M309,201.5 Q312.5,206 309,208.5 Q305.5,206 309,201.5 Z" fill="#2C7FB8"/>
+<path d="M302,221.9 Q305.1,226 302,228.3 Q298.9,226 302,221.9 Z" fill="#2C7FB8"/>
+</svg>''',
+  'img.wudu.dua_after': r'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" width="480" height="360">
+<rect x="0" y="0" width="480" height="360" rx="24" fill="#F1ECE3"/>
+<rect x="196" y="246" width="40" height="92" rx="10" fill="#9C9283"/>
+<rect x="244" y="246" width="40" height="92" rx="10" fill="#9C9283"/>
+<ellipse cx="214" cy="340" rx="24" ry="9" fill="#3A362F"/>
+<ellipse cx="266" cy="340" rx="24" ry="9" fill="#3A362F"/>
+<polyline points="188,134 182,180" fill="none" stroke="#CFC6B5" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="292,134 298,180" fill="none" stroke="#CFC6B5" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="182,180 176,236" fill="none" stroke="#CFC6B5" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="298,180 304,236" fill="none" stroke="#CFC6B5" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="175" cy="248" r="12" fill="#D8B48E"/>
+<circle cx="305" cy="248" r="12" fill="#D8B48E"/>
+<path d="M196,120 L284,120 Q302,124 304,146 L292,256 L188,256 L176,146 Q178,124 196,120 Z" fill="#CFC6B5"/>
+<rect x="229" y="100" width="22" height="24" rx="6" fill="#C9A27B"/>
+<ellipse cx="209" cy="74" rx="7" ry="11" fill="#C9A27B"/>
+<ellipse cx="271" cy="74" rx="7" ry="11" fill="#C9A27B"/>
+<ellipse cx="240" cy="72" rx="31" ry="38" fill="#D8B48E"/>
+<path d="M209,66 Q206,32 240,32 Q274,32 271,66 Q262,48 240,46 Q218,48 209,66 Z" fill="#3A362F"/>
+<polyline points="280.3,75.7 281.1,76.8 281.9,78 282.5,79.2 283,80.5 283.5,81.9 283.8,83.2 283.9,84.6 284,86 283.9,87.4 283.8,88.8 283.5,90.1 283,91.5 282.5,92.8 281.9,94 281.1,95.2 280.3,96.3" fill="none" stroke="#1B7A4A" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.7"/>
+<polyline points="289.4,68 290.9,69.9 292.2,72 293.4,74.2 294.3,76.4 295,78.8 295.6,81.1 295.9,83.6 296,86 295.9,88.4 295.6,90.9 295,93.2 294.3,95.6 293.4,97.8 292.2,100 290.9,102.1 289.4,104" fill="none" stroke="#1B7A4A" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.7"/>
+</svg>''',
   'img.wudu.intention': r'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" width="480" height="360">
 <rect x="0" y="0" width="480" height="360" rx="24" fill="#F1ECE3"/>
 <path d="M372,250 Q352,262 356,296 Q362,334 400,334 Q438,334 444,296 Q448,262 428,250 Z" fill="#A9A49B"/>
@@ -411,6 +657,70 @@ const Map<String, String> kWuduDraftSvg = <String, String>{
 <polygon points="462,250 449.6,229.5 474.4,229.5" fill="#FFFFFF"/>
 <polyline points="462,160 462,163.8 462,167.5 462,171.3 462,175 462,178.8 462,182.5 462,186.3 462,190 462,193.8 462,197.5 462,201.3 462,205 462,208.8 462,212.5 462,216.3 462,220 462,223.8 462,227.5 462,231.3 462,235" fill="none" stroke="#1B7A4A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
 <polygon points="462,250 453.6,233.5 470.4,233.5" fill="#1B7A4A"/>
+
+</svg>''',
+  'img.wudu.takhlil': r'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" width="480" height="360">
+<rect x="0" y="0" width="480" height="360" rx="24" fill="#F1ECE3"/>
+<polyline points="240,30 240,330" fill="none" stroke="#3A362F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.15"/>
+<g transform="translate(124,356) scale(2)">
+<rect x="-20" y="-4" width="40" height="30" rx="14" fill="#D8B48E" stroke="#B08C66" stroke-width="2.0"/>
+<rect x="-26" y="-58" width="52" height="60" rx="16" fill="#D8B48E" stroke="#B08C66" stroke-width="2.0"/>
+<rect x="-25" y="-80" width="11" height="34" rx="5.5" fill="#D8B48E" stroke="#B08C66" stroke-width="2.0"/>
+<rect x="-12" y="-87" width="11" height="41" rx="5.5" fill="#D8B48E" stroke="#B08C66" stroke-width="2.0"/>
+<rect x="1" y="-85" width="11" height="39" rx="5.5" fill="#D8B48E" stroke="#B08C66" stroke-width="2.0"/>
+<rect x="14" y="-78" width="11" height="32" rx="5.5" fill="#D8B48E" stroke="#B08C66" stroke-width="2.0"/>
+<g transform="translate(24,-24) rotate(38)">
+<rect x="-6" y="-30" width="12" height="32" rx="6" fill="#D8B48E" stroke="#B08C66" stroke-width="2.0"/>
+</g>
+
+</g>
+<path d="M98,86.6 Q102.2,92 98,95 Q93.8,92 98,86.6 Z" fill="#2C7FB8"/>
+<polyline points="98,104 98,107.8 98,111.7 98,115.5 98,119.3 98,123.2 98,127 98,130.8 98,134.7 98,138.5 98,142.3 98,146.2 98,150 98,153.8 98,157.7 98,161.5 98,165.3 98,169.2 98,173 98,176.8 98,180.7 98,184.5" fill="none" stroke="#FFFFFF" stroke-width="10.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="98,196 89.1,182.4 106.9,182.4" fill="#FFFFFF"/>
+<polyline points="98,104 98,107.8 98,111.7 98,115.5 98,119.3 98,123.2 98,127 98,130.8 98,134.7 98,138.5 98,142.3 98,146.2 98,150 98,153.8 98,157.7 98,161.5 98,165.3 98,169.2 98,173 98,176.8 98,180.7 98,184.5" fill="none" stroke="#1B7A4A" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="98,196 93.1,186.4 102.9,186.4" fill="#1B7A4A"/>
+
+<path d="M124,86.6 Q128.2,92 124,95 Q119.8,92 124,86.6 Z" fill="#2C7FB8"/>
+<polyline points="124,104 124,107.8 124,111.7 124,115.5 124,119.3 124,123.2 124,127 124,130.8 124,134.7 124,138.5 124,142.3 124,146.2 124,150 124,153.8 124,157.7 124,161.5 124,165.3 124,169.2 124,173 124,176.8 124,180.7 124,184.5" fill="none" stroke="#FFFFFF" stroke-width="10.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="124,196 115.1,182.4 132.9,182.4" fill="#FFFFFF"/>
+<polyline points="124,104 124,107.8 124,111.7 124,115.5 124,119.3 124,123.2 124,127 124,130.8 124,134.7 124,138.5 124,142.3 124,146.2 124,150 124,153.8 124,157.7 124,161.5 124,165.3 124,169.2 124,173 124,176.8 124,180.7 124,184.5" fill="none" stroke="#1B7A4A" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="124,196 119.1,186.4 128.9,186.4" fill="#1B7A4A"/>
+
+<path d="M150,86.6 Q154.2,92 150,95 Q145.8,92 150,86.6 Z" fill="#2C7FB8"/>
+<polyline points="150,104 150,107.8 150,111.7 150,115.5 150,119.3 150,123.2 150,127 150,130.8 150,134.7 150,138.5 150,142.3 150,146.2 150,150 150,153.8 150,157.7 150,161.5 150,165.3 150,169.2 150,173 150,176.8 150,180.7 150,184.5" fill="none" stroke="#FFFFFF" stroke-width="10.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="150,196 141.1,182.4 158.9,182.4" fill="#FFFFFF"/>
+<polyline points="150,104 150,107.8 150,111.7 150,115.5 150,119.3 150,123.2 150,127 150,130.8 150,134.7 150,138.5 150,142.3 150,146.2 150,150 150,153.8 150,157.7 150,161.5 150,165.3 150,169.2 150,173 150,176.8 150,180.7 150,184.5" fill="none" stroke="#1B7A4A" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="150,196 145.1,186.4 154.9,186.4" fill="#1B7A4A"/>
+
+<path d="M318,330 Q300,250 316,210 Q330,182 362,182 Q396,182 408,214 Q420,256 400,330 Z" fill="#D8B48E" stroke="#B08C66" stroke-width="2.0"/>
+<circle cx="330" cy="176" r="13" fill="#D8B48E" stroke="#B08C66" stroke-width="2.0"/>
+<circle cx="356" cy="166" r="11" fill="#D8B48E" stroke="#B08C66" stroke-width="2.0"/>
+<circle cx="378" cy="168" r="10" fill="#D8B48E" stroke="#B08C66" stroke-width="2.0"/>
+<circle cx="396" cy="176" r="9" fill="#D8B48E" stroke="#B08C66" stroke-width="2.0"/>
+<circle cx="410" cy="190" r="8" fill="#D8B48E" stroke="#B08C66" stroke-width="2.0"/>
+<path d="M343,111.5 Q346.5,116 343,118.5 Q339.5,116 343,111.5 Z" fill="#2C7FB8"/>
+<polyline points="343,126 343,127 343,128 343,129 343,130 343,131 343,132 343,133 343,134 343,135 343,136 343,137 343,138 343,139 343,140 343,141 343,142" fill="none" stroke="#FFFFFF" stroke-width="10.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="343,150 334.1,136.4 351.9,136.4" fill="#FFFFFF"/>
+<polyline points="343,126 343,127 343,128 343,129 343,130 343,131 343,132 343,133 343,134 343,135 343,136 343,137 343,138 343,139 343,140 343,141 343,142" fill="none" stroke="#1B7A4A" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="343,150 338.1,140.4 347.9,140.4" fill="#1B7A4A"/>
+
+<path d="M367,107.5 Q370.5,112 367,114.5 Q363.5,112 367,107.5 Z" fill="#2C7FB8"/>
+<polyline points="367,122 367,123 367,124 367,125 367,126 367,127 367,128 367,129 367,130 367,131 367,132 367,133 367,134 367,135 367,136 367,137 367,138" fill="none" stroke="#FFFFFF" stroke-width="10.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="367,146 358.1,132.4 375.9,132.4" fill="#FFFFFF"/>
+<polyline points="367,122 367,123 367,124 367,125 367,126 367,127 367,128 367,129 367,130 367,131 367,132 367,133 367,134 367,135 367,136 367,137 367,138" fill="none" stroke="#1B7A4A" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="367,146 362.1,136.4 371.9,136.4" fill="#1B7A4A"/>
+
+<path d="M387,111.5 Q390.5,116 387,118.5 Q383.5,116 387,111.5 Z" fill="#2C7FB8"/>
+<polyline points="387,126 387,127 387,128 387,129 387,130 387,131 387,132 387,133 387,134 387,135 387,136 387,137 387,138 387,139 387,140 387,141 387,142" fill="none" stroke="#FFFFFF" stroke-width="10.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="387,150 378.1,136.4 395.9,136.4" fill="#FFFFFF"/>
+<polyline points="387,126 387,127 387,128 387,129 387,130 387,131 387,132 387,133 387,134 387,135 387,136 387,137 387,138 387,139 387,140 387,141 387,142" fill="none" stroke="#1B7A4A" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="387,150 382.1,140.4 391.9,140.4" fill="#1B7A4A"/>
+
+<path d="M403,121.5 Q406.5,126 403,128.5 Q399.5,126 403,121.5 Z" fill="#2C7FB8"/>
+<polyline points="403,136 403,137 403,138 403,139 403,140 403,141 403,142 403,143 403,144 403,145 403,146 403,147 403,148 403,149 403,150 403,151 403,152" fill="none" stroke="#FFFFFF" stroke-width="10.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="403,160 394.1,146.4 411.9,146.4" fill="#FFFFFF"/>
+<polyline points="403,136 403,137 403,138 403,139 403,140 403,141 403,142 403,143 403,144 403,145 403,146 403,147 403,148 403,149 403,150 403,151 403,152" fill="none" stroke="#1B7A4A" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="403,160 398.1,150.4 407.9,150.4" fill="#1B7A4A"/>
 
 </svg>''',
   'img.wudu.wash_face': r'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" width="480" height="360">

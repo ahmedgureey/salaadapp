@@ -15,6 +15,7 @@ const kPanel = '#F1ECE3';
 const kInk = '#3A362F';
 const kCaution = '#8A5300';
 const kIncorrect = '#B3261E';
+const kSunnah = '#7A5C2E';
 const kSkin = '#D8B48E';
 const kSkinShade = '#C9A27B';
 const kSkinLine = '#B08C66';
@@ -544,9 +545,10 @@ String heels({required bool ok}) => doc([
   mark((60, 60), ok: ok),
 ]);
 
-/// Nail polish keeps water off the nails (barrier).
-String barrier() {
-  const polish = '#A23B72';
+/// Nail polish keeps water off the nails (barrier); [clean] shows natural
+/// nails with the water reaching them.
+String barrier({bool clean = false}) {
+  final polish = clean ? '#EBC9B5' : '#A23B72';
   // Finger tips in hand-local coordinates (see openHand).
   const xs = [-25.0, -12.0, 1.0, 14.0];
   const hs = [30.0, 37.0, 35.0, 28.0];
@@ -554,15 +556,22 @@ String barrier() {
   for (var i = 0; i < 4; i++) {
     final x = xs[i] + 5.5, y = -52 - hs[i];
     final side = i < 2 ? -1.0 : 1.0;
-    bounce
-      ..writeln(drop(x, y - 10, .45))
-      ..writeln(
+    bounce.writeln(drop(x, y - 10, .45));
+    if (clean) {
+      // Water spreads over the nail.
+      bounce.writeln(
+        '<rect x="${f(x - 4)}" y="${f(y + 4)}" width="8" height="11" rx="4" '
+        'fill="$kWater" fill-opacity="0.35"/>',
+      );
+    } else {
+      bounce.writeln(
         arrow(
           quad((x, y - 4), (x + side * 4, y - 12), (x + side * 12, y - 14)),
           w: 1.6,
           color: kIncorrect,
         ),
       );
+    }
   }
   return doc([
     '<rect x="120" y="0" width="150" height="22" rx="11" fill="$kMetal"/>',
@@ -573,9 +582,209 @@ String barrier() {
       'translate(240,330) scale(2.4)',
       [openHand(forearm: 60, nailColor: polish), bounce.toString()].join('\n'),
     ),
-    mark((60, 60), ok: false),
+    mark((60, 60), ok: clean),
   ]);
 }
+
+// ------------------------------------------------------ remaining steps --
+
+/// Caution marker (disliked, not invalid): amber disc with "!".
+List<String> cautionMark(Pt c, {double r = 30}) => [
+  '<circle cx="${f(c.$1)}" cy="${f(c.$2)}" r="${f(r + 4)}" fill="$kHalo"/>',
+  '<circle cx="${f(c.$1)}" cy="${f(c.$2)}" r="${f(r)}" fill="$kCaution"/>',
+  poly([(c.$1, c.$2 - r * .5), (c.$1, c.$2 + r * .12)], kHalo, r * .22),
+  '<circle cx="${f(c.$1)}" cy="${f(c.$2 + r * .45)}" r="${f(r * .13)}" '
+      'fill="$kHalo"/>',
+];
+
+/// Standing faceless figure (as in [intention]). [bareArms] rolls the
+/// sleeves to above the elbow; [damp] adds water drops on face and arms.
+List<String> figure({bool bareArms = false, bool damp = false}) => [
+  '<rect x="196" y="246" width="40" height="92" rx="10" fill="$kTrousers"/>',
+  '<rect x="244" y="246" width="40" height="92" rx="10" fill="$kTrousers"/>',
+  '<ellipse cx="214" cy="340" rx="24" ry="9" fill="$kInk"/>',
+  '<ellipse cx="266" cy="340" rx="24" ry="9" fill="$kInk"/>',
+  poly([(188, 134), (182, 180)], kCloth, 24),
+  poly([(292, 134), (298, 180)], kCloth, 24),
+  poly([(182, 180), (176, 236)], bareArms ? kSkin : kCloth, bareArms ? 19 : 24),
+  poly([(298, 180), (304, 236)], bareArms ? kSkin : kCloth, bareArms ? 19 : 24),
+  '<circle cx="175" cy="248" r="12" fill="$kSkin"/>',
+  '<circle cx="305" cy="248" r="12" fill="$kSkin"/>',
+  '<path d="M196,120 L284,120 Q302,124 304,146 L292,256 L188,256 L176,146 '
+      'Q178,124 196,120 Z" fill="$kCloth"/>',
+  '<rect x="229" y="100" width="22" height="24" rx="6" fill="$kSkinShade"/>',
+  '<ellipse cx="209" cy="74" rx="7" ry="11" fill="$kSkinShade"/>',
+  '<ellipse cx="271" cy="74" rx="7" ry="11" fill="$kSkinShade"/>',
+  '<ellipse cx="240" cy="72" rx="31" ry="38" fill="$kSkin"/>',
+  '<path d="M209,66 Q206,32 240,32 Q274,32 271,66 Q262,48 240,46 '
+      'Q218,48 209,66 Z" fill="$kInk"/>',
+  if (damp) ...[
+    drop(228, 78, .45),
+    drop(252, 90, .45),
+    drop(240, 102, .4),
+    drop(171, 206, .5),
+    drop(178, 226, .45),
+    drop(309, 206, .5),
+    drop(302, 226, .45),
+  ],
+];
+
+/// Beginning wudu: rolling up the sleeve (bismillah is said; no text).
+String bismillah() => doc([
+  // Half figure, larger.
+  '<path d="M120,360 Q124,250 200,236 L280,236 Q356,250 360,360 Z" '
+      'fill="$kCloth"/>',
+  '<rect x="222" y="196" width="36" height="44" rx="8" fill="$kSkinShade"/>',
+  '<ellipse cx="196" cy="140" rx="10" ry="17" fill="$kSkinShade"/>',
+  '<ellipse cx="284" cy="140" rx="10" ry="17" fill="$kSkinShade"/>',
+  '<ellipse cx="240" cy="136" rx="46" ry="58" fill="$kSkin"/>',
+  '<path d="M194,128 Q190,74 240,74 Q290,74 286,128 Q272,102 240,100 '
+      'Q208,102 194,128 Z" fill="$kInk"/>',
+  // Left forearm held across the body, sleeve being rolled up.
+  poly([(150, 360), (196, 304)], kCloth, 40),
+  poly([(196, 304), (330, 300)], kSkin, 30),
+  '<circle cx="342" cy="300" r="17" fill="$kSkin"/>',
+  '<rect x="180" y="282" width="34" height="44" rx="10" fill="$kTrousers" '
+      'fill-opacity="0.5"/>',
+  // Right hand gripping the rolled cuff.
+  poly([(330, 360), (226, 300)], kCloth, 38),
+  '<ellipse cx="214" cy="296" rx="22" ry="17" ${skinStroke()}/>',
+]);
+
+/// Takhlil: water between the fingers (A) and between the toes (B).
+String takhlil() {
+  final b = <String>[
+    poly([(240, 30), (240, 330)], kInk, 2, opacity: .15),
+    // A: spread hand, arrows down into the gaps.
+    g('translate(124,356) scale(2)', openHand(forearm: 30)),
+  ];
+  // Finger gaps of the scaled hand (local x -13, 0, 13 → global).
+  for (final gx in [-13.0, 0.0, 13.0]) {
+    final x = 124 + gx * 2;
+    b
+      ..add(drop(x, 92, .6))
+      ..add(arrow(line((x, 104), (x, 196)), w: 3.5));
+  }
+  // B: foot seen from above, toes up.
+  b
+    ..add(
+      '<path d="M318,330 Q300,250 316,210 Q330,182 362,182 Q396,182 '
+      '408,214 Q420,256 400,330 Z" ${skinStroke()}/>',
+    )
+    ..add('<circle cx="330" cy="176" r="13" ${skinStroke()}/>')
+    ..add('<circle cx="356" cy="166" r="11" ${skinStroke()}/>')
+    ..add('<circle cx="378" cy="168" r="10" ${skinStroke()}/>')
+    ..add('<circle cx="396" cy="176" r="9" ${skinStroke()}/>')
+    ..add('<circle cx="410" cy="190" r="8" ${skinStroke()}/>');
+  for (final gap in [
+    (343.0, 150.0),
+    (367.0, 146.0),
+    (387.0, 150.0),
+    (403.0, 160.0),
+  ]) {
+    b
+      ..add(drop(gap.$1, gap.$2 - 34, .5))
+      ..add(arrow(line((gap.$1, gap.$2 - 24), gap), w: 3.5));
+  }
+  return doc(b);
+}
+
+/// Wudu complete: standing calmly, face and arms still damp. No arrows.
+String complete() => doc(figure(bareArms: true, damp: true));
+
+/// After wudu: standing calmly, reciting (soft sound arcs, no text).
+String duaAfter() => doc([
+  ...figure(),
+  for (final r in [16.0, 28.0])
+    poly(arc((268, 86), r, -40, 40, 16), kCorrect, 4, opacity: .7),
+]);
+
+/// Whole forearm wet (ok) / a dry patch in the middle (not ok).
+String armPatch({required bool ok}) => doc([
+  ...armBody(),
+  if (ok)
+    '<path d="M52,204 L330,198 Q368,200 372,232 Q368,266 330,266 L52,258 Z" '
+        'fill="$kHighlight" fill-opacity="0.38"/>'
+  else ...[
+    '<path d="M52,204 L208,201 L208,261 L52,258 Z" fill="$kHighlight" '
+        'fill-opacity="0.38"/>',
+    '<path d="M272,200 L330,198 Q368,200 372,232 Q368,266 330,266 L272,263 Z" '
+        'fill="$kHighlight" fill-opacity="0.38"/>',
+    dryRing((240, 230), 30),
+  ],
+  arrow(line((70, 176), (400, 176)), w: 8),
+  mark((56, 310), ok: ok),
+]);
+
+/// Water past the ankle bone (ok) / stopping below it (not ok).
+String ankle({required bool ok}) => doc([
+  ...footBody(),
+  if (ok) ...[
+    '<path d="M148,170 L234,170 L232,196 Q252,220 300,232 L370,246 '
+        'Q404,250 410,272 Q412,292 380,294 L176,294 Q140,292 134,262 '
+        'Q128,230 148,170 Z" fill="$kHighlight" fill-opacity="0.38"/>',
+    arrow(quad((404, 238), (300, 196), (206, 158)), w: 8),
+    ring((200, 222), 22),
+  ] else ...[
+    '<path d="M140,246 L240,246 Q270,236 300,238 L370,248 Q404,252 410,272 '
+        'Q412,292 380,294 L176,294 Q140,292 136,262 Z" fill="$kHighlight" '
+        'fill-opacity="0.38"/>',
+    arrow(quad((404, 250), (330, 236), (262, 246)), w: 8, color: kIncorrect),
+    dryRing((200, 222), 24),
+  ],
+  mark((60, 60), ok: ok),
+]);
+
+/// Modest stream (ok) / strong, wasted stream (disliked: caution marker).
+String water({required bool ok}) => doc([
+  '<rect x="120" y="18" width="150" height="22" rx="11" fill="$kMetal"/>',
+  '<rect x="226" y="26" width="30" height="44" rx="9" fill="$kMetal"/>',
+  '<rect x="150" y="6" width="34" height="14" rx="5" fill="$kMetal"/>',
+  if (ok) ...[
+    '<rect x="236" y="70" width="10" height="150" rx="5" fill="$kWater" '
+        'fill-opacity="0.75"/>',
+  ] else ...[
+    '<path d="M228,70 L254,70 L300,236 L182,236 Z" fill="$kWater" '
+        'fill-opacity="0.7"/>',
+    for (final p in [
+      (150.0, 250.0),
+      (170.0, 290.0),
+      (320.0, 256.0),
+      (330.0, 300.0),
+      (140.0, 320.0),
+      (350.0, 330.0),
+      (240.0, 340.0),
+    ])
+      drop(p.$1, p.$2, .9),
+  ],
+  // Cupped hands under the tap.
+  poly([(206, 260), (150, 380)], kSkin, 32),
+  poly([(274, 260), (330, 380)], kSkin, 32),
+  g('translate(240,246) scale(1.3)', cuppedHand()),
+  if (ok) mark((60, 60), ok: true) else ...cautionMark((60, 60)),
+]);
+
+/// Intention explainer: the heart is required (tick); saying it aloud is an
+/// optional sunnah (speech bubble with a star). No text.
+String explainIntention() => doc([
+  // Heart with a tick badge.
+  '<circle cx="150" cy="180" r="78" fill="$kHighlight" fill-opacity="0.4"/>',
+  g(
+    'translate(150,186) scale(4)',
+    '<path d="M0,10 C-18,-4 -14,-20 0,-11 C14,-20 18,-4 0,10 Z" '
+        'fill="$kCorrect" stroke="$kHalo" stroke-width="1.2"/>',
+  ),
+  mark((206, 120), ok: true, r: 22),
+  // Speech bubble with a star.
+  '<path d="M270,110 Q270,90 290,90 L410,90 Q430,90 430,110 L430,200 '
+      'Q430,220 410,220 L330,220 L300,256 L304,220 L290,220 Q270,220 270,200 Z" '
+      'fill="$kHalo" stroke="$kSunnah" stroke-width="5"/>',
+  '<polygon points="${[for (var i = 0; i < 10; i++) () {
+      final a = (-90 + i * 36) * math.pi / 180;
+      final r = i.isEven ? 42.0 : 18.0;
+      return '${f(350 + r * math.cos(a))},${f(158 + r * math.sin(a))}';
+    }()].join(' ')}" fill="$kSunnah"/>',
+]);
 
 /// Cap pushed back, wet fingers on the hair (ok) / on the cap only (not ok).
 String headWipe({required bool ok}) {
@@ -680,6 +889,18 @@ void main(List<String> args) {
     'mistake_wudu_head_cap_only': () => headWipe(ok: false),
     'mistake_wudu_face_correct': () => face(ok: true),
     'mistake_wudu_face_incomplete': () => face(ok: false),
+    'wudu_bismillah': bismillah,
+    'wudu_takhlil_fingers_toes': takhlil,
+    'wudu_complete': complete,
+    'wudu_dua_after': duaAfter,
+    'mistake_wudu_arm_correct': () => armPatch(ok: true),
+    'mistake_wudu_arm_dry_patch': () => armPatch(ok: false),
+    'mistake_wudu_ankle_correct': () => ankle(ok: true),
+    'mistake_wudu_ankle_dry': () => ankle(ok: false),
+    'mistake_wudu_nails_clean': () => barrier(clean: true),
+    'mistake_wudu_water_moderate': () => water(ok: true),
+    'mistake_wudu_water_wasted': () => water(ok: false),
+    'explain_wudu_intention_heart': explainIntention,
   };
   scenes.forEach((name, build) {
     File('$dir/$name.svg').writeAsStringSync(build());
