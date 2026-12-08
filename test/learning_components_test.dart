@@ -67,7 +67,8 @@ void main() {
       );
       await tester.tap(find.text('Rakcada 3'));
       await app.settle();
-      expect(find.textContaining('Rakcada 3 · Tallaabo 7 / 9'), findsOneWidget);
+      expect(find.text('Rakcada 3 ee 3 · Tallaabada 1 ee 15'), findsOneWidget);
+      expect(find.text('Tallaabo 26 / 40'), findsOneWidget);
     });
 
     testWidgets('continue card on Home reopens the saved step', (
@@ -82,7 +83,7 @@ void main() {
       expect(find.text('Ka sii wad halkii aad joogtay'), findsOneWidget);
       await tester.tap(find.text('Ka sii wad halkii aad joogtay'));
       await app.settle();
-      expect(find.textContaining('Tallaabo 5 / 12'), findsOneWidget);
+      expect(find.text('Tallaabo 5 / 50'), findsOneWidget);
     });
   });
 

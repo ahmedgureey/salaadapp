@@ -765,4 +765,90 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get wuduNullifiersMore => 'Related topics';
+
+  @override
+  String get classSunnahHayah => 'Sunnah (hay\'at)';
+
+  @override
+  String get salahHowTo => 'How to Pray';
+
+  @override
+  String get salahHowToDesc => 'The five prayers, rak\'ah by rak\'ah';
+
+  @override
+  String get salahMistakesPending =>
+      'The common mistakes module opens in the next phase. Nothing is shown here yet.';
+
+  @override
+  String get salahRestarted =>
+      'Progress for this prayer was cleared. Your preferences are unchanged.';
+
+  @override
+  String salahRakahStep(int rakah, int total, int step, int steps) {
+    return 'Rak\'ah $rakah of $total · Step $step of $steps';
+  }
+
+  @override
+  String get salahTumaninah => 'Tuma\'ninah (stillness) is required here';
+
+  @override
+  String get salahAloud => 'Recited aloud';
+
+  @override
+  String get salahSilent => 'Recited silently';
+
+  @override
+  String salahAloudIn(String list) {
+    return 'Aloud in rak\'ah $list; silent in the others';
+  }
+
+  @override
+  String get salahAllSilent => 'Silent in every rak\'ah';
+
+  @override
+  String get salahAllAloud => 'Aloud in every rak\'ah';
+
+  @override
+  String get salahOccurrenceLabel => 'At this point of the prayer';
+
+  @override
+  String get salahFigureHeading => 'Figure in the illustrations';
+
+  @override
+  String get salahMale => 'Man';
+
+  @override
+  String get salahFemale => 'Woman';
+
+  @override
+  String get salahFemaleArtPending =>
+      'Illustrations of a woman have not been prepared yet. No other figure is shown in their place.';
+
+  @override
+  String get salahFemaleTextPending =>
+      'Details specific to women in the Shafi\'i school are awaiting scholarly content.';
+
+  @override
+  String salahCompleteTitle(String prayer) {
+    return 'You have completed the $prayer lesson';
+  }
+
+  @override
+  String get salahCompleteDisclaimer =>
+      'Completing this lesson is for learning only. It does not mean that an actual prayer was performed, or that a prayer you performed is valid.';
+
+  @override
+  String get salahRepeat => 'Repeat this lesson';
+
+  @override
+  String get salahChooseAnother => 'Choose another prayer';
+
+  @override
+  String get salahRakahsHeading => 'Rak\'ahs and steps';
+
+  @override
+  String get salahRecitationModeLabel => 'Recitation';
+
+  @override
+  String get salahDetailsLink => 'About this prayer';
 }

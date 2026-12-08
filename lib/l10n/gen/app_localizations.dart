@@ -1509,6 +1509,156 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Related topics'**
   String get wuduNullifiersMore;
+
+  /// No description provided for @classSunnahHayah.
+  ///
+  /// In en, this message translates to:
+  /// **'Sunnah (hay\'at)'**
+  String get classSunnahHayah;
+
+  /// No description provided for @salahHowTo.
+  ///
+  /// In en, this message translates to:
+  /// **'How to Pray'**
+  String get salahHowTo;
+
+  /// No description provided for @salahHowToDesc.
+  ///
+  /// In en, this message translates to:
+  /// **'The five prayers, rak\'ah by rak\'ah'**
+  String get salahHowToDesc;
+
+  /// No description provided for @salahMistakesPending.
+  ///
+  /// In en, this message translates to:
+  /// **'The common mistakes module opens in the next phase. Nothing is shown here yet.'**
+  String get salahMistakesPending;
+
+  /// No description provided for @salahRestarted.
+  ///
+  /// In en, this message translates to:
+  /// **'Progress for this prayer was cleared. Your preferences are unchanged.'**
+  String get salahRestarted;
+
+  /// No description provided for @salahRakahStep.
+  ///
+  /// In en, this message translates to:
+  /// **'Rak\'ah {rakah} of {total} · Step {step} of {steps}'**
+  String salahRakahStep(int rakah, int total, int step, int steps);
+
+  /// No description provided for @salahTumaninah.
+  ///
+  /// In en, this message translates to:
+  /// **'Tuma\'ninah (stillness) is required here'**
+  String get salahTumaninah;
+
+  /// No description provided for @salahAloud.
+  ///
+  /// In en, this message translates to:
+  /// **'Recited aloud'**
+  String get salahAloud;
+
+  /// No description provided for @salahSilent.
+  ///
+  /// In en, this message translates to:
+  /// **'Recited silently'**
+  String get salahSilent;
+
+  /// No description provided for @salahAloudIn.
+  ///
+  /// In en, this message translates to:
+  /// **'Aloud in rak\'ah {list}; silent in the others'**
+  String salahAloudIn(String list);
+
+  /// No description provided for @salahAllSilent.
+  ///
+  /// In en, this message translates to:
+  /// **'Silent in every rak\'ah'**
+  String get salahAllSilent;
+
+  /// No description provided for @salahAllAloud.
+  ///
+  /// In en, this message translates to:
+  /// **'Aloud in every rak\'ah'**
+  String get salahAllAloud;
+
+  /// No description provided for @salahOccurrenceLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'At this point of the prayer'**
+  String get salahOccurrenceLabel;
+
+  /// No description provided for @salahFigureHeading.
+  ///
+  /// In en, this message translates to:
+  /// **'Figure in the illustrations'**
+  String get salahFigureHeading;
+
+  /// No description provided for @salahMale.
+  ///
+  /// In en, this message translates to:
+  /// **'Man'**
+  String get salahMale;
+
+  /// No description provided for @salahFemale.
+  ///
+  /// In en, this message translates to:
+  /// **'Woman'**
+  String get salahFemale;
+
+  /// No description provided for @salahFemaleArtPending.
+  ///
+  /// In en, this message translates to:
+  /// **'Illustrations of a woman have not been prepared yet. No other figure is shown in their place.'**
+  String get salahFemaleArtPending;
+
+  /// No description provided for @salahFemaleTextPending.
+  ///
+  /// In en, this message translates to:
+  /// **'Details specific to women in the Shafi\'i school are awaiting scholarly content.'**
+  String get salahFemaleTextPending;
+
+  /// No description provided for @salahCompleteTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'You have completed the {prayer} lesson'**
+  String salahCompleteTitle(String prayer);
+
+  /// No description provided for @salahCompleteDisclaimer.
+  ///
+  /// In en, this message translates to:
+  /// **'Completing this lesson is for learning only. It does not mean that an actual prayer was performed, or that a prayer you performed is valid.'**
+  String get salahCompleteDisclaimer;
+
+  /// No description provided for @salahRepeat.
+  ///
+  /// In en, this message translates to:
+  /// **'Repeat this lesson'**
+  String get salahRepeat;
+
+  /// No description provided for @salahChooseAnother.
+  ///
+  /// In en, this message translates to:
+  /// **'Choose another prayer'**
+  String get salahChooseAnother;
+
+  /// No description provided for @salahRakahsHeading.
+  ///
+  /// In en, this message translates to:
+  /// **'Rak\'ahs and steps'**
+  String get salahRakahsHeading;
+
+  /// No description provided for @salahRecitationModeLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Recitation'**
+  String get salahRecitationModeLabel;
+
+  /// No description provided for @salahDetailsLink.
+  ///
+  /// In en, this message translates to:
+  /// **'About this prayer'**
+  String get salahDetailsLink;
 }
 
 class _AppLocalizationsDelegate

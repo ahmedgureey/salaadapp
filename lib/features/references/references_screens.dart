@@ -16,6 +16,7 @@ import '../../core/widgets/cards.dart';
 import '../../core/widgets/responsive.dart';
 import '../../core/widgets/states.dart';
 import '../learning/learning_models.dart';
+import '../salah/data/salah_repository.dart';
 import '../wudu/data/wudu_repository.dart';
 
 /// R01: Islamic References (placeholder sources only in Phase 2).
@@ -90,13 +91,18 @@ class ReferenceDetailScreen extends ConsumerWidget {
   Widget build(BuildContext context, WidgetRef ref) {
     final l = context.l10n;
     if (id.startsWith('cit.')) {
-      final WuduContent? content = ref.watch(wuduContentProvider).value;
-      final Citation? c = content?.citation(id);
-      if (content == null) {
+      final WuduContent? wudu = ref.watch(wuduContentProvider).value;
+      final SalahContent? salah = ref.watch(salahContentProvider).value;
+      if (wudu == null || salah == null) {
         return const Scaffold(body: Center(child: CircularProgressIndicator()));
       }
-      if (c == null) return const NotFoundScreen();
-      return CitationDetailView(content: content, citation: c);
+      // Wudu first, then Salah: the two bundles share citation ids.
+      for (final ContentLookup content in <ContentLookup>[wudu, salah]) {
+        if (content.citation(id) case final Citation c) {
+          return CitationDetailView(content: content, citation: c);
+        }
+      }
+      return const NotFoundScreen();
     }
     final ReferenceData? devRef = DevContent.referenceById(l, id);
     if (devRef == null) return const NotFoundScreen();
@@ -164,7 +170,7 @@ class CitationDetailView extends StatelessWidget {
     required this.citation,
   });
 
-  final WuduContent content;
+  final ContentLookup content;
   final Citation citation;
 
   @override

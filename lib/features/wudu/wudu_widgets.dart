@@ -3,7 +3,10 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_svg/flutter_svg.dart';
 
 import '../../core/audio/audio_playback.dart';
+import '../../core/content/content_channel.dart';
 import '../../core/content/content_models.dart';
+import '../../core/content/preview/salah_draft_art.g.dart';
+import '../../core/content/preview/wudu_draft_art.g.dart';
 import '../../core/l10n/l10n_ext.dart';
 import '../../core/theme/app_tokens.dart';
 import '../../core/widgets/badges.dart';
@@ -69,7 +72,7 @@ class ContentPendingState extends StatelessWidget {
 class PreviewBanner extends StatelessWidget {
   const PreviewBanner({super.key, required this.content});
 
-  final WuduContent content;
+  final ContentLookup content;
 
   @override
   Widget build(BuildContext context) => content.isPreview
@@ -80,7 +83,7 @@ class PreviewBanner extends StatelessWidget {
 /// Citation ids -> rows for the expandable reference section.
 List<ReferenceData> referencesOf(
   BuildContext context,
-  WuduContent content,
+  ContentLookup content,
   List<String> citationIds,
 ) {
   final String lang = langOf(context);
@@ -90,7 +93,7 @@ List<ReferenceData> referencesOf(
   ];
 }
 
-String citationTitle(WuduContent content, Citation c, String lang) {
+String citationTitle(ContentLookup content, Citation c, String lang) {
   final String? source = content.source(c.sourceId)?.title.of(lang);
   final String loc = c.locatorLabel;
   if (source == null) return c.topic ?? c.id;
@@ -139,7 +142,11 @@ class _WuduIllustrationState extends State<WuduIllustration> {
       maxHeight: count > 1
           ? (widget.maxHeight - chooserHeight).clamp(80, double.infinity)
           : widget.maxHeight,
-      child: a != null && a.displayable ? _artwork(a) : null,
+      child: a == null
+          ? null
+          : a.displayable
+          ? _artwork(a)
+          : _previewDraft(a),
     );
     if (count <= 1) return view;
     return Column(
@@ -163,6 +170,21 @@ class _WuduIllustrationState extends State<WuduIllustration> {
           ],
         ),
       ],
+    );
+  }
+
+  /// DEVELOPMENT PREVIEW ONLY: a code-drawn, unapproved SVG draft for [a].
+  /// The draft maps are const and only read behind [kContentPreview], so
+  /// release builds tree-shake them and keep the placeholder.
+  static Widget? _previewDraft(IllustrationAsset a) {
+    if (!kContentPreview) return null;
+    final String? svg = kWuduDraftSvg[a.assetId] ?? kSalahDraftSvg[a.assetId];
+    if (svg == null) return null;
+    return SvgPicture.string(
+      svg,
+      fit: BoxFit.contain,
+      errorBuilder: (_, _, _) =>
+          const PendingIllustration(textDirection: TextDirection.ltr),
     );
   }
 
@@ -199,7 +221,7 @@ class RecitationBlock extends ConsumerStatefulWidget {
   });
 
   final Recitation recitation;
-  final WuduContent content;
+  final ContentLookup content;
 
   @override
   ConsumerState<RecitationBlock> createState() => _RecitationBlockState();

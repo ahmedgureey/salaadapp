@@ -78,7 +78,7 @@ class MistakeArt {
 
 /// All Wudu content of one channel, with lookups.
 @immutable
-class WuduContent {
+class WuduContent implements ContentLookup {
   const WuduContent._({
     required this.channel,
     required this._guides,
@@ -346,6 +346,7 @@ class WuduContent {
   final List<IllustrationAsset> assets;
   final Map<String, AudioEntry> _audio;
 
+  @override
   bool get isPreview => channel == ContentChannel.preview;
 
   WuduGuide? guide(String id) => _guides[id];
@@ -392,7 +393,9 @@ class WuduContent {
   }
 
   Recitation? recitation(String id) => _recitations[id];
+  @override
   Citation? citation(String id) => _citations[id];
+  @override
   SourceWork? source(String id) => _sources[id];
 
   /// Guide record that describes [mode] (title and description).
@@ -434,6 +437,7 @@ class WuduContent {
     for (final String id in ids) ?_recitations[id],
   ];
 
+  @override
   List<Citation> citationsOf(List<String> ids) => <Citation>[
     for (final String id in ids) ?_citations[id],
   ];
@@ -446,6 +450,7 @@ class WuduContent {
       ];
 
   /// The approved recording for a recitation, or null (controls hidden).
+  @override
   AudioEntry? playableAudioFor(String recitationId) {
     final AudioEntry? e = _audio[recitationId];
     return e != null && e.playable ? e : null;

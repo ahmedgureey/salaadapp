@@ -86,6 +86,9 @@ void main() {
     for (final String bad in <String>[
       '/nope',
       Routes.prayer('xyz'),
+      Routes.prayerGuide('xyz'),
+      Routes.prayerRakahs('xyz'),
+      Routes.prayerDone('xyz'),
       Routes.timeDetail('xyz'),
       Routes.referenceDetail('src.unknown'),
       Routes.wuduCompareDetail('missing'),
@@ -122,7 +125,7 @@ void main() {
   ) async {
     final TestApp app = await pumpApp(tester);
     await app.go(Routes.salah);
-    expect(find.text('Dooro salaadda'), findsOneWidget);
+    expect(find.text('Sida Loo Tukado'), findsOneWidget);
     await tester.binding.handlePopRoute();
     await app.settle();
     expect(find.text('Assalaamu calaykum'), findsOneWidget);

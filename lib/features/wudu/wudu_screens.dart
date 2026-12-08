@@ -108,7 +108,7 @@ class WuduHubScreen extends StatelessWidget {
 /// Converts a content item to the shared card model.
 ContentItemData wuduItemCard(
   BuildContext context,
-  WuduContent content,
+  ContentLookup content,
   WuduItem item,
 ) {
   final l = context.l10n;

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" width="480" height="360">
+<rect x="0" y="0" width="480" height="360" rx="24" fill="#F1ECE3"/>
+<polyline points="398,150 452,40" fill="none" stroke="#CFC6B5" stroke-width="58" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="342,232 396,150" fill="none" stroke="#D8B48E" stroke-width="46" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M150,216 L330,206 Q356,206 360,232 Q356,258 330,258 L150,248 Z" fill="#D8B48E"/>
+<circle cx="342" cy="232" r="26" fill="#D8B48E"/>
+<rect x="58" y="212" width="98" height="38" rx="18" fill="#D8B48E" stroke="#B08C66" stroke-width="2.0"/>
+<rect x="118" y="198" width="34" height="15" rx="7" fill="#D8B48E" stroke="#B08C66" stroke-width="2.0"/>
+<path d="M52,204 L330,198 Q368,200 372,232 Q368,266 330,266 L52,258 Z" fill="#F5BF6B" fill-opacity="0.38"/>
+<circle cx="348" cy="222" r="30" fill="#F5BF6B" fill-opacity="0.38"/>
+<polyline points="70,176 83.8,176 97.5,176 111.3,176 125,176 138.8,176 152.5,176 166.3,176 180,176 193.8,176 207.5,176 221.3,176 235,176 248.8,176 262.5,176 276.3,176 290,176 303.8,176 317.5,176 331.3,176 345,176 358.8,176 372.5,176" fill="none" stroke="#FFFFFF" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="400,176 374,191.2 374,160.8" fill="#FFFFFF"/>
+<polyline points="70,176 83.8,176 97.5,176 111.3,176 125,176 138.8,176 152.5,176 166.3,176 180,176 193.8,176 207.5,176 221.3,176 235,176 248.8,176 262.5,176 276.3,176 290,176 303.8,176 317.5,176 331.3,176 345,176 358.8,176 372.5,176" fill="none" stroke="#1B7A4A" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="400,176 378,187.2 378,164.8" fill="#1B7A4A"/>
+
+<circle cx="342" cy="232" r="36" fill="none" stroke="#FFFFFF" stroke-width="11"/>
+<circle cx="342" cy="232" r="36" fill="none" stroke="#1B7A4A" stroke-width="5"/>
+<circle cx="56" cy="310" r="34" fill="#FFFFFF"/>
+<circle cx="56" cy="310" r="30" fill="#1B7A4A"/>
+<polyline points="42.5,310 53,321.4 71,299.2" fill="none" stroke="#FFFFFF" stroke-width="6.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

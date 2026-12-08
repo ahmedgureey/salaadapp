@@ -193,6 +193,11 @@ class _WuduStepScreenState extends ConsumerState<WuduStepScreen> {
   WuduProgressController get _progress =>
       ref.read(wuduProgressProvider.notifier);
 
+  /// The start step already recorded. The screen rebuilds whenever the
+  /// settings change (e.g. the saved "continue" position), and recording
+  /// the start again then would overwrite the learner's progress.
+  int? _recordedStart;
+
   @override
   Widget build(BuildContext context) {
     final l = context.l10n;
@@ -217,10 +222,16 @@ class _WuduStepScreenState extends ConsumerState<WuduStepScreen> {
               );
             }
             final int start = widget.initialStep.clamp(0, steps.length - 1);
-            WidgetsBinding.instance.addPostFrameCallback(
-              (_) => _progress.visit(widget.mode, start),
-            );
+            if (_recordedStart != start) {
+              _recordedStart = start;
+              WidgetsBinding.instance.addPostFrameCallback(
+                (_) => _progress.visit(widget.mode, start),
+              );
+            }
             return StepViewerScreen(
+              // A new start step (e.g. a jump to another rak'ah) opens a new
+              // viewer at that step.
+              key: ValueKey<String>('wudu.${widget.mode.segment}.$start'),
               title: title,
               stepCount: steps.length,
               initialIndex: start,

@@ -2,8 +2,10 @@ import 'package:barosalaada/app/app.dart';
 import 'package:barosalaada/app/router/app_router.dart';
 import 'package:barosalaada/app/router/routes.dart';
 import 'package:barosalaada/core/content/content_channel.dart';
+import 'package:barosalaada/core/content/preview/salah_preview.g.dart';
 import 'package:barosalaada/core/content/preview/wudu_preview.g.dart';
 import 'package:barosalaada/core/settings/settings_controller.dart';
+import 'package:barosalaada/features/salah/data/salah_repository.dart';
 import 'package:barosalaada/features/wudu/data/wudu_repository.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
@@ -64,6 +66,8 @@ final List<String> allRoutes = <String>[
   Routes.salahCompare,
   Routes.salahCompareDetail('salah.comparison.dev_2'),
   Routes.salahNullifiers,
+  for (final String p in <String>['fajr', 'maghrib']) Routes.prayerDone(p),
+  Routes.prayerGuide('dhuhr', 40),
   Routes.salahSahw,
   Routes.salahSahwGuide(),
   Routes.times,
@@ -107,6 +111,7 @@ Future<TestApp> pumpApp(
   double systemTextScale = 1.0,
   Map<String, Object> extraPrefs = const <String, Object>{},
   WuduContent? wuduContent,
+  SalahContent? salahContent,
   List<Override> overrides = const <Override>[],
 }) async {
   SharedPreferences.setMockInitialValues(<String, Object>{
@@ -128,6 +133,9 @@ Future<TestApp> pumpApp(
       initialLocationProvider.overrideWithValue(initial),
       wuduContentProvider.overrideWith(
         (Ref ref) async => wuduContent ?? previewWuduContent,
+      ),
+      salahContentProvider.overrideWith(
+        (Ref ref) async => salahContent ?? previewSalahContent,
       ),
       ...overrides,
     ],
@@ -154,6 +162,17 @@ final WuduContent previewWuduContent = WuduContent.parse(
 
 /// What a production build shows today (nothing approved).
 final WuduContent releaseWuduContent = WuduContent.empty(
+  ContentChannel.release,
+);
+
+/// The unapproved Salah preview bundle (tests only).
+final SalahContent previewSalahContent = SalahContent.parse(
+  kSalahPreviewJson,
+  ContentChannel.preview,
+);
+
+/// What a production build shows today for Salah (nothing approved).
+final SalahContent releaseSalahContent = SalahContent.empty(
   ContentChannel.release,
 );
 

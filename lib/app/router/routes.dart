@@ -48,6 +48,7 @@ abstract final class Routes {
       '/salah/prayers/$prayerId/rakah';
   static String prayerGuide(String prayerId, [int step = 0]) =>
       '/salah/prayers/$prayerId/guide/$step';
+  static String prayerDone(String prayerId) => '/salah/prayers/$prayerId/done';
 
   static const String times = '/times';
   static String timeDetail(String prayerId) => '/times/$prayerId';

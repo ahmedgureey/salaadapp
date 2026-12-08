@@ -67,6 +67,14 @@ enum RulingKind {
   sunnah('sunnah'),
   shart('shart'),
   naqid('naqid'),
+
+  /// Salah (Phase 7): pillar, the two sunnah grades of the Shafi'i school,
+  /// recommended and disliked acts.
+  rukn('rukn'),
+  sunnahAbad('sunnah_abad'),
+  sunnahHayah('sunnah_hayah'),
+  mustahabb('mustahabb'),
+  makruh('makruh'),
   informational('informational');
 
   const RulingKind(this.code);
@@ -86,6 +94,11 @@ enum RulingKind {
     RulingKind.sunnah => Classification.sunnah,
     RulingKind.shart => Classification.condition,
     RulingKind.naqid => Classification.wuduNullifier,
+    RulingKind.rukn => Classification.pillar,
+    RulingKind.sunnahAbad => Classification.sunnahAbad,
+    RulingKind.sunnahHayah => Classification.sunnahHayah,
+    RulingKind.mustahabb => Classification.recommended,
+    RulingKind.makruh => Classification.disliked,
     RulingKind.informational => null,
   };
 }
@@ -391,6 +404,7 @@ class IllustrationAsset {
     this.alt,
     this.pairWith,
     this.marker = 'none',
+    this.gender,
   });
 
   final String assetId;
@@ -407,6 +421,10 @@ class IllustrationAsset {
 
   /// Comparison marker: `check`, `cross`, `caution` or `none`.
   final String marker;
+
+  /// `male`, `female` or null (not gender specific / male figure as drawn
+  /// today). Female variants are never substituted with male artwork.
+  final String? gender;
 
   /// Only approved, bundled artwork may be displayed (CI-08). Anything else
   /// shows the neutral pending placeholder; nothing is substituted.
@@ -430,4 +448,17 @@ class AudioEntry {
 
   /// Playback controls appear only for approved recordings (FR-AUD-03).
   bool get playable => recordingStatus == 'approved';
+}
+
+/// What the shared learning widgets (references, recitation audio, preview
+/// banner) need from a module's content. Implemented by the Wudu and Salah
+/// content classes.
+abstract interface class ContentLookup {
+  bool get isPreview;
+  Citation? citation(String id);
+  SourceWork? source(String id);
+  List<Citation> citationsOf(List<String> ids);
+
+  /// The approved recording for a recitation, or null (controls hidden).
+  AudioEntry? playableAudioFor(String recitationId);
 }

@@ -494,6 +494,7 @@
         "ar": "استواء الظهر والعنق وتفريق الأصابع على الركبتين والتسبيح ثلاثًا."
       },
       "classification": "rukn",
+      "requiresTumaninah": true,
       "madhhabPosition": "mutamad",
       "validity": {
         "so": "Degganaan la'aan (degdeg) rukuucu ma ansaxo; waa in dib loogu noqdo ka hor intaan rukunka xiga la gaarin.",
@@ -560,6 +561,7 @@
         "ar": "التسميع والتحميد مع رفع اليدين."
       },
       "classification": "rukn",
+      "requiresTumaninah": true,
       "madhhabPosition": "mutamad",
       "validity": {
         "so": "Haddii qofku si toos ah ugu dhaco sujuud isagoo aan toosnaan, salaaddu way khaldantahay ilaa uu toosnaado.",
@@ -700,6 +702,7 @@
         "ar": "وضع الأنف، واليدان حذو المنكبين، ومجافاة المرفقين للرجل، والتسبيح ثلاثًا."
       },
       "classification": "rukn",
+      "requiresTumaninah": true,
       "madhhabPosition": "mutamad",
       "validity": {
         "so": "Haddii foodda oo dhan daboolan tahay (tusaale cimaamad), ama labada lugood dhulka laga qaado inta sujuudda lagu jiro, sujuuddu ma ansaxdo sida qowlka la isku halleeyo; waa in dib loo sujuudo.",
@@ -770,6 +773,7 @@
         "ar": "الافتراش والدعاء."
       },
       "classification": "rukn",
+      "requiresTumaninah": true,
       "madhhabPosition": "mutamad",
       "validity": {
         "so": "Haddii qofku madaxa wax yar kor u qaado oo uusan fadhiisan ama aanu degin, ma ansaxdo.",
@@ -835,6 +839,7 @@
         "ar": "كالسجدة الأولى."
       },
       "classification": "rukn",
+      "requiresTumaninah": true,
       "madhhabPosition": "mutamad",
       "validity": {
         "so": "Sida sujuudda koowaad.",

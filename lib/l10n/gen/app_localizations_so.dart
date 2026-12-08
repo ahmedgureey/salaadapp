@@ -295,16 +295,16 @@ class AppLocalizationsSo extends AppLocalizations {
   String get salahHubIntro => 'Baro salaadda iyo shanta salaadood ee maalinta.';
 
   @override
-  String get salahIntro => 'Hordhaca salaadda';
+  String get salahIntro => 'Hordhaca Salaadda';
 
   @override
-  String get salahConditions => 'Shuruudaha salaadda';
+  String get salahConditions => 'Shuruudaha Salaadda';
 
   @override
-  String get salahPillars => 'Rukunada salaadda';
+  String get salahPillars => 'Arkaanta Salaadda';
 
   @override
-  String get salahSunnah => 'Sunnooyinka salaadda';
+  String get salahSunnah => 'Sunnada Salaadda';
 
   @override
   String get salahPrayers => 'Dooro salaadda';
@@ -319,16 +319,16 @@ class AppLocalizationsSo extends AppLocalizations {
   String get salahQunut => 'Qunuudka';
 
   @override
-  String get salahMistakes => 'Khaladaadka salaadda';
+  String get salahMistakes => 'Khaladaadka Salaadda';
 
   @override
   String get salahCompare => 'Sax iyo khalad';
 
   @override
-  String get salahNullifiers => 'Waxyaabaha burisa salaadda';
+  String get salahNullifiers => 'Waxyaabaha Salaadda Buriya';
 
   @override
-  String get salahSahw => 'Sujuudda halmaanka';
+  String get salahSahw => 'Sujuudda Sahwiga';
 
   @override
   String get salahSahwGuide => 'Sida loo sameeyo';
@@ -766,4 +766,90 @@ class AppLocalizationsSo extends AppLocalizations {
 
   @override
   String get wuduNullifiersMore => 'Arrimo la xidhiidha';
+
+  @override
+  String get classSunnahHayah => 'Sunne (hay\'aad)';
+
+  @override
+  String get salahHowTo => 'Sida Loo Tukado';
+
+  @override
+  String get salahHowToDesc => 'Shanta salaadood, rakcad-rakcad';
+
+  @override
+  String get salahMistakesPending =>
+      'Qaybta khaladaadka caadiga ah waxay furmi doontaa marxaladda xigta. Halkan wax lama soo bandhigin weli.';
+
+  @override
+  String get salahRestarted =>
+      'Horumarka salaaddan waa la tirtiray. Dookhyadaadu isma beddelin.';
+
+  @override
+  String salahRakahStep(int rakah, int total, int step, int steps) {
+    return 'Rakcada $rakah ee $total · Tallaabada $step ee $steps';
+  }
+
+  @override
+  String get salahTumaninah => 'Halkan degganaan (tumaniino) waa waajib';
+
+  @override
+  String get salahAloud => 'Kor baa loo akhriyaa';
+
+  @override
+  String get salahSilent => 'Hoos baa loo akhriyaa';
+
+  @override
+  String salahAloudIn(String list) {
+    return 'Kor rakcada $list; hoos inta kale';
+  }
+
+  @override
+  String get salahAllSilent => 'Hoos rakcad kasta';
+
+  @override
+  String get salahAllAloud => 'Kor rakcad kasta';
+
+  @override
+  String get salahOccurrenceLabel => 'Meeshan salaadda';
+
+  @override
+  String get salahFigureHeading => 'Qofka sawirada ku jira';
+
+  @override
+  String get salahMale => 'Nin';
+
+  @override
+  String get salahFemale => 'Naag';
+
+  @override
+  String get salahFemaleArtPending =>
+      'Sawirada haweenka weli lama diyaarin. Qof kale lagama beddelo meeshooda.';
+
+  @override
+  String get salahFemaleTextPending =>
+      'Faahfaahinta gaarka u ah haweenka ee madhabka Shaaficiga waxay sugaysaa qoraalka culimada.';
+
+  @override
+  String salahCompleteTitle(String prayer) {
+    return 'Waad dhammaysay casharka $prayer';
+  }
+
+  @override
+  String get salahCompleteDisclaimer =>
+      'Dhammaystirka casharkan waa barasho oo keliya. Macnihiisu maaha in salaad dhab ah la tukaday, ama in salaad aad tukatay ay ansax tahay.';
+
+  @override
+  String get salahRepeat => 'Ku celi casharkan';
+
+  @override
+  String get salahChooseAnother => 'Dooro salaad kale';
+
+  @override
+  String get salahRakahsHeading => 'Rakcadaha iyo tallaabooyinka';
+
+  @override
+  String get salahRecitationModeLabel => 'Akhriska';
+
+  @override
+  String get salahDetailsLink => 'Ku saabsan salaaddan';
 }

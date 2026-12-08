@@ -202,6 +202,10 @@ final Provider<GoRouter> routerProvider = Provider<GoRouter>((Ref ref) {
                     builder: (_, _) => const RecitationsScreen(),
                   ),
                   GoRoute(
+                    path: 'mistakes',
+                    builder: (_, _) => const SalahMistakesPendingScreen(),
+                  ),
+                  GoRoute(
                     path: 'qunut',
                     builder: (_, _) => const QunutScreen(),
                   ),
@@ -244,6 +248,14 @@ final Provider<GoRouter> routerProvider = Provider<GoRouter>((Ref ref) {
                             path: 'rakah',
                             builder: (_, GoRouterState s) =>
                                 RakahSelectionScreen(
+                                  prayerId: s.pathParameters['prayer']!,
+                                ),
+                          ),
+                          GoRoute(
+                            path: 'done',
+                            parentNavigatorKey: rootKey,
+                            builder: (_, GoRouterState s) =>
+                                PrayerCompletionScreen(
                                   prayerId: s.pathParameters['prayer']!,
                                 ),
                           ),

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" width="480" height="360">
+<rect x="0" y="0" width="480" height="360" rx="24" fill="#F1ECE3"/>
+<rect x="40" y="330" width="400" height="10" rx="4" fill="#DCCFB8"/>
+<polyline points="24,340 456,340" fill="none" stroke="#3A362F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.2"/>
+<polyline points="246,109 258,153" fill="none" stroke="#B9AF9C" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="258,153 274,115" fill="none" stroke="#C9A27B" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="274" cy="115" r="9" fill="#C9A27B"/>
+<polyline points="234,197 236,263 234,315" fill="none" stroke="#857C6E" stroke-width="28" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="234,315 262,321" fill="none" stroke="#C9A27B" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="252,112 254,96" fill="none" stroke="#C9A27B" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="240,200 252,112" fill="none" stroke="#CFC6B5" stroke-width="50" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="240,200 242,266 240,318" fill="none" stroke="#9C9283" stroke-width="28" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="240,318 268,324" fill="none" stroke="#D8B48E" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="258" cy="66" r="26" fill="#D8B48E"/>
+<path d="M272.5,43.3 L270.8,42.2 L268.9,41.3 L267,40.5 L265,39.9 L263,39.5 L261,39.2 L258.9,39 L256.9,39 L254.8,39.2 L252.8,39.5 L250.8,40 L248.8,40.6 L246.9,41.4 L245.1,42.3 L243.3,43.4 L241.6,44.6 L240,45.9 L238.5,47.3 L237.2,48.8 L235.9,50.5 L234.8,52.2 L233.8,54 L233,55.9 L232.3,57.8 L231.7,59.8 L231.3,61.8 L231.1,63.9 L231,66 L231.1,68 L231.3,70.1 L231.7,72.1 L232.2,74.1 L232.9,76 L233.8,77.9 L234.7,79.7 L235.9,81.5 L237.1,83.1 L238.5,84.6 L239.9,86.1 L241.5,87.4 Z" fill="#3A362F"/>
+<polygon points="289.7,70.2 279,74.9 280.6,63" fill="#D8B48E"/>
+<polyline points="252,112 264,156" fill="none" stroke="#CFC6B5" stroke-width="21" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="264,156 280,118" fill="none" stroke="#D8B48E" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="280" cy="118" r="10" fill="#D8B48E"/>
+<rect x="272" y="80" width="16" height="40" rx="8" fill="#D8B48E" stroke="#B08C66" stroke-width="2.0"/>
+<polyline points="150,250 150,243.3 150,236.7 150,230 150,223.3 150,216.7 150,210 150,203.3 150,196.7 150,190 150,183.3 150,176.7 150,170 150,163.3 150,156.7 150,150 150,143.3 150,136.7 150,130 150,123.3 150,116.7 150,110" fill="none" stroke="#FFFFFF" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="150,90 165.2,116 134.8,116" fill="#FFFFFF"/>
+<polyline points="150,250 150,243.3 150,236.7 150,230 150,223.3 150,216.7 150,210 150,203.3 150,196.7 150,190 150,183.3 150,176.7 150,170 150,163.3 150,156.7 150,150 150,143.3 150,136.7 150,130 150,123.3 150,116.7 150,110" fill="none" stroke="#1B7A4A" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="150,90 161.2,112 138.8,112" fill="#1B7A4A"/>
+
+</svg>

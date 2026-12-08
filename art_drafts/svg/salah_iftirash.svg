@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" width="480" height="360">
+<rect x="0" y="0" width="480" height="360" rx="24" fill="#F1ECE3"/>
+<rect x="30" y="330" width="420" height="10" rx="4" fill="#DCCFB8"/>
+<polyline points="24,340 456,340" fill="none" stroke="#3A362F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.2"/>
+<path d="M120,300 Q120,272 170,272 L300,276 Q330,280 330,300 Q330,322 300,326 L170,328 Q120,328 120,300 Z" fill="#D8B48E" stroke="#B08C66" stroke-width="2.0"/>
+<path d="M110,280 Q110,200 160,170 L320,170 Q370,200 370,280 Z" fill="#9C9283"/>
+<path d="M130,0 L350,0 L360,190 Q240,210 120,190 Z" fill="#CFC6B5"/>
+<path d="M372,170 Q404,166 410,196 L414,300 Q412,322 392,324 L370,324 Q354,320 356,300 L352,196 Q354,172 372,170 Z" fill="#D8B48E" stroke="#B08C66" stroke-width="2.0"/>
+<ellipse cx="362" cy="324" rx="7" ry="6" fill="#D8B48E" stroke="#B08C66" stroke-width="1.5"/>
+<ellipse cx="375" cy="324" rx="7" ry="6" fill="#D8B48E" stroke="#B08C66" stroke-width="1.5"/>
+<ellipse cx="388" cy="324" rx="7" ry="6" fill="#D8B48E" stroke="#B08C66" stroke-width="1.5"/>
+<ellipse cx="401" cy="324" rx="7" ry="6" fill="#D8B48E" stroke="#B08C66" stroke-width="1.5"/>
+</svg>

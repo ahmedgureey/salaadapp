@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "moduleId": "salah.module",
+  "generatedBy": "dart run tool/build_app_content.dart",
+  "records": [],
+  "recitations": [],
+  "citations": [],
+  "sources": [],
+  "assets": [],
+  "audio": [],
+  "channel": "release"
+}

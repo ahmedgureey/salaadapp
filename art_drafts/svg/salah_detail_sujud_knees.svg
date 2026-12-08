@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" width="480" height="360">
+<rect x="0" y="0" width="480" height="360" rx="24" fill="#F1ECE3"/>
+<rect x="0" y="300" width="480" height="60" fill="#DCCFB8"/>
+<polyline points="318,-20 284,262" fill="none" stroke="#857C6E" stroke-width="80" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="284,262 -20,268" fill="none" stroke="#857C6E" stroke-width="70" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="338,-20 304,270" fill="none" stroke="#9C9283" stroke-width="84" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="304,270 -20,282" fill="none" stroke="#9C9283" stroke-width="72" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="310" cy="306" r="26" fill="#F5BF6B" fill-opacity="0.5"/>
+<circle cx="310" cy="306" r="26" fill="none" stroke="#FFFFFF" stroke-width="11"/>
+<circle cx="310" cy="306" r="26" fill="none" stroke="#1B7A4A" stroke-width="5"/>
+<circle cx="282" cy="294" r="20" fill="#F5BF6B" fill-opacity="0.5"/>
+<circle cx="282" cy="294" r="20" fill="none" stroke="#FFFFFF" stroke-width="11"/>
+<circle cx="282" cy="294" r="20" fill="none" stroke="#1B7A4A" stroke-width="5"/>
+</svg>

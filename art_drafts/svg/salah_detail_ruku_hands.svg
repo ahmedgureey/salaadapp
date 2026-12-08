@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" width="480" height="360">
+<rect x="0" y="0" width="480" height="360" rx="24" fill="#F1ECE3"/>
+<polyline points="170,-20 236,206" fill="none" stroke="#9C9283" stroke-width="96" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="236,206 222,400" fill="none" stroke="#9C9283" stroke-width="88" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="238" cy="206" rx="54" ry="40" fill="#857C6E" fill-opacity="0.5"/>
+<g transform="translate(246,168) rotate(195)">
+<rect x="-20" y="-4" width="40" height="170" rx="14" fill="#D8B48E" stroke="#B08C66" stroke-width="2.0"/>
+<rect x="-26" y="-58" width="52" height="60" rx="16" fill="#D8B48E" stroke="#B08C66" stroke-width="2.0"/>
+<g transform="translate(-19,-50) rotate(-16)">
+<rect x="-5.5" y="-30" width="11" height="34" rx="5.5" fill="#D8B48E" stroke="#B08C66" stroke-width="2.0"/>
+</g>
+<g transform="translate(-6.5,-50) rotate(-5)">
+<rect x="-5.5" y="-37" width="11" height="41" rx="5.5" fill="#D8B48E" stroke="#B08C66" stroke-width="2.0"/>
+</g>
+<g transform="translate(6.5,-50) rotate(5)">
+<rect x="-5.5" y="-35" width="11" height="39" rx="5.5" fill="#D8B48E" stroke="#B08C66" stroke-width="2.0"/>
+</g>
+<g transform="translate(19,-50) rotate(16)">
+<rect x="-5.5" y="-28" width="11" height="32" rx="5.5" fill="#D8B48E" stroke="#B08C66" stroke-width="2.0"/>
+</g>
+<g transform="translate(24,-24) rotate(48)">
+<rect x="-6" y="-30" width="12" height="32" rx="6" fill="#D8B48E" stroke="#B08C66" stroke-width="2.0"/>
+</g>
+
+</g>
+</svg>

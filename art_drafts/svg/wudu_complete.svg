@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" width="480" height="360">
+<rect x="0" y="0" width="480" height="360" rx="24" fill="#F1ECE3"/>
+<rect x="196" y="246" width="40" height="92" rx="10" fill="#9C9283"/>
+<rect x="244" y="246" width="40" height="92" rx="10" fill="#9C9283"/>
+<ellipse cx="214" cy="340" rx="24" ry="9" fill="#3A362F"/>
+<ellipse cx="266" cy="340" rx="24" ry="9" fill="#3A362F"/>
+<polyline points="188,134 182,180" fill="none" stroke="#CFC6B5" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="292,134 298,180" fill="none" stroke="#CFC6B5" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="182,180 176,236" fill="none" stroke="#D8B48E" stroke-width="19" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="298,180 304,236" fill="none" stroke="#D8B48E" stroke-width="19" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="175" cy="248" r="12" fill="#D8B48E"/>
+<circle cx="305" cy="248" r="12" fill="#D8B48E"/>
+<path d="M196,120 L284,120 Q302,124 304,146 L292,256 L188,256 L176,146 Q178,124 196,120 Z" fill="#CFC6B5"/>
+<rect x="229" y="100" width="22" height="24" rx="6" fill="#C9A27B"/>
+<ellipse cx="209" cy="74" rx="7" ry="11" fill="#C9A27B"/>
+<ellipse cx="271" cy="74" rx="7" ry="11" fill="#C9A27B"/>
+<ellipse cx="240" cy="72" rx="31" ry="38" fill="#D8B48E"/>
+<path d="M209,66 Q206,32 240,32 Q274,32 271,66 Q262,48 240,46 Q218,48 209,66 Z" fill="#3A362F"/>
+<path d="M228,74 Q231.2,78 228,80.3 Q224.8,78 228,74 Z" fill="#2C7FB8"/>
+<path d="M252,86 Q255.2,90 252,92.3 Q248.8,90 252,86 Z" fill="#2C7FB8"/>
+<path d="M240,98.4 Q242.8,102 240,104 Q237.2,102 240,98.4 Z" fill="#2C7FB8"/>
+<path d="M171,201.5 Q174.5,206 171,208.5 Q167.5,206 171,201.5 Z" fill="#2C7FB8"/>
+<path d="M178,221.9 Q181.2,226 178,228.3 Q174.8,226 178,221.9 Z" fill="#2C7FB8"/>
+<path d="M309,201.5 Q312.5,206 309,208.5 Q305.5,206 309,201.5 Z" fill="#2C7FB8"/>
+<path d="M302,221.9 Q305.1,226 302,228.3 Q298.9,226 302,221.9 Z" fill="#2C7FB8"/>
+</svg>

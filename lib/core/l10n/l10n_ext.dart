@@ -14,6 +14,7 @@ extension ClassificationLabel on Classification {
     Classification.condition => l.classCondition,
     Classification.sunnahEmphasised => l.classSunnahEmphasised,
     Classification.sunnahAbad => l.classSunnahAbad,
+    Classification.sunnahHayah => l.classSunnahHayah,
     Classification.sunnah => l.classSunnah,
     Classification.recommended => l.classRecommended,
     Classification.disliked => l.classDisliked,

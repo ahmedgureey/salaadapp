@@ -759,4 +759,89 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get wuduNullifiersMore => 'مواضيع ذات صلة';
+
+  @override
+  String get classSunnahHayah => 'سنة (هيئات)';
+
+  @override
+  String get salahHowTo => 'كيفية الصلاة';
+
+  @override
+  String get salahHowToDesc => 'الصلوات الخمس ركعةً ركعة';
+
+  @override
+  String get salahMistakesPending =>
+      'تُفتح وحدة الأخطاء الشائعة في المرحلة التالية، ولا يُعرض هنا شيء بعد.';
+
+  @override
+  String get salahRestarted => 'مُسح تقدّم هذه الصلاة، ولم تتغير تفضيلاتك.';
+
+  @override
+  String salahRakahStep(int rakah, int total, int step, int steps) {
+    return 'الركعة $rakah من $total · الخطوة $step من $steps';
+  }
+
+  @override
+  String get salahTumaninah => 'تجب الطمأنينة هنا';
+
+  @override
+  String get salahAloud => 'جهرية';
+
+  @override
+  String get salahSilent => 'سرية';
+
+  @override
+  String salahAloudIn(String list) {
+    return 'جهرٌ في الركعة $list وسرٌّ في غيرها';
+  }
+
+  @override
+  String get salahAllSilent => 'سرٌّ في كل الركعات';
+
+  @override
+  String get salahAllAloud => 'جهرٌ في كل الركعات';
+
+  @override
+  String get salahOccurrenceLabel => 'في هذا الموضع من الصلاة';
+
+  @override
+  String get salahFigureHeading => 'الشخص في الرسوم';
+
+  @override
+  String get salahMale => 'رجل';
+
+  @override
+  String get salahFemale => 'امرأة';
+
+  @override
+  String get salahFemaleArtPending =>
+      'لم تُعدّ رسوم المرأة بعد، ولا يُعرض شخص آخر مكانها.';
+
+  @override
+  String get salahFemaleTextPending =>
+      'تفاصيل صلاة المرأة الخاصة بها عند الشافعية بانتظار نصّ العلماء.';
+
+  @override
+  String salahCompleteTitle(String prayer) {
+    return 'أتممت درس $prayer';
+  }
+
+  @override
+  String get salahCompleteDisclaimer =>
+      'إتمام هذا الدرس للتعلّم فقط، ولا يعني أداء صلاة فعلية ولا صحة صلاة أدّيتها.';
+
+  @override
+  String get salahRepeat => 'أعد هذا الدرس';
+
+  @override
+  String get salahChooseAnother => 'اختر صلاة أخرى';
+
+  @override
+  String get salahRakahsHeading => 'الركعات والخطوات';
+
+  @override
+  String get salahRecitationModeLabel => 'القراءة';
+
+  @override
+  String get salahDetailsLink => 'عن هذه الصلاة';
 }

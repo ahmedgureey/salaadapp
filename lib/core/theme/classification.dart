@@ -11,6 +11,7 @@ enum Classification {
   condition,
   sunnahEmphasised,
   sunnahAbad,
+  sunnahHayah,
   sunnah,
   recommended,
   disliked,
@@ -39,6 +40,9 @@ extension ClassificationVisuals on Classification {
     Classification.obligatory => 'فرض',
     Classification.sunnah => 'سنة',
     Classification.condition => 'شرط',
+    Classification.pillar => 'ركن',
+    Classification.sunnahAbad => 'سنة بعض',
+    Classification.sunnahHayah => 'سنة هيئة',
     _ => null,
   };
 
@@ -48,6 +52,7 @@ extension ClassificationVisuals on Classification {
     Classification.condition => Icons.rule,
     Classification.sunnahEmphasised => Icons.star,
     Classification.sunnahAbad => Icons.star_half,
+    Classification.sunnahHayah => Icons.star_border_purple500_outlined,
     Classification.sunnah => Icons.star_outline,
     Classification.recommended => Icons.thumb_up_off_alt,
     Classification.disliked => Icons.do_not_disturb_on_outlined,
@@ -71,6 +76,7 @@ extension ClassificationVisuals on Classification {
       ),
       Classification.sunnahEmphasised ||
       Classification.sunnahAbad ||
+      Classification.sunnahHayah ||
       Classification.sunnah ||
       Classification.recommended => (
         s.secondaryContainer,
