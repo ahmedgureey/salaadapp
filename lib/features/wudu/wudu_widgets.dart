@@ -3,7 +3,9 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_svg/flutter_svg.dart';
 
 import '../../core/audio/audio_playback.dart';
+import '../../core/content/content_channel.dart';
 import '../../core/content/content_models.dart';
+import '../../core/content/preview/wudu_draft_art.g.dart';
 import '../../core/l10n/l10n_ext.dart';
 import '../../core/theme/app_tokens.dart';
 import '../../core/widgets/badges.dart';
@@ -139,7 +141,11 @@ class _WuduIllustrationState extends State<WuduIllustration> {
       maxHeight: count > 1
           ? (widget.maxHeight - chooserHeight).clamp(80, double.infinity)
           : widget.maxHeight,
-      child: a != null && a.displayable ? _artwork(a) : null,
+      child: a == null
+          ? null
+          : a.displayable
+          ? _artwork(a)
+          : _previewDraft(a),
     );
     if (count <= 1) return view;
     return Column(
@@ -163,6 +169,21 @@ class _WuduIllustrationState extends State<WuduIllustration> {
           ],
         ),
       ],
+    );
+  }
+
+  /// Content-preview builds only: the unapproved code-drawn SVG draft for
+  /// [a], if one exists. `kContentPreview` is a compile-time constant, so
+  /// the drafts are tree-shaken from every other build (CI-08).
+  static Widget? _previewDraft(IllustrationAsset a) {
+    if (!kContentPreview) return null;
+    final String? svg = kWuduDraftSvg[a.assetId];
+    if (svg == null) return null;
+    return SvgPicture.string(
+      svg,
+      fit: BoxFit.contain,
+      errorBuilder: (_, _, _) =>
+          const PendingIllustration(textDirection: TextDirection.ltr),
     );
   }
 

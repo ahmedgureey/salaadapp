@@ -39,8 +39,9 @@ Pt quadAt(Pt a, Pt c, Pt b, double t) {
   );
 }
 
-List<Pt> quad(Pt a, Pt c, Pt b, [int n = 48]) =>
-    [for (var i = 0; i <= n; i++) quadAt(a, c, b, i / n)];
+List<Pt> quad(Pt a, Pt c, Pt b, [int n = 48]) => [
+  for (var i = 0; i <= n; i++) quadAt(a, c, b, i / n),
+];
 
 List<Pt> line(Pt a, Pt b, [int n = 24]) => [
   for (var i = 0; i <= n; i++)
@@ -123,8 +124,9 @@ String arrow(
   final start = pts.first;
   final uStart = unit(pts[3], start);
   final body = pts
-      .where((p) =>
-          dist(p, tip) > hl * .8 && (!both || dist(p, start) > hl * .8))
+      .where(
+        (p) => dist(p, tip) > hl * .8 && (!both || dist(p, start) > hl * .8),
+      )
       .toList();
   final b = StringBuffer()
     ..writeln(poly(body, kHalo, w + 7))
@@ -157,11 +159,8 @@ String mark(Pt c, {required bool ok, double r = 30}) {
 }
 
 /// Red dashed circle marking a spot the water did not reach.
-String dryRing(Pt c, double r) => dashed(
-  arc(c, r, 0, 360, 72),
-  color: kIncorrect,
-  w: 5,
-);
+String dryRing(Pt c, double r) =>
+    dashed(arc(c, r, 0, 360, 72), color: kIncorrect, w: 5);
 
 String dashed(List<Pt> pts, {String color = kCaution, double w = 4}) =>
     [for (final d in dashes(pts, 10, 7)) poly(d, color, w)].join('\n');
@@ -199,28 +198,36 @@ String skinStroke([double w = 2]) =>
     'fill="$kSkin" stroke="$kSkinLine" stroke-width="$w"';
 
 /// Open hand, palm towards the viewer, wrist at (0,0), fingers up (-y).
-String openHand({
-  double forearm = 70,
-  bool mirror = false,
-  String? nailColor,
-}) {
+String openHand({double forearm = 70, bool mirror = false, String? nailColor}) {
   final b = StringBuffer()
-    ..writeln('<rect x="-20" y="-4" width="40" height="${f(forearm)}" '
-        'rx="14" ${skinStroke()}/>')
-    ..writeln('<rect x="-26" y="-58" width="52" height="60" rx="16" '
-        '${skinStroke()}/>');
+    ..writeln(
+      '<rect x="-20" y="-4" width="40" height="${f(forearm)}" '
+      'rx="14" ${skinStroke()}/>',
+    )
+    ..writeln(
+      '<rect x="-26" y="-58" width="52" height="60" rx="16" '
+      '${skinStroke()}/>',
+    );
   const xs = [-25.0, -12.0, 1.0, 14.0];
   const hs = [30.0, 37.0, 35.0, 28.0];
   for (var i = 0; i < 4; i++) {
-    b.writeln('<rect x="${f(xs[i])}" y="${f(-50 - hs[i])}" width="11" '
-        'height="${f(hs[i] + 4)}" rx="5.5" ${skinStroke()}/>');
+    b.writeln(
+      '<rect x="${f(xs[i])}" y="${f(-50 - hs[i])}" width="11" '
+      'height="${f(hs[i] + 4)}" rx="5.5" ${skinStroke()}/>',
+    );
     if (nailColor != null) {
-      b.writeln('<rect x="${f(xs[i] + 1.5)}" y="${f(-48 - hs[i])}" '
-          'width="8" height="11" rx="4" fill="$nailColor"/>');
+      b.writeln(
+        '<rect x="${f(xs[i] + 1.5)}" y="${f(-48 - hs[i])}" '
+        'width="8" height="11" rx="4" fill="$nailColor"/>',
+      );
     }
   }
-  b.writeln(g('translate(24,-24) rotate(38)',
-      '<rect x="-6" y="-30" width="12" height="32" rx="6" ${skinStroke()}/>'));
+  b.writeln(
+    g(
+      'translate(24,-24) rotate(38)',
+      '<rect x="-6" y="-30" width="12" height="32" rx="6" ${skinStroke()}/>',
+    ),
+  );
   return mirror ? g('scale(-1,1)', b.toString()) : b.toString();
 }
 
@@ -233,7 +240,8 @@ String cuppedHand() =>
 
 /// Faceless head in right-facing profile, centred near (0,0), ~210 tall.
 String profileHead({bool highlightHair = false}) {
-  const hair = 'M-84,-14 Q-90,-110 0,-110 Q64,-110 82,-52 '
+  const hair =
+      'M-84,-14 Q-90,-110 0,-110 Q64,-110 82,-52 '
       'Q44,-78 4,-74 Q-34,-70 -44,-28 Q-62,0 -84,-14 Z';
   return [
     '<rect x="-42" y="50" width="62" height="90" rx="12" fill="$kSkinShade"/>',
@@ -286,9 +294,11 @@ String intention() => doc([
       'Q218,48 209,66 Z" fill="$kInk"/>',
   // Heart (intention is in the heart).
   '<circle cx="240" cy="176" r="34" fill="$kHighlight" fill-opacity="0.4"/>',
-  g('translate(240,178) scale(1.6)',
-      '<path d="M0,10 C-18,-4 -14,-20 0,-11 C14,-20 18,-4 0,10 Z" '
-      'fill="$kCorrect" stroke="$kHalo" stroke-width="2.5"/>'),
+  g(
+    'translate(240,178) scale(1.6)',
+    '<path d="M0,10 C-18,-4 -14,-20 0,-11 C14,-20 18,-4 0,10 Z" '
+        'fill="$kCorrect" stroke="$kHalo" stroke-width="2.5"/>',
+  ),
 ]);
 
 /// Washing the palms under a tap; wrists are the limit.
@@ -301,14 +311,17 @@ String washHands() => doc([
       'fill-opacity="0.75"/>',
   drop(226, 146), drop(254, 150), drop(240, 160, .8),
   // Hands meeting under the stream.
-  g('translate(198,300) rotate(24)', [
-    openHand(forearm: 80, mirror: true),
-    dashed(line((-30, 2), (30, 2))),
-  ].join('\n')),
-  g('translate(282,300) rotate(-24)', [
-    openHand(forearm: 80),
-    dashed(line((-30, 2), (30, 2))),
-  ].join('\n')),
+  g(
+    'translate(198,300) rotate(24)',
+    [
+      openHand(forearm: 80, mirror: true),
+      dashed(line((-30, 2), (30, 2))),
+    ].join('\n'),
+  ),
+  g(
+    'translate(282,300) rotate(-24)',
+    [openHand(forearm: 80), dashed(line((-30, 2), (30, 2)))].join('\n'),
+  ),
   // Rubbing: two circular arrows around the hands.
   arrow(arc((240, 228), 88, 205, 335), w: 7),
   arrow(arc((240, 228), 88, 25, 155), w: 7),
@@ -343,18 +356,21 @@ String rinseNose() => doc([
       'fill-opacity="0.55"/>',
   poly([(444, 210), (500, 300)], kSkin, 26),
   '<ellipse cx="440" cy="204" rx="18" ry="14" ${skinStroke()}/>',
-  g('translate(422,172) rotate(-20)',
-      '<rect x="-4" y="-6" width="26" height="10" rx="5" ${skinStroke()}/>'),
-  g('translate(424,194) rotate(10)',
-      '<rect x="-4" y="-5" width="26" height="10" rx="5" ${skinStroke()}/>'),
+  g(
+    'translate(422,172) rotate(-20)',
+    '<rect x="-4" y="-6" width="26" height="10" rx="5" ${skinStroke()}/>',
+  ),
+  g(
+    'translate(424,194) rotate(10)',
+    '<rect x="-4" y="-5" width="26" height="10" rx="5" ${skinStroke()}/>',
+  ),
   drop(410, 222, .7), drop(418, 240, .6),
   arrow(line((462, 160), (462, 250)), w: 6),
 ]);
 
 /// Right arm, fingers to and including the elbow; right before left.
-String washArms() => doc([
-  badge((36, 324), 1),
-  badge((86, 324), 2, opacity: .35),
+String washArms({bool left = false}) => doc([
+  ...orderBadges(left: left),
   // Upper arm and sleeve.
   poly([(398, 150), (452, 40)], kCloth, 58),
   poly([(342, 232), (396, 150)], kSkin, 46),
@@ -383,9 +399,11 @@ String wipeHead() => doc([
   g('translate(230,206)', profileHead(highlightHair: true)),
   // Forearm and flat hand on the front of the head.
   poly([(226, 92), (190, -20)], kSkin, 32),
-  g('translate(272,100) rotate(14)',
-      '<rect x="-52" y="-13" width="104" height="26" rx="13" '
-      '${skinStroke()}/>'),
+  g(
+    'translate(272,100) rotate(14)',
+    '<rect x="-52" y="-13" width="104" height="26" rx="13" '
+        '${skinStroke()}/>',
+  ),
   drop(326, 120, .55), drop(318, 132, .45),
   // 1: front -> back; 2: back -> front.
   arrow(arc((230, 196), 140, -35, -158), w: 7),
@@ -410,9 +428,11 @@ String wipeEars() => doc([
   '<ellipse cx="246" cy="190" rx="27" ry="35" fill="#B98F68"/>',
   '<ellipse cx="240" cy="196" rx="8" ry="10" fill="#7E5C3E"/>',
   // Index finger into the ear.
-  g('translate(244,188) rotate(40)',
-      '<rect x="-10" y="-150" width="20" height="150" rx="10" '
-      '${skinStroke()}/>'),
+  g(
+    'translate(244,188) rotate(40)',
+    '<rect x="-10" y="-150" width="20" height="150" rx="10" '
+        '${skinStroke()}/>',
+  ),
   // Movements.
   arrow(arc((246, 190), 50, 150, 420), w: 6),
   arrow(line((372, 276), (372, 132)), w: 7),
@@ -423,7 +443,14 @@ String wipeEars() => doc([
 ]);
 
 /// Right foot, toes to beyond the ankle; heel and ankle circled.
-String washFeet() => doc([
+/// Right (1) is washed before left (2); the current side is emphasised.
+List<String> orderBadges({required bool left}) => [
+  badge((36, 324), 1, opacity: left ? .35 : 1),
+  badge((86, 324), 2, opacity: left ? 1 : .35),
+];
+
+String washFeet({bool left = false}) => doc([
+  ...orderBadges(left: left),
   '<rect x="150" y="-10" width="82" height="120" fill="$kTrousers"/>',
   '<rect x="152" y="104" width="78" height="104" fill="$kSkin"/>',
   '<path d="M150,196 Q128,230 134,262 Q140,292 176,294 L380,294 '
@@ -498,9 +525,11 @@ String heels({required bool ok}) => doc([
         'Q128,230 148,170 Z" fill="$kHighlight" fill-opacity="0.38"/>',
     // Hand passing water round the heel.
     poly([(96, 300), (20, 380)], kSkin, 30),
-    g('translate(116,276) rotate(-50)',
-        '<rect x="-40" y="-13" width="80" height="26" rx="13" '
-        '${skinStroke()}/>'),
+    g(
+      'translate(116,276) rotate(-50)',
+      '<rect x="-40" y="-13" width="80" height="26" rx="13" '
+          '${skinStroke()}/>',
+    ),
     arrow(arc((152, 262), 50, 110, 390), w: 6),
   ] else ...[
     // Water only over the top of the foot; the heel stays dry.
@@ -527,50 +556,61 @@ String barrier() {
     final side = i < 2 ? -1.0 : 1.0;
     bounce
       ..writeln(drop(x, y - 10, .45))
-      ..writeln(arrow(
-        quad((x, y - 4), (x + side * 4, y - 12), (x + side * 12, y - 14)),
-        w: 1.6,
-        color: kIncorrect,
-      ));
+      ..writeln(
+        arrow(
+          quad((x, y - 4), (x + side * 4, y - 12), (x + side * 12, y - 14)),
+          w: 1.6,
+          color: kIncorrect,
+        ),
+      );
   }
   return doc([
     '<rect x="120" y="0" width="150" height="22" rx="11" fill="$kMetal"/>',
     '<rect x="226" y="10" width="30" height="34" rx="9" fill="$kMetal"/>',
     '<rect x="234" y="44" width="14" height="44" rx="7" fill="$kWater" '
         'fill-opacity="0.75"/>',
-    g('translate(240,330) scale(2.4)', [
-      openHand(forearm: 60, nailColor: polish),
-      bounce.toString(),
-    ].join('\n')),
+    g(
+      'translate(240,330) scale(2.4)',
+      [openHand(forearm: 60, nailColor: polish), bounce.toString()].join('\n'),
+    ),
     mark((60, 60), ok: false),
   ]);
 }
 
 /// Cap pushed back, wet fingers on the hair (ok) / on the cap only (not ok).
 String headWipe({required bool ok}) {
-  const cap = '<path d="M-64,0 Q-64,-46 0,-46 Q64,-46 64,0 Z" '
+  const cap =
+      '<path d="M-64,0 Q-64,-46 0,-46 Q64,-46 64,0 Z" '
       'fill="#E9E4DA" stroke="$kCloth" stroke-width="3"/>\n'
       '<rect x="-66" y="-8" width="132" height="14" rx="5" fill="#E9E4DA" '
       'stroke="$kCloth" stroke-width="3"/>';
   return doc([
-    g('translate(230,206)', [
-      profileHead(highlightHair: ok),
-      ok
-          ? g('translate(-40,-78) rotate(-38)', cap)
-          : g('translate(-6,-92) rotate(-4) scale(1.25)', cap),
-    ].join('\n')),
+    g(
+      'translate(230,206)',
+      [
+        profileHead(highlightHair: ok),
+        ok
+            ? g('translate(-40,-78) rotate(-38)', cap)
+            : g('translate(-6,-92) rotate(-4) scale(1.25)', cap),
+      ].join('\n'),
+    ),
     if (ok) ...[
       poly([(226, 92), (190, -20)], kSkin, 32),
-      g('translate(272,100) rotate(14)',
-          '<rect x="-52" y="-13" width="104" height="26" rx="13" '
-          '${skinStroke()}/>'),
-      drop(326, 120, .55), drop(318, 132, .45),
+      g(
+        'translate(272,100) rotate(14)',
+        '<rect x="-52" y="-13" width="104" height="26" rx="13" '
+            '${skinStroke()}/>',
+      ),
+      drop(326, 120, .55),
+      drop(318, 132, .45),
       arrow(arc((230, 196), 150, -28, -78), w: 7),
     ] else ...[
       poly([(214, 52), (180, -20)], kSkin, 32),
-      g('translate(254,58) rotate(6)',
-          '<rect x="-52" y="-13" width="104" height="26" rx="13" '
-          '${skinStroke()}/>'),
+      g(
+        'translate(254,58) rotate(6)',
+        '<rect x="-52" y="-13" width="104" height="26" rx="13" '
+            '${skinStroke()}/>',
+      ),
       arrow(arc((230, 196), 172, -48, -98), w: 7, color: kIncorrect),
     ],
     mark((60, 60), ok: ok),
@@ -579,7 +619,8 @@ String headWipe({required bool ok}) {
 
 /// Front face (faceless): whole face wet (ok) / edges left dry (not ok).
 String face({required bool ok}) {
-  const zone = 'M166,148 Q182,114 240,110 Q298,114 314,148 '
+  const zone =
+      'M166,148 Q182,114 240,110 Q298,114 314,148 '
       'L318,196 Q310,262 240,278 Q170,262 162,196 Z';
   final outline = <Pt>[
     ...quad((166, 148), (182, 114), (240, 110)),
@@ -616,24 +657,29 @@ String face({required bool ok}) {
 
 void main(List<String> args) {
   final dir = args.isEmpty ? 'art_drafts/svg' : args.first;
+  // File names match the ASSET_MANIFEST.json file stems, so
+  // tool/build_app_content.dart can attach each draft to its asset id for
+  // the content-preview build.
   final scenes = <String, String Function()>{
     'wudu_intention': intention,
     'wudu_wash_hands': washHands,
     'wudu_rinse_mouth': rinseMouth,
     'wudu_rinse_nose': rinseNose,
-    'wudu_wash_arms': washArms,
+    'wudu_wash_right_arm': washArms,
+    'wudu_wash_left_arm': () => washArms(left: true),
     'wudu_wipe_head': wipeHead,
     'wudu_wipe_ears': wipeEars,
-    'wudu_wash_feet': washFeet,
-    'wudu_elbows_correct': () => elbows(ok: true),
-    'wudu_elbows_incorrect': () => elbows(ok: false),
-    'wudu_heels_correct': () => heels(ok: true),
-    'wudu_heels_incorrect': () => heels(ok: false),
-    'wudu_barrier_incorrect': barrier,
-    'wudu_head_correct': () => headWipe(ok: true),
-    'wudu_head_incorrect': () => headWipe(ok: false),
-    'wudu_face_correct': () => face(ok: true),
-    'wudu_face_incorrect': () => face(ok: false),
+    'wudu_wash_right_foot': washFeet,
+    'wudu_wash_left_foot': () => washFeet(left: true),
+    'mistake_wudu_elbow_correct': () => elbows(ok: true),
+    'mistake_wudu_elbow_dry': () => elbows(ok: false),
+    'mistake_wudu_heel_correct': () => heels(ok: true),
+    'mistake_wudu_dry_heel': () => heels(ok: false),
+    'mistake_wudu_nails_barrier': barrier,
+    'mistake_wudu_head_correct': () => headWipe(ok: true),
+    'mistake_wudu_head_cap_only': () => headWipe(ok: false),
+    'mistake_wudu_face_correct': () => face(ok: true),
+    'mistake_wudu_face_incomplete': () => face(ok: false),
   };
   scenes.forEach((name, build) {
     File('$dir/$name.svg').writeAsStringSync(build());

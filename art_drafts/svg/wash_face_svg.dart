@@ -29,8 +29,9 @@ Pt quad(Pt a, Pt c, Pt b, double t) {
   );
 }
 
-List<Pt> sampleQuad(Pt a, Pt c, Pt b, [int n = 60]) =>
-    [for (var i = 0; i <= n; i++) quad(a, c, b, i / n)];
+List<Pt> sampleQuad(Pt a, Pt c, Pt b, [int n = 60]) => [
+  for (var i = 0; i <= n; i++) quad(a, c, b, i / n),
+];
 
 List<Pt> sampleLine(Pt a, Pt b, [int n = 30]) => [
   for (var i = 0; i <= n; i++)
@@ -108,25 +109,36 @@ String drop(double x, double y, double s) =>
 void main(List<String> args) {
   const w = 480.0, h = 360.0;
   final b = StringBuffer()
-    ..writeln('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" '
-        'width="480" height="360">')
+    ..writeln(
+      '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" '
+      'width="480" height="360">',
+    )
     // Panel
-    ..writeln('<rect x="0" y="0" width="$w" height="$h" rx="24" fill="$kPanel"/>')
+    ..writeln(
+      '<rect x="0" y="0" width="$w" height="$h" rx="24" fill="$kPanel"/>',
+    )
     // Shoulders and neck
-    ..writeln('<path d="M96,360 Q104,300 176,288 L304,288 Q376,300 384,360 Z" '
-        'fill="$kCloth"/>')
-    ..writeln('<rect x="212" y="250" width="56" height="48" rx="10" fill="$kSkinShade"/>')
+    ..writeln(
+      '<path d="M96,360 Q104,300 176,288 L304,288 Q376,300 384,360 Z" '
+      'fill="$kCloth"/>',
+    )
+    ..writeln(
+      '<rect x="212" y="250" width="56" height="48" rx="10" fill="$kSkinShade"/>',
+    )
     // Ears
     ..writeln('<ellipse cx="160" cy="182" rx="13" ry="24" fill="$kSkinShade"/>')
     ..writeln('<ellipse cx="320" cy="182" rx="13" ry="24" fill="$kSkinShade"/>')
     // Head (faceless)
     ..writeln('<ellipse cx="240" cy="172" rx="80" ry="102" fill="$kSkin"/>')
     // Hair cap above the hairline
-    ..writeln('<path d="M160,150 Q156,70 240,68 Q324,70 320,150 '
-        'Q300,112 240,108 Q180,112 160,150 Z" fill="$kInk"/>');
+    ..writeln(
+      '<path d="M160,150 Q156,70 240,68 Q324,70 320,150 '
+      'Q300,112 240,108 Q180,112 160,150 Z" fill="$kInk"/>',
+    );
 
   // Face zone: hairline -> under the chin, ear -> ear.
-  const zone = 'M166,148 Q182,114 240,110 Q298,114 314,148 '
+  const zone =
+      'M166,148 Q182,114 240,110 Q298,114 314,148 '
       'L318,196 Q310,262 240,278 Q170,262 162,196 Z';
   b.writeln('<path d="$zone" fill="$kHighlight" fill-opacity="0.35"/>');
 
